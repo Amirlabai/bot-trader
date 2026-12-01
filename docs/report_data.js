@@ -1,6 +1,6 @@
 window.REPORT_DATA = {
   "metadata": {
-    "last_updated": "2026-11-30T05:26:17.785265",
+    "last_updated": "2026-12-01T04:50:09.242484",
     "initial_cash": 10000.0,
     "markets": [
       "crypto",
@@ -348,17 +348,12 @@ window.REPORT_DATA = {
     ],
     "screener": {
       "stocks": {
-        "as_of": "2026-11-27T17:48:52-05:00",
+        "as_of": "2026-11-30T23:50:08-05:00",
         "open_et": "09:30 America/New_York",
         "seed_count": 22,
         "match_count": 0,
         "matches": [],
         "active": [
-          "AXON",
-          "DECK",
-          "FIX",
-          "CASY",
-          "MANH",
           "WSM"
         ]
       }
@@ -1587,7 +1582,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:26:17.810876",
+          "time": "2026-12-01T04:50:09.242710",
           "equity": 42754.51,
           "type": "current"
         }
@@ -4508,7 +4503,7 @@ window.REPORT_DATA = {
         "profit_factor": 4.094237325980276,
         "total_pnl": 32754.509296339384,
         "avg_pnl": 270.6984239366891,
-        "avg_monthly_pnl": 647.3801286525975,
+        "avg_monthly_pnl": 646.9600247404283,
         "max_drawdown": 22.9963,
         "total_trades": 121
       },
@@ -6396,7 +6391,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:26:37.748540",
+          "time": "2026-12-01T04:50:23.627092",
           "equity": 15078.85,
           "type": "current"
         }
@@ -11567,7 +11562,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.7636229630295992,
         "total_pnl": 5078.854362441407,
         "avg_pnl": 34.55002967647216,
-        "avg_monthly_pnl": 100.38149147727273,
+        "avg_monthly_pnl": 100.31635098961713,
         "max_drawdown": 13.389400000000004,
         "total_trades": 147
       },
@@ -11587,7 +11582,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 5.784021091461182,
           "value": 114.58310045521303,
-          "hold_days": 676,
+          "hold_days": 677,
           "chart_id": "open:ma_crypto_ls_trail:DOT/USDT"
         },
         {
@@ -11602,7 +11597,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 16.385600662231447,
           "value": 476.5276135792427,
-          "hold_days": 412,
+          "hold_days": 413,
           "chart_id": "open:ma_crypto_ls_trail:LINK/USDT"
         },
         {
@@ -11617,7 +11612,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.1654182031750679,
           "value": 263.8173237219508,
-          "hold_days": 411,
+          "hold_days": 412,
           "chart_id": "open:ma_crypto_ls_trail:DOGE/USDT"
         },
         {
@@ -11632,7 +11627,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 16.41163911819458,
           "value": 262.09381369998783,
-          "hold_days": 409,
+          "hold_days": 410,
           "chart_id": "open:ma_crypto_ls_trail:AVAX/USDT"
         }
       ],
@@ -13736,7 +13731,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:27:14.576485",
+          "time": "2026-12-01T04:50:52.512846",
           "equity": 11265.37,
           "type": "current"
         }
@@ -18487,7 +18482,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.3140724538957476,
         "total_pnl": 4015.2679052610547,
         "avg_pnl": 19.39742949401476,
-        "avg_monthly_pnl": 25.009545048701316,
+        "avg_monthly_pnl": 24.99331562297211,
         "max_drawdown": 34.1219,
         "total_trades": 207
       },
@@ -18512,7 +18507,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 0.1654182031750679,
           "value": 94.77034328279385,
-          "hold_days": 411,
+          "hold_days": 412,
           "chart_id": "open:ma_crypto_ls_tp1:DOGE/USDT"
         },
         {
@@ -18527,7 +18522,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 16.41163911819458,
           "value": 94.15121170292491,
-          "hold_days": 409,
+          "hold_days": 410,
           "chart_id": "open:ma_crypto_ls_tp1:AVAX/USDT"
         }
       ],
@@ -21746,7 +21741,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:27:49.061790",
+          "time": "2026-12-01T04:51:17.421342",
           "equity": 9807.28,
           "type": "current"
         }
@@ -30193,7 +30188,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.0123329834611763,
         "total_pnl": 134.04092043553464,
         "avg_pnl": 0.5235973454513072,
-        "avg_monthly_pnl": -3.8090357142857014,
+        "avg_monthly_pnl": -3.8065639195327576,
         "max_drawdown": 20.402299999999997,
         "total_trades": 256
       },
@@ -30216,7 +30211,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2870.552230698737,
-          "hold_days": 26,
+          "hold_days": 27,
           "chart_id": "open:ma_forex_long_trail:USD/JPY"
         },
         {
@@ -30231,7 +30226,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2867.8565856022237,
-          "hold_days": 19,
+          "hold_days": 20,
           "chart_id": "open:ma_forex_long_trail:USD/CAD"
         },
         {
@@ -30246,7 +30241,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2851.032759689011,
-          "hold_days": 17,
+          "hold_days": 18,
           "chart_id": "open:ma_forex_long_trail:USD/CHF"
         }
       ],
@@ -31235,7 +31230,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:28:50.820673",
+          "time": "2026-12-01T04:52:03.617654",
           "equity": 11445.36,
           "type": "current"
         }
@@ -33504,7 +33499,7 @@ window.REPORT_DATA = {
         "profit_factor": 3.0722281138916783,
         "total_pnl": 1423.6728270932674,
         "avg_pnl": 14.829925282221536,
-        "avg_monthly_pnl": 28.772495094833236,
+        "avg_monthly_pnl": 28.753689542483674,
         "max_drawdown": 1.2822899813316826,
         "total_trades": 96
       },
@@ -33528,7 +33523,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 1.4264014051074074,
           "value": 1372.201630365314,
-          "hold_days": 19,
+          "hold_days": 20,
           "chart_id": "open:ma_forex_long_tp1:USD/CAD"
         }
       ],
@@ -34982,7 +34977,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:29:08.179051",
+          "time": "2026-12-01T04:52:15.776108",
           "equity": 10957.56,
           "type": "current"
         }
@@ -39064,7 +39059,7 @@ window.REPORT_DATA = {
         "profit_factor": 2.5194000593894192,
         "total_pnl": 944.3332998100599,
         "avg_pnl": 8.993650474381523,
-        "avg_monthly_pnl": 19.061957161543482,
+        "avg_monthly_pnl": 19.04949836601306,
         "max_drawdown": 0.8090217031538066,
         "total_trades": 105
       },
@@ -39086,7 +39081,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2713.1944097019555,
-          "hold_days": 19,
+          "hold_days": 20,
           "chart_id": "open:ma_forex_ls_trail:USD/CAD"
         },
         {
@@ -39101,7 +39096,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 1.3139570837929135,
           "value": 2676.5782375602075,
-          "hold_days": 17,
+          "hold_days": 18,
           "chart_id": "open:ma_forex_ls_trail:GBP/USD"
         },
         {
@@ -39116,7 +39111,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2697.277884919408,
-          "hold_days": 17,
+          "hold_days": 18,
           "chart_id": "open:ma_forex_ls_trail:USD/CHF"
         },
         {
@@ -39131,7 +39126,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 208.20909118652344,
           "value": 2692.060697453732,
-          "hold_days": 11,
+          "hold_days": 12,
           "chart_id": "open:ma_forex_ls_trail:GBP/JPY"
         }
       ],
@@ -40915,7 +40910,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:29:39.866171",
+          "time": "2026-12-01T04:52:39.669789",
           "equity": 10779.11,
           "type": "current"
         }
@@ -44862,7 +44857,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.4384595704305263,
         "total_pnl": 807.5994484309083,
         "avg_pnl": 4.614853991033762,
-        "avg_monthly_pnl": 15.509588374754752,
+        "avg_monthly_pnl": 15.499451388888902,
         "max_drawdown": 2.587799261142826,
         "total_trades": 175
       },
@@ -44887,7 +44882,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 1.4264014051074074,
           "value": 1307.6758975673715,
-          "hold_days": 19,
+          "hold_days": 20,
           "chart_id": "open:ma_forex_ls_tp1:USD/CAD"
         },
         {
@@ -44902,7 +44897,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 1.3139570837929135,
           "value": 1290.9148303899651,
-          "hold_days": 17,
+          "hold_days": 18,
           "chart_id": "open:ma_forex_ls_tp1:GBP/USD"
         },
         {
@@ -44917,7 +44912,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 208.20909118652344,
           "value": 1303.8516044279097,
-          "hold_days": 11,
+          "hold_days": 12,
           "chart_id": "open:ma_forex_ls_tp1:GBP/JPY"
         }
       ],
@@ -47621,7 +47616,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:30:10.352241",
+          "time": "2026-12-01T04:53:01.593055",
           "equity": 10465.62,
           "type": "current"
         }
@@ -54871,7 +54866,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.23318672845644,
         "total_pnl": 452.7341862008361,
         "avg_pnl": 2.230217666013971,
-        "avg_monthly_pnl": 9.269005068672351,
+        "avg_monthly_pnl": 9.262946895424854,
         "max_drawdown": 3.431662179902465,
         "total_trades": 203
       },
@@ -55803,7 +55798,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:31:05.074251",
+          "time": "2026-12-01T04:53:41.080185",
           "equity": 13946.48,
           "type": "current"
         }
@@ -57940,7 +57935,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.8083643146474675,
         "total_pnl": 3946.477299134436,
         "avg_pnl": 43.36788240807073,
-        "avg_monthly_pnl": 78.15288549121665,
+        "avg_monthly_pnl": 78.10207087126136,
         "max_drawdown": 14.818099999999996,
         "total_trades": 91
       },
@@ -59208,7 +59203,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:31:19.709095",
+          "time": "2026-12-01T04:53:51.629405",
           "equity": 9821.25,
           "type": "current"
         }
@@ -62563,7 +62558,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9453108927895149,
         "total_pnl": -178.75014720598983,
         "avg_pnl": -1.7698034376830676,
-        "avg_monthly_pnl": -3.5398198601171114,
+        "avg_monthly_pnl": -3.5375182867360206,
         "max_drawdown": 14.306000000000004,
         "total_trades": 101
       },
@@ -62583,7 +62578,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 2.23919997215271,
           "value": 317.6045506405568,
-          "hold_days": 298,
+          "hold_days": 299,
           "chart_id": "open:ma_commodities_ls_trail:NG/USD"
         },
         {
@@ -62598,7 +62593,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 1271.1856427873884,
           "value": 912.4891557567205,
-          "hold_days": 73,
+          "hold_days": 74,
           "chart_id": "open:ma_commodities_ls_trail:PA/USD"
         },
         {
@@ -62613,7 +62608,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 4281.950146484375,
           "value": 2267.832141382571,
-          "hold_days": 69,
+          "hold_days": 70,
           "chart_id": "open:ma_commodities_ls_trail:XAU/USD"
         },
         {
@@ -62628,7 +62623,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 85.47299652099609,
           "value": 1237.6503987143933,
-          "hold_days": 24,
+          "hold_days": 25,
           "chart_id": "open:ma_commodities_ls_trail:CL/USD"
         }
       ],
@@ -64062,7 +64057,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:31:43.688301",
+          "time": "2026-12-01T04:54:11.574870",
           "equity": 9863.13,
           "type": "current"
         }
@@ -67228,7 +67223,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.1353410727931206,
         "total_pnl": 875.6213249217881,
         "avg_pnl": 6.254438035155629,
-        "avg_monthly_pnl": -2.7104623454782204,
+        "avg_monthly_pnl": -2.7087000162548924,
         "max_drawdown": 25.449700000000004,
         "total_trades": 140
       },
@@ -67253,7 +67248,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 2.23919997215271,
           "value": 209.44914974579,
-          "hold_days": 298,
+          "hold_days": 299,
           "chart_id": "open:ma_commodities_ls_tp1:NG/USD"
         },
         {
@@ -67268,7 +67263,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 1271.1856427873884,
           "value": 315.74374951779004,
-          "hold_days": 73,
+          "hold_days": 74,
           "chart_id": "open:ma_commodities_ls_tp1:PA/USD"
         },
         {
@@ -67283,7 +67278,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 4281.950146484375,
           "value": 786.8009260441377,
-          "hold_days": 69,
+          "hold_days": 70,
           "chart_id": "open:ma_commodities_ls_tp1:XAU/USD"
         },
         {
@@ -67298,7 +67293,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 85.47299652099609,
           "value": 430.20244572963117,
-          "hold_days": 24,
+          "hold_days": 25,
           "chart_id": "open:ma_commodities_ls_tp1:CL/USD"
         }
       ],
@@ -69462,7 +69457,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:07.391990",
+          "time": "2026-12-01T04:54:28.663745",
           "equity": 7234.4,
           "type": "current"
         }
@@ -75064,7 +75059,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.5203084922203195,
         "total_pnl": -2472.2864037397594,
         "avg_pnl": -14.542861198469174,
-        "avg_monthly_pnl": -54.76769681197138,
+        "avg_monthly_pnl": -54.73208712613785,
         "max_drawdown": 27.656000000000002,
         "total_trades": 170
       },
@@ -75097,7 +75092,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:47.983670",
+          "time": "2026-12-01T04:54:57.856767",
           "equity": 9903.3,
           "type": "current"
         }
@@ -75156,14 +75151,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -75187,7 +75182,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -96.69568685997925,
         "avg_pnl": -96.69568685997925,
-        "avg_monthly_pnl": -4.84096422697372,
+        "avg_monthly_pnl": -4.833015188834191,
         "max_drawdown": 0.9670000000000073,
         "total_trades": 1
       },
@@ -75220,7 +75215,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:48.130496",
+          "time": "2026-12-01T04:54:57.962024",
           "equity": 10032.23,
           "type": "current"
         }
@@ -75300,14 +75295,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -75331,7 +75326,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 32.23189561999299,
         "avg_pnl": 32.23189561999299,
-        "avg_monthly_pnl": 1.6134878700657675,
+        "avg_monthly_pnl": 1.6108384646962015,
         "max_drawdown": 0.0,
         "total_trades": 1
       },
@@ -75345,18 +75340,18 @@ window.REPORT_DATA = {
           "qty": 11.65698048589793,
           "entry": 212.38999938964844,
           "entry_date": "2026-11-25",
-          "current_price": 212.38999938964844,
-          "unrealized_pnl": 0.0,
+          "current_price": 206.69000244140625,
+          "unrealized_pnl": 66.44475319533694,
           "sl": 235.5300031389509,
           "tp1": false,
           "tp_price": 200.8199975149972,
-          "value": 2475.826078285005,
-          "hold_days": 5,
+          "value": 2409.3813250896683,
+          "hold_days": 6,
           "chart_id": "open:ma_stocks_ls_trail:WSM"
         }
       ],
       "current_cash": 7427.478234855016,
-      "current_equity": 9903.3,
+      "current_equity": 9836.86,
       "history_events": 3,
       "equity_curve": [
         {
@@ -75380,8 +75375,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:49.361297",
-          "equity": 9903.3,
+          "time": "2026-12-01T04:54:58.384278",
+          "equity": 9836.86,
           "type": "current"
         }
       ],
@@ -75439,26 +75434,6 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
-          "params": {
-            "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
-            "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
-          },
-          "wins": 0,
-          "losses": 0,
-          "trades": 0,
-          "win_rate": 0.0,
-          "pnl": 0.0,
-          "avg_pnl": 0.0,
-          "profit_factor": 0.0,
-          "return_pct": 0.0,
-          "share_pct": -0.0
-        },
-        {
           "symbol": "WSM",
           "params": {
             "short_window": 20,
@@ -75490,12 +75465,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -96.69568685997925,
         "avg_pnl": -96.69568685997925,
-        "avg_monthly_pnl": -4.84096422697372,
-        "max_drawdown": 0.9670000000000073,
+        "avg_monthly_pnl": -8.153651477832483,
+        "max_drawdown": 1.6313999999999944,
         "total_trades": 1
       },
       "exposure": {
-        "WSM": 2475.826078285005
+        "WSM": 2409.3813250896683
       }
     },
     "ma_stocks_ls_tp1": {
@@ -75506,18 +75481,18 @@ window.REPORT_DATA = {
           "qty": 11.808738552250484,
           "entry": 212.38999938964844,
           "entry_date": "2026-11-25",
-          "current_price": 212.38999938964844,
-          "unrealized_pnl": 0.0,
+          "current_price": 206.69000244140625,
+          "unrealized_pnl": 67.30977371041763,
           "sl": 235.5300031389509,
           "tp1": false,
           "tp_price": 200.8199975149972,
-          "value": 2508.057973904998,
-          "hold_days": 5,
+          "value": 2440.7482001945805,
+          "hold_days": 6,
           "chart_id": "open:ma_stocks_ls_tp1:WSM"
         }
       ],
       "current_cash": 7524.173921714994,
-      "current_equity": 10032.23,
+      "current_equity": 9964.92,
       "history_events": 4,
       "equity_curve": [
         {
@@ -75546,8 +75521,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:49.756917",
-          "equity": 10032.23,
+          "time": "2026-12-01T04:54:58.598055",
+          "equity": 9964.92,
           "type": "current"
         }
       ],
@@ -75626,26 +75601,6 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
-          "params": {
-            "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
-            "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
-          },
-          "wins": 0,
-          "losses": 0,
-          "trades": 0,
-          "win_rate": 0.0,
-          "pnl": 0.0,
-          "avg_pnl": 0.0,
-          "profit_factor": 0.0,
-          "return_pct": 0.0,
-          "share_pct": 0.0
-        },
-        {
           "symbol": "WSM",
           "params": {
             "short_window": 20,
@@ -75677,12 +75632,12 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 32.23189561999299,
         "avg_pnl": 32.23189561999299,
-        "avg_monthly_pnl": 1.6134878700657675,
-        "max_drawdown": 0.0,
+        "avg_monthly_pnl": -1.7532799671592738,
+        "max_drawdown": 0.6709375682176295,
         "total_trades": 1
       },
       "exposure": {
-        "WSM": 2508.057973904998
+        "WSM": 2440.7482001945805
       }
     },
     "ma_crypto_r2_long_trail": {
@@ -75717,7 +75672,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:50.050340",
+          "time": "2026-12-01T04:54:58.812292",
           "equity": 9989.06,
           "type": "current"
         }
@@ -76108,7 +76063,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9363288839089442,
         "total_pnl": -10.941260040683119,
         "avg_pnl": -5.470630020341559,
-        "avg_monthly_pnl": -7.928244047619416,
+        "avg_monthly_pnl": -7.743866279070128,
         "max_drawdown": 1.6911887726480939,
         "total_trades": 2
       },
@@ -76191,7 +76146,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:50.353383",
+          "time": "2026-12-01T04:54:59.025207",
           "equity": 9896.96,
           "type": "current"
         }
@@ -76721,7 +76676,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.7221494163759348,
         "total_pnl": -103.04458516905379,
         "avg_pnl": -20.60891703381076,
-        "avg_monthly_pnl": -74.67333333333397,
+        "avg_monthly_pnl": -72.93674418604712,
         "max_drawdown": 1.9885037304889095,
         "total_trades": 5
       },
@@ -76741,7 +76696,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 9.330504894256592,
           "value": 2096.3852476075604,
-          "hold_days": 45,
+          "hold_days": 46,
           "chart_id": "open:ma_crypto_r2_ls_trail:AVAX/USDT"
         }
       ],
@@ -76810,7 +76765,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:51.774623",
+          "time": "2026-12-01T04:55:00.122901",
           "equity": 8260.46,
           "type": "current"
         }
@@ -77276,7 +77231,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.09815996258806942,
         "total_pnl": -608.0990542077839,
         "avg_pnl": -121.61981084155677,
-        "avg_monthly_pnl": -1231.3313662790704,
+        "avg_monthly_pnl": -1203.3465625000006,
         "max_drawdown": 17.39540000000001,
         "total_trades": 5
       },
@@ -77376,7 +77331,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:52.628153",
+          "time": "2026-12-01T04:55:00.655028",
           "equity": 9892.45,
           "type": "current"
         }
@@ -77960,7 +77915,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.7297818679088122,
         "total_pnl": -107.54681657229276,
         "avg_pnl": -17.924469428715458,
-        "avg_monthly_pnl": -76.12914244185994,
+        "avg_monthly_pnl": -74.3989346590904,
         "max_drawdown": 3.3491089108910908,
         "total_trades": 6
       },
@@ -77998,7 +77953,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:54.236120",
+          "time": "2026-12-01T04:55:01.807954",
           "equity": 9989.06,
           "type": "current"
         }
@@ -78389,7 +78344,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9363288839089442,
         "total_pnl": -10.941260040683119,
         "avg_pnl": -5.470630020341559,
-        "avg_monthly_pnl": -7.928244047619416,
+        "avg_monthly_pnl": -7.743866279070128,
         "max_drawdown": 1.6911887726480939,
         "total_trades": 2
       },
@@ -78472,7 +78427,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:54.534153",
+          "time": "2026-12-01T04:55:02.021303",
           "equity": 9945.56,
           "type": "current"
         }
@@ -79002,7 +78957,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.8535341108189481,
         "total_pnl": -54.44128577135848,
         "avg_pnl": -10.888257154271695,
-        "avg_monthly_pnl": -39.452797619047985,
+        "avg_monthly_pnl": -38.535290697674775,
         "max_drawdown": 1.9885037304889095,
         "total_trades": 5
       },
@@ -79022,7 +78977,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 9.330504894256592,
           "value": 3144.5778714113403,
-          "hold_days": 45,
+          "hold_days": 46,
           "chart_id": "open:ma_crypto_r3_ls_trail:AVAX/USDT"
         }
       ],
@@ -79091,7 +79046,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:55.943811",
+          "time": "2026-12-01T04:55:03.119489",
           "equity": 7396.16,
           "type": "current"
         }
@@ -79557,7 +79512,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.020348225637852747,
         "total_pnl": -906.6779512913342,
         "avg_pnl": -181.33559025826685,
-        "avg_monthly_pnl": -1843.1251162790697,
+        "avg_monthly_pnl": -1801.235909090909,
         "max_drawdown": 26.0384,
         "total_trades": 5
       },
@@ -79667,7 +79622,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:56.784733",
+          "time": "2026-12-01T04:55:03.652158",
           "equity": 9588.48,
           "type": "current"
         }
@@ -80272,7 +80227,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.4588410145049841,
         "total_pnl": -411.52385366533804,
         "avg_pnl": -58.789121952191145,
-        "avg_monthly_pnl": -291.2939534883724,
+        "avg_monthly_pnl": -284.67363636363666,
         "max_drawdown": 5.5322167487684775,
         "total_trades": 7
       },
@@ -80310,7 +80265,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:58.425302",
+          "time": "2026-12-01T04:55:04.924287",
           "equity": 9989.06,
           "type": "current"
         }
@@ -80701,7 +80656,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9363288839089442,
         "total_pnl": -10.941260040683119,
         "avg_pnl": -5.470630020341559,
-        "avg_monthly_pnl": -7.928244047619416,
+        "avg_monthly_pnl": -7.743866279070128,
         "max_drawdown": 1.6911887726480939,
         "total_trades": 2
       },
@@ -80784,7 +80739,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:32:58.819468",
+          "time": "2026-12-01T04:55:05.136718",
           "equity": 9989.18,
           "type": "current"
         }
@@ -81314,7 +81269,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9709540214761502,
         "total_pnl": -10.818170628596363,
         "avg_pnl": -2.1636341257192724,
-        "avg_monthly_pnl": -7.841279761904551,
+        "avg_monthly_pnl": -7.658924418604445,
         "max_drawdown": 1.9885037304889095,
         "total_trades": 5
       },
@@ -81334,7 +81289,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 9.330504894256592,
           "value": 5240.9631190189,
-          "hold_days": 45,
+          "hold_days": 46,
           "chart_id": "open:ma_crypto_r5_ls_trail:AVAX/USDT"
         }
       ],
@@ -81393,7 +81348,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:00.227808",
+          "time": "2026-12-01T04:55:06.137912",
           "equity": 6733.1,
           "type": "current"
         }
@@ -81838,7 +81793,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -438.28717928614026,
         "avg_pnl": -109.57179482153506,
-        "avg_monthly_pnl": -2312.4713662790696,
+        "avg_monthly_pnl": -2259.915198863636,
         "max_drawdown": 32.669,
         "total_trades": 4
       },
@@ -81933,7 +81888,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:00.807248",
+          "time": "2026-12-01T04:55:06.651530",
           "equity": 9699.04,
           "type": "current"
         }
@@ -82496,7 +82451,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.6317746651295795,
         "total_pnl": -300.9559910141053,
         "avg_pnl": -50.15933183568421,
-        "avg_monthly_pnl": -213.034186046511,
+        "avg_monthly_pnl": -208.19249999999937,
         "max_drawdown": 6.0950243902439,
         "total_trades": 6
       },
@@ -82534,7 +82489,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:02.216255",
+          "time": "2026-12-01T04:55:07.589622",
           "equity": 9989.06,
           "type": "current"
         }
@@ -82925,7 +82880,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9363288839089442,
         "total_pnl": -10.941260040683119,
         "avg_pnl": -5.470630020341559,
-        "avg_monthly_pnl": -7.928244047619416,
+        "avg_monthly_pnl": -7.743866279070128,
         "max_drawdown": 1.6911887726480939,
         "total_trades": 2
       },
@@ -83008,7 +82963,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:02.514407",
+          "time": "2026-12-01T04:55:07.802806",
           "equity": 9989.18,
           "type": "current"
         }
@@ -83538,7 +83493,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9709540214761502,
         "total_pnl": -10.818170628596363,
         "avg_pnl": -2.1636341257192724,
-        "avg_monthly_pnl": -7.841279761904551,
+        "avg_monthly_pnl": -7.658924418604445,
         "max_drawdown": 1.9885037304889095,
         "total_trades": 5
       },
@@ -83558,7 +83513,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 9.330504894256592,
           "value": 6494.72032497034,
-          "hold_days": 45,
+          "hold_days": 46,
           "chart_id": "open:ma_crypto_r10_ls_trail:AVAX/USDT"
         }
       ],
@@ -83577,7 +83532,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:04.015761",
+          "time": "2026-12-01T04:55:08.899254",
           "equity": 6494.72,
           "type": "current"
         }
@@ -83918,7 +83873,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": 0,
         "avg_pnl": 0.0,
-        "avg_monthly_pnl": -2481.208372093023,
+        "avg_monthly_pnl": -2424.817272727272,
         "max_drawdown": 35.0528,
         "total_trades": 0
       },
@@ -83988,7 +83943,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:04.015975",
+          "time": "2026-12-01T04:55:08.899447",
           "equity": 9723.7,
           "type": "current"
         }
@@ -84476,7 +84431,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.7125618464138415,
         "total_pnl": -276.296850679777,
         "avg_pnl": -69.07421266994425,
-        "avg_monthly_pnl": -195.5786337209297,
+        "avg_monthly_pnl": -191.13366477272675,
         "max_drawdown": 7.7011118536617005,
         "total_trades": 4
       },
@@ -84514,7 +84469,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:04.878235",
+          "time": "2026-12-01T04:55:09.514908",
           "equity": 9989.06,
           "type": "current"
         }
@@ -84905,7 +84860,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9363288839089442,
         "total_pnl": -10.941260040683119,
         "avg_pnl": -5.470630020341559,
-        "avg_monthly_pnl": -7.928244047619416,
+        "avg_monthly_pnl": -7.743866279070128,
         "max_drawdown": 1.6911887726480939,
         "total_trades": 2
       },
@@ -84988,7 +84943,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:05.178917",
+          "time": "2026-12-01T04:55:09.832853",
           "equity": 9989.18,
           "type": "current"
         }
@@ -85518,7 +85473,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9709540214761502,
         "total_pnl": -10.818170628596363,
         "avg_pnl": -2.1636341257192724,
-        "avg_monthly_pnl": -7.841279761904551,
+        "avg_monthly_pnl": -7.658924418604445,
         "max_drawdown": 1.9885037304889095,
         "total_trades": 5
       },
@@ -85538,7 +85493,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 9.330504894256592,
           "value": 6494.72032497034,
-          "hold_days": 45,
+          "hold_days": 46,
           "chart_id": "open:ma_crypto_r15_ls_trail:AVAX/USDT"
         }
       ],
@@ -85557,7 +85512,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:06.689390",
+          "time": "2026-12-01T04:55:10.834722",
           "equity": 6494.72,
           "type": "current"
         }
@@ -85898,7 +85853,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": 0,
         "avg_pnl": 0.0,
-        "avg_monthly_pnl": -2481.208372093023,
+        "avg_monthly_pnl": -2424.817272727272,
         "max_drawdown": 35.0528,
         "total_trades": 0
       },
@@ -85968,7 +85923,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:06.689627",
+          "time": "2026-12-01T04:55:10.834924",
           "equity": 9723.7,
           "type": "current"
         }
@@ -86456,7 +86411,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.7125618464138415,
         "total_pnl": -276.296850679777,
         "avg_pnl": -69.07421266994425,
-        "avg_monthly_pnl": -195.5786337209297,
+        "avg_monthly_pnl": -191.13366477272675,
         "max_drawdown": 7.7011118536617005,
         "total_trades": 4
       },
@@ -86524,7 +86479,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:07.549523",
+          "time": "2026-12-01T04:55:11.550740",
           "equity": 9763.84,
           "type": "current"
         }
@@ -86990,7 +86945,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.1455366988189733,
         "total_pnl": -236.16427501936573,
         "avg_pnl": -47.23285500387315,
-        "avg_monthly_pnl": -171.14571428571418,
+        "avg_monthly_pnl": -167.16558139534874,
         "max_drawdown": 2.3615999999999984,
         "total_trades": 5
       },
@@ -87018,7 +86973,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:08.368018",
+          "time": "2026-12-01T04:55:12.069661",
           "equity": 9957.72,
           "type": "current"
         }
@@ -87408,7 +87363,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2495.7234007326283,
-          "hold_days": 17,
+          "hold_days": 18,
           "chart_id": "open:hold_forex_long_trail:USD/CHF"
         }
       ],
@@ -87437,7 +87392,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:08.692375",
+          "time": "2026-12-01T04:55:12.303159",
           "equity": 9999.82,
           "type": "current"
         }
@@ -87737,7 +87692,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:08.862603",
+          "time": "2026-12-01T04:55:12.422467",
           "equity": 10019.44,
           "type": "current"
         }
@@ -88069,12 +88024,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-11-30T05:33:09.502235",
+          "time": "2026-12-01T04:55:12.880516",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-11-30T05:33:09.502240",
+          "time": "2026-12-01T04:55:12.880522",
           "equity": 10000.0,
           "type": "current"
         }
@@ -88268,12 +88223,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-11-30T05:33:09.502339",
+          "time": "2026-12-01T04:55:12.880594",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-11-30T05:33:09.502342",
+          "time": "2026-12-01T04:55:12.880596",
           "equity": 10000.0,
           "type": "current"
         }
@@ -88467,12 +88422,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-11-30T05:33:09.502429",
+          "time": "2026-12-01T04:55:12.880657",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-11-30T05:33:09.502431",
+          "time": "2026-12-01T04:55:12.880659",
           "equity": 10000.0,
           "type": "current"
         }
@@ -88502,14 +88457,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -88546,12 +88501,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-11-30T05:33:09.502478",
+          "time": "2026-12-01T04:55:12.880692",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-11-30T05:33:09.502479",
+          "time": "2026-12-01T04:55:12.880693",
           "equity": 10000.0,
           "type": "current"
         }
@@ -88581,14 +88536,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -88770,7 +88725,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:09.502581",
+          "time": "2026-12-01T04:55:12.880757",
           "equity": 12587.56,
           "type": "current"
         }
@@ -89450,7 +89405,7 @@ window.REPORT_DATA = {
         "profit_factor": 5.962104775433014,
         "total_pnl": 2587.5552285999875,
         "avg_pnl": 184.82537347142767,
-        "avg_monthly_pnl": 238.66320454545448,
+        "avg_monthly_pnl": 237.94216767371594,
         "max_drawdown": 1.646369895607038,
         "total_trades": 14
       },
@@ -89558,7 +89513,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:11.788891",
+          "time": "2026-12-01T04:55:14.628732",
           "equity": 13109.91,
           "type": "current"
         }
@@ -90115,7 +90070,7 @@ window.REPORT_DATA = {
         "profit_factor": 5.23696685975877,
         "total_pnl": 3109.9075041906804,
         "avg_pnl": 345.5452782434089,
-        "avg_monthly_pnl": 286.8420776515151,
+        "avg_monthly_pnl": 285.9754852719033,
         "max_drawdown": 4.042867205003818,
         "total_trades": 9
       },
@@ -90223,7 +90178,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:13.282679",
+          "time": "2026-12-01T04:55:15.608926",
           "equity": 13124.42,
           "type": "current"
         }
@@ -90780,7 +90735,7 @@ window.REPORT_DATA = {
         "profit_factor": 4.322494595396218,
         "total_pnl": 3124.4238387281534,
         "avg_pnl": 347.1582043031282,
-        "avg_monthly_pnl": 288.1804053030303,
+        "avg_monthly_pnl": 287.30976963746224,
         "max_drawdown": 4.863816225038113,
         "total_trades": 9
       },
@@ -90868,7 +90823,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-11-30T05:33:14.773518",
+          "time": "2026-12-01T04:55:16.693899",
           "equity": 12839.58,
           "type": "current"
         }
@@ -91383,7 +91338,7 @@ window.REPORT_DATA = {
         "profit_factor": 3.3109515585100535,
         "total_pnl": 2839.5811400905827,
         "avg_pnl": 405.65444858436894,
-        "avg_monthly_pnl": 261.90823106060606,
+        "avg_monthly_pnl": 261.11696752265857,
         "max_drawdown": 6.475861808819228,
         "total_trades": 7
       },

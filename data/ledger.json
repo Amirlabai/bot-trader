@@ -387555,7 +387555,8 @@
                     "tp1_hit": false,
                     "initial_stop_loss": 235.5300031389509,
                     "entry_atr": 11.570001874651227,
-                    "entry_date": "2026-11-25"
+                    "entry_date": "2026-11-25",
+                    "last_price": 206.69000244140625
                 }
             },
             "history": [
@@ -387678,7 +387679,8 @@
                     "tp1_hit": false,
                     "initial_stop_loss": 235.5300031389509,
                     "entry_atr": 11.570001874651227,
-                    "entry_date": "2026-11-25"
+                    "entry_date": "2026-11-25",
+                    "last_price": 206.69000244140625
                 }
             },
             "history": [
