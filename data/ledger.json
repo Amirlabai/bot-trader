@@ -1,22 +1,8 @@
 {
     "strategies": {
         "ma_crypto_long_trail": {
-            "cash": 32065.88197225456,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1144.7581346852323,
-                    "initial_qty": 1144.7581346852323,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 42600.99813367899,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2022-09-11T23:59:59",
@@ -24897,26 +24883,87 @@
                     "price": 9.337018013000488,
                     "total_value": 10688.627324084853,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:28.394133",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1144.7581346852323,
+                    "price": 9.202918801988874,
+                    "total_value": 10535.116161424436,
+                    "pnl": -153.51116266041754,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_long_tp1": {
-            "cash": 11309.140771831058,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 403.73849395615986,
-                    "initial_qty": 403.73849395615986,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 15024.713348946872,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2022-09-11T23:59:59",
@@ -53867,11 +53914,86 @@
                     "price": 9.337018013000488,
                     "total_value": 3769.7135906103535,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:29.216006",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 403.73849395615986,
+                    "price": 9.202918801988874,
+                    "total_value": 3715.572577115815,
+                    "pnl": -54.14101349453858,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_ls_trail": {
-            "cash": 6644.535203156436,
+            "cash": 10098.03000044208,
             "positions": {
                 "DOT/USDT": {
                     "qty": 178.781332078594,
@@ -53884,7 +54006,7 @@
                     "initial_stop_loss": 6.924059200286865,
                     "entry_atr": 0.5700190544128418,
                     "entry_date": "2025-01-23",
-                    "last_price": 0.658614993095398
+                    "last_price": 0.6422070264816284
                 },
                 "LINK/USDT": {
                     "qty": 52.72471217469674,
@@ -53897,7 +54019,7 @@
                     "initial_stop_loss": 21.84118309020996,
                     "entry_atr": 2.727791213989257,
                     "entry_date": "2025-10-14",
-                    "last_price": 8.835315704345703
+                    "last_price": 8.602862358093262
                 },
                 "DOGE/USDT": {
                     "qty": 4653.109063414529,
@@ -53910,33 +54032,20 @@
                     "initial_stop_loss": 0.22723579853773113,
                     "entry_atr": 0.03090879768133163,
                     "entry_date": "2025-10-15",
-                    "last_price": 0.057693999260663986
+                    "last_price": 0.05645199865102768
                 },
                 "AVAX/USDT": {
                     "qty": 40.570653581267656,
                     "initial_qty": 40.570653581267656,
                     "entry_price": 19.956615447998047,
                     "side": "SHORT",
-                    "stop_loss": 17.008144187927247,
+                    "stop_loss": 16.881573963165284,
                     "take_profit": 16.41163911819458,
                     "tp1_hit": false,
                     "initial_stop_loss": 23.501591777801515,
                     "entry_atr": 3.544976329803467,
                     "entry_date": "2025-10-17",
-                    "last_price": 6.373215198516846
-                },
-                "LEO/USDT": {
-                    "qty": 375.2608136170123,
-                    "initial_qty": 375.2608136170123,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -94241,11 +94350,86 @@
                     "price": 9.337018013000488,
                     "total_value": 3503.8169763152623,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:29.669503",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 375.2608136170123,
+                    "price": 9.202918801988874,
+                    "total_value": 3453.494797285645,
+                    "pnl": -50.32217902961747,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_ls_tp1": {
-            "cash": 7059.01342249265,
+            "cash": 9581.598495514208,
             "positions": {
                 "DOGE/USDT": {
                     "qty": 1671.5230715358175,
@@ -94258,33 +94442,20 @@
                     "initial_stop_loss": 0.22723579853773113,
                     "entry_atr": 0.03090879768133163,
                     "entry_date": "2025-10-15",
-                    "last_price": 0.057693999260663986
+                    "last_price": 0.05645199865102768
                 },
                 "AVAX/USDT": {
                     "qty": 14.574079946153788,
                     "initial_qty": 29.148159892307575,
                     "entry_price": 19.956615447998047,
                     "side": "SHORT",
-                    "stop_loss": 17.008144187927247,
+                    "stop_loss": 16.881573963165284,
                     "take_profit": 16.41163911819458,
                     "tp1_hit": true,
                     "initial_stop_loss": 23.501591777801515,
                     "entry_atr": 3.544976329803467,
                     "entry_date": "2025-10-17",
-                    "last_price": 6.373215198516846
-                },
-                "LEO/USDT": {
-                    "qty": 274.107066170832,
-                    "initial_qty": 274.107066170832,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -144670,6 +144841,81 @@
                     "price": 9.337018013000488,
                     "total_value": 2559.342614327775,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:30.125669",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 274.107066170832,
+                    "price": 9.202918801988874,
+                    "total_value": 2522.5850730215584,
+                    "pnl": -36.75754130621681,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
@@ -144687,7 +144933,7 @@
                     "initial_stop_loss": 156.73737444196428,
                     "entry_atr": 0.8658098493303571,
                     "entry_date": "2026-11-04",
-                    "last_price": 160.7100067138672
+                    "last_price": 160.5780029296875
                 },
                 "USD/CAD": {
                     "qty": 2013.194896998943,
@@ -144700,20 +144946,20 @@
                     "initial_stop_loss": 1.4107985212689353,
                     "entry_atr": 0.007801441919235956,
                     "entry_date": "2026-11-11",
-                    "last_price": 1.4273099899291992
+                    "last_price": 1.4232399463653564
                 },
                 "USD/CHF": {
                     "qty": 3416.4562123272854,
                     "initial_qty": 3416.4562123272854,
                     "entry_price": 0.8359299898147583,
                     "side": "LONG",
-                    "stop_loss": 0.8294745158581507,
+                    "stop_loss": 0.8307845067410242,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.8253907007830483,
                     "entry_atr": 0.007026192687806629,
                     "entry_date": "2026-11-13",
-                    "last_price": 0.8470399975776672
+                    "last_price": 0.8483499884605408
                 }
             },
             "history": [
@@ -168906,7 +169152,7 @@
                     "initial_stop_loss": 1.4107985212689353,
                     "entry_atr": 0.007801441919235956,
                     "entry_date": "2026-11-11",
-                    "last_price": 1.4273099899291992
+                    "last_price": 1.4232399463653564
                 }
             },
             "history": [
@@ -200767,7 +201013,7 @@
                     "initial_stop_loss": 1.4107985212689353,
                     "entry_atr": 0.007801441919235956,
                     "entry_date": "2026-11-11",
-                    "last_price": 1.4273099899291992
+                    "last_price": 1.4232399463653564
                 },
                 "GBP/USD": {
                     "qty": 2042.0417443985561,
@@ -200780,20 +201026,20 @@
                     "initial_stop_loss": 1.3323158139274234,
                     "entry_atr": 0.00917936506725493,
                     "entry_date": "2026-11-13",
-                    "last_price": 1.3015241622924805
+                    "last_price": 1.3017274141311646
                 },
                 "USD/CHF": {
                     "qty": 3232.2083129311686,
                     "initial_qty": 3232.2083129311686,
                     "entry_price": 0.8359299898147583,
                     "side": "LONG",
-                    "stop_loss": 0.8294745158581507,
+                    "stop_loss": 0.8307845067410242,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.8253907007830483,
                     "entry_atr": 0.007026192687806629,
                     "entry_date": "2026-11-13",
-                    "last_price": 0.8470399975776672
+                    "last_price": 0.8483499884605408
                 }
             },
             "history": [
@@ -240220,7 +240466,7 @@
                     "initial_stop_loss": 1.4107985212689353,
                     "entry_atr": 0.007801441919235956,
                     "entry_date": "2026-11-11",
-                    "last_price": 1.4273099899291992
+                    "last_price": 1.4232399463653564
                 },
                 "GBP/USD": {
                     "qty": 984.8776079575345,
@@ -240233,7 +240479,7 @@
                     "initial_stop_loss": 1.3323158139274234,
                     "entry_atr": 0.00917936506725493,
                     "entry_date": "2026-11-13",
-                    "last_price": 1.3015241622924805
+                    "last_price": 1.3017274141311646
                 }
             },
             "history": [
@@ -326058,7 +326304,7 @@
                     "tp1_hit": false,
                     "initial_stop_loss": 4.7788001537323,
                     "entry_date": "2026-02-05",
-                    "last_price": 3.552000045776367,
+                    "last_price": 3.6589999198913574,
                     "entry_atr": 1.2698000907897953
                 },
                 "PA/USD": {
@@ -326072,7 +326318,7 @@
                     "initial_stop_loss": 1411.2428763253347,
                     "entry_atr": 35.014308384486604,
                     "entry_date": "2026-09-18",
-                    "last_price": 962.2000122070312
+                    "last_price": 942.5999755859375
                 },
                 "XAU/USD": {
                     "qty": 0.6230992638018006,
@@ -326085,7 +326331,7 @@
                     "initial_stop_loss": 4517.325024414063,
                     "entry_atr": 94.149951171875,
                     "entry_date": "2026-09-22",
-                    "last_price": 3679.5
+                    "last_price": 3770.89990234375
                 },
                 "CL/USD": {
                     "qty": 14.897091615755944,
@@ -326098,7 +326344,7 @@
                     "initial_stop_loss": 97.64049606323242,
                     "entry_atr": 4.866999816894531,
                     "entry_date": "2026-11-06",
-                    "last_price": 86.98999786376953
+                    "last_price": 84.36000061035156
                 }
             },
             "history": [
@@ -354424,7 +354670,7 @@
                     "tp1_hit": false,
                     "initial_stop_loss": 4.7788001537323,
                     "entry_date": "2026-02-05",
-                    "last_price": 3.552000045776367,
+                    "last_price": 3.6589999198913574,
                     "entry_atr": 1.2698000907897953
                 },
                 "PA/USD": {
@@ -354438,7 +354684,7 @@
                     "initial_stop_loss": 1411.2428763253347,
                     "entry_atr": 35.014308384486604,
                     "entry_date": "2026-09-18",
-                    "last_price": 962.2000122070312
+                    "last_price": 942.5999755859375
                 },
                 "XAU/USD": {
                     "qty": 0.21617785056957342,
@@ -354451,7 +354697,7 @@
                     "initial_stop_loss": 4517.325024414063,
                     "entry_atr": 94.149951171875,
                     "entry_date": "2026-09-22",
-                    "last_price": 3679.5
+                    "last_price": 3770.89990234375
                 },
                 "CL/USD": {
                     "qty": 5.17817087443569,
@@ -354464,7 +354710,7 @@
                     "initial_stop_loss": 97.64049606323242,
                     "entry_atr": 4.866999816894531,
                     "entry_date": "2026-11-06",
-                    "last_price": 86.98999786376953
+                    "last_price": 84.36000061035156
                 }
             },
             "history": [
@@ -388320,22 +388566,8 @@
             ]
         },
         "ma_crypto_r2_long_trail": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.833936921933,
-                    "initial_qty": 1069.833936921933,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.594853104636,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:24.098312",
@@ -388722,26 +388954,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.058739959317,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:30.594815",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.833936921933,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.594853104636,
+                    "pnl": -143.46388685468082,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r2_long_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1059.9696178213242,
-                    "initial_qty": 1059.9696178213242,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9754.814325384825,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:24.642298",
@@ -389693,37 +389986,99 @@
                     "price": 9.337018013000488,
                     "total_value": 9896.955414830947,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:31.058758",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1059.9696178213242,
+                    "price": 9.202918801988874,
+                    "total_value": 9754.814325384825,
+                    "pnl": -142.14108944612235,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r2_ls_trail": {
-            "cash": 0.0,
+            "cash": 6075.5420218972085,
             "positions": {
                 "AVAX/USDT": {
                     "qty": 324.50868814066285,
                     "initial_qty": 324.50868814066285,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 8.222164154052734,
+                    "stop_loss": 8.095593929290771,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 6.373215198516846
-                },
-                "LEO/USDT": {
-                    "qty": 660.1755543669692,
-                    "initial_qty": 660.1755543669692,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -390439,26 +390794,87 @@
                     "price": 9.337018013000488,
                     "total_value": 6164.0710428669745,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:31.515774",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 660.1755543669692,
+                    "price": 9.202918801988874,
+                    "total_value": 6075.5420218972085,
+                    "pnl": -88.52902096976595,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r2_ls_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1059.4874262482788,
-                    "initial_qty": 1059.4874262482788,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9750.376755491085,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-18T02:21:21.325076",
@@ -391624,26 +392040,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9892.453183427706,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:31.979585",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1059.4874262482788,
+                    "price": 9.202918801988874,
+                    "total_value": 9750.376755491085,
+                    "pnl": -142.07642793662126,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r3_long_trail": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.833936921933,
-                    "initial_qty": 1069.833936921933,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.594853104636,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:26.279830",
@@ -392030,26 +392507,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.058739959317,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:32.444564",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.833936921933,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.594853104636,
+                    "pnl": -143.46388685468082,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r3_long_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1065.1750591442415,
-                    "initial_qty": 1065.1750591442415,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9802.719579208151,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:26.824848",
@@ -393001,37 +393539,99 @@
                     "price": 9.337018013000488,
                     "total_value": 9945.558714228642,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:32.910628",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1065.1750591442415,
+                    "price": 9.202918801988874,
+                    "total_value": 9802.719579208151,
+                    "pnl": -142.83913502049109,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r3_ls_trail": {
-            "cash": 0.0,
+            "cash": 4190.515606293497,
             "positions": {
                 "AVAX/USDT": {
                     "qty": 486.76303221099425,
                     "initial_qty": 486.76303221099425,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 8.222164154052734,
+                    "stop_loss": 8.095593929290771,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 6.373215198516846
-                },
-                "LEO/USDT": {
-                    "qty": 455.3463630894874,
-                    "initial_qty": 455.3463630894874,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -393747,26 +394347,87 @@
                     "price": 9.337018013000488,
                     "total_value": 4251.577194320805,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:33.367477",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 455.3463630894874,
+                    "price": 9.202918801988874,
+                    "total_value": 4190.515606293497,
+                    "pnl": -61.06158802730806,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r3_ls_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1026.9313107229796,
-                    "initial_qty": 1026.9313107229796,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9450.765467803587,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-18T02:21:23.179651",
@@ -395027,26 +395688,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9588.476146334662,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:33.832847",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1026.9313107229796,
+                    "price": 9.202918801988874,
+                    "total_value": 9450.765467803587,
+                    "pnl": -137.71067853107525,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r5_long_trail": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.833936921933,
-                    "initial_qty": 1069.833936921933,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.594853104636,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:28.465975",
@@ -395433,26 +396155,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.058739959317,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:34.297630",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.833936921933,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.594853104636,
+                    "pnl": -143.46388685468082,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r5_long_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.8471198687707,
-                    "initial_qty": 1069.8471198687707,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.716174693955,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:29.010675",
@@ -396404,37 +397187,99 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.181829371404,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:34.765750",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.8471198687707,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.716174693955,
+                    "pnl": -143.4656546774495,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r5_ls_trail": {
-            "cash": 0.0,
+            "cash": 1470.7078233879572,
             "positions": {
                 "AVAX/USDT": {
                     "qty": 811.2717203516571,
                     "initial_qty": 811.2717203516571,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 8.222164154052734,
+                    "stop_loss": 8.095593929290771,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 6.373215198516846
-                },
-                "LEO/USDT": {
-                    "qty": 159.80884489278745,
-                    "initial_qty": 159.80884489278745,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -396868,26 +397713,87 @@
                     "price": 9.337018013000488,
                     "total_value": 1492.1380634007576,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:35.223915",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 159.80884489278745,
+                    "price": 9.202918801988874,
+                    "total_value": 1470.7078233879572,
+                    "pnl": -21.43024001280037,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r5_ls_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1038.7731924133955,
-                    "initial_qty": 1038.7731924133955,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9559.745343463243,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-18T02:21:25.033346",
@@ -397692,26 +398598,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9699.044008985895,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:35.689408",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1038.7731924133955,
+                    "price": 9.202918801988874,
+                    "total_value": 9559.745343463243,
+                    "pnl": -139.2986655226523,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r10_long_trail": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.833936921933,
-                    "initial_qty": 1069.833936921933,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.594853104636,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:30.689405",
@@ -398098,26 +399065,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.058739959317,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:36.157012",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.833936921933,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.594853104636,
+                    "pnl": -143.46388685468082,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r10_long_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.8471198687707,
-                    "initial_qty": 1069.8471198687707,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.716174693955,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:31.235330",
@@ -399069,6 +400097,81 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.181829371404,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:36.627146",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.8471198687707,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.716174693955,
+                    "pnl": -143.4656546774495,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
@@ -399080,13 +400183,13 @@
                     "initial_qty": 1005.3463097500114,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 8.222164154052734,
+                    "stop_loss": 8.095593929290771,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 6.373215198516846
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -399102,22 +400205,8 @@
             ]
         },
         "ma_crypto_r10_ls_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1041.4142005275485,
-                    "initial_qty": 1041.4142005275485,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9584.050326693186,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-18T02:21:26.909594",
@@ -399646,26 +400735,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9723.703149320223,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:37.570896",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1041.4142005275485,
+                    "price": 9.202918801988874,
+                    "total_value": 9584.050326693186,
+                    "pnl": -139.65282262703658,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r15_long_trail": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.833936921933,
-                    "initial_qty": 1069.833936921933,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 0.0,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.594853104636,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:32.868967",
@@ -400052,26 +401202,87 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.058739959317,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:38.037857",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.833936921933,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.594853104636,
+                    "pnl": -143.46388685468082,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 0.0,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 0.0,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 0.0,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
         "ma_crypto_r15_long_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1069.8471198687707,
-                    "initial_qty": 1069.8471198687707,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9845.716174693955,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-19T02:36:33.418185",
@@ -401023,6 +402234,81 @@
                     "price": 9.337018013000488,
                     "total_value": 9989.181829371404,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:38.504580",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1069.8471198687707,
+                    "price": 9.202918801988874,
+                    "total_value": 9845.716174693955,
+                    "pnl": -143.4656546774495,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
@@ -401034,13 +402320,13 @@
                     "initial_qty": 1005.3463097500114,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 8.222164154052734,
+                    "stop_loss": 8.095593929290771,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 6.373215198516846
+                    "last_price": 6.246644973754883
                 }
             },
             "history": [
@@ -401056,22 +402342,8 @@
             ]
         },
         "ma_crypto_r15_ls_tp1": {
-            "cash": 0.0,
-            "positions": {
-                "LEO/USDT": {
-                    "qty": 1041.4142005275485,
-                    "initial_qty": 1041.4142005275485,
-                    "entry_price": 9.337018013000488,
-                    "side": "LONG",
-                    "stop_loss": 9.202918801988874,
-                    "take_profit": 9.471117224012103,
-                    "tp1_hit": false,
-                    "initial_stop_loss": 9.202918801988874,
-                    "entry_atr": 0.13409921101161412,
-                    "entry_date": "2026-12-01",
-                    "last_price": 9.306342124938965
-                }
-            },
+            "cash": 9584.050326693186,
+            "positions": {},
             "history": [
                 {
                     "timestamp": "2026-10-18T02:21:28.767874",
@@ -401600,6 +402872,81 @@
                     "price": 9.337018013000488,
                     "total_value": 9723.703149320223,
                     "reason": "Golden Cross + weekly trend"
+                },
+                {
+                    "timestamp": "2026-12-04T12:16:39.475119",
+                    "symbol": "LEO/USDT",
+                    "side": "CLOSE_LONG",
+                    "quantity": 1041.4142005275485,
+                    "price": 9.202918801988874,
+                    "total_value": 9584.050326693186,
+                    "pnl": -139.65282262703658,
+                    "entry_price": 9.337018013000488,
+                    "snapshot": {
+                        "candles": [
+                            {
+                                "date": "2026-12-01",
+                                "open": 9.32383728,
+                                "high": 9.36753368,
+                                "low": 9.2970314,
+                                "close": 9.33701801
+                            },
+                            {
+                                "date": "2026-12-02",
+                                "open": 9.33701801,
+                                "high": 9.34951687,
+                                "low": 9.30045414,
+                                "close": 9.30634212
+                            },
+                            {
+                                "date": "2026-12-03",
+                                "open": 9.30634212,
+                                "high": 9.38788128,
+                                "low": 8.98905277,
+                                "close": 9.16807175
+                            }
+                        ],
+                        "timeframe": "1d",
+                        "bar_cap": 60,
+                        "stop_loss": 9.202918801988874,
+                        "take_profit": 9.471117224012103,
+                        "indicators": {
+                            "ema_trend": [
+                                9.26276916,
+                                9.26334628,
+                                9.26208437
+                            ],
+                            "ema_fast": [
+                                9.1961428,
+                                9.21617904,
+                                9.20743226
+                            ],
+                            "ema_slow": [
+                                9.19008838,
+                                9.20116017,
+                                9.19800889
+                            ],
+                            "adx": [
+                                26.62845116,
+                                25.85083511,
+                                25.58204932
+                            ]
+                        },
+                        "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)",
+                        "entry_price": 9.337018013000488,
+                        "entry_date": "2026-12-01",
+                        "stop_loss_at_exit": 9.202918801988874,
+                        "take_profit_at_exit": 9.471117224012103,
+                        "exit_kind": "stop_loss",
+                        "quantity_pct": 1.0,
+                        "exit_price": 9.202918801988874,
+                        "exit_date": "2026-12-03"
+                    },
+                    "exit_kind": "stop_loss",
+                    "stop_loss_at_exit": 9.202918801988874,
+                    "take_profit_at_exit": 9.471117224012103,
+                    "quantity_pct": 1.0,
+                    "reason": "Stop Loss Hit @ 9.2029 (SL 9.2029)"
                 }
             ]
         },
@@ -402358,13 +403705,13 @@
                     "initial_qty": 2990.6810743253736,
                     "entry_price": 0.8359299898147583,
                     "side": "LONG",
-                    "stop_loss": 0.832987612202054,
+                    "stop_loss": 0.8342976030849275,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.8253907007830483,
                     "entry_atr": 0.007026192687806629,
                     "entry_date": "2026-11-13",
-                    "last_price": 0.8470399975776672
+                    "last_price": 0.8483499884605408
                 }
             },
             "history": [
