@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:16:18+00:00",
+  "updated_at": "2026-12-05T05:27:21+00:00",
   "cmc_top15": [
     "BTC",
     "ETH",
@@ -11,11 +11,11 @@
     "TRX",
     "HYPE",
     "ZEC",
-    "DOGE",
     "LEO",
+    "DOGE",
     "LINK",
     "XMR",
-    "ADA"
+    "USDE"
   ],
   "pairs": [
     "HYPE/USDT",
