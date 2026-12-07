@@ -54006,46 +54006,46 @@
                     "initial_stop_loss": 6.924059200286865,
                     "entry_atr": 0.5700190544128418,
                     "entry_date": "2025-01-23",
-                    "last_price": 0.5066699981689453
+                    "last_price": 0.508571982383728
                 },
                 "LINK/USDT": {
                     "qty": 52.72471217469674,
                     "initial_qty": 52.72471217469674,
                     "entry_price": 19.113391876220703,
                     "side": "SHORT",
-                    "stop_loss": 15.7160117149353,
+                    "stop_loss": 15.446420860290525,
                     "take_profit": 16.385600662231447,
                     "tp1_hit": false,
                     "initial_stop_loss": 21.84118309020996,
                     "entry_atr": 2.727791213989257,
                     "entry_date": "2025-10-14",
-                    "last_price": 7.532638072967529
+                    "last_price": 7.263047218322754
                 },
                 "DOGE/USDT": {
                     "qty": 4653.109063414529,
                     "initial_qty": 4653.109063414529,
                     "entry_price": 0.1963270008563995,
                     "side": "SHORT",
-                    "stop_loss": 0.1395773947238922,
+                    "stop_loss": 0.13722739219665525,
                     "take_profit": 0.1654182031750679,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.22723579853773113,
                     "entry_atr": 0.03090879768133163,
                     "entry_date": "2025-10-15",
-                    "last_price": 0.04685100167989731
+                    "last_price": 0.04450099915266037
                 },
                 "AVAX/USDT": {
                     "qty": 40.570653581267656,
                     "initial_qty": 40.570653581267656,
                     "entry_price": 19.956615447998047,
                     "side": "SHORT",
-                    "stop_loss": 16.05951910018921,
+                    "stop_loss": 15.985542106628419,
                     "take_profit": 16.41163911819458,
                     "tp1_hit": false,
                     "initial_stop_loss": 23.501591777801515,
                     "entry_atr": 3.544976329803467,
                     "entry_date": "2025-10-17",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [
@@ -94436,26 +94436,26 @@
                     "initial_qty": 3343.046143071635,
                     "entry_price": 0.1963270008563995,
                     "side": "SHORT",
-                    "stop_loss": 0.1395773947238922,
+                    "stop_loss": 0.13722739219665525,
                     "take_profit": 0.1654182031750679,
                     "tp1_hit": true,
                     "initial_stop_loss": 0.22723579853773113,
                     "entry_atr": 0.03090879768133163,
                     "entry_date": "2025-10-15",
-                    "last_price": 0.04685100167989731
+                    "last_price": 0.04450099915266037
                 },
                 "AVAX/USDT": {
                     "qty": 14.574079946153788,
                     "initial_qty": 29.148159892307575,
                     "entry_price": 19.956615447998047,
                     "side": "SHORT",
-                    "stop_loss": 16.05951910018921,
+                    "stop_loss": 15.985542106628419,
                     "take_profit": 16.41163911819458,
                     "tp1_hit": true,
                     "initial_stop_loss": 23.501591777801515,
                     "entry_atr": 3.544976329803467,
                     "entry_date": "2025-10-17",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [
@@ -326771,7 +326771,7 @@
                     "initial_stop_loss": 1411.2428763253347,
                     "entry_atr": 35.014308384486604,
                     "entry_date": "2026-09-18",
-                    "last_price": 967.0
+                    "last_price": 956.2999877929688
                 },
                 "XAU/USD": {
                     "qty": 0.6230992638018006,
@@ -355137,7 +355137,7 @@
                     "initial_stop_loss": 1411.2428763253347,
                     "entry_atr": 35.014308384486604,
                     "entry_date": "2026-09-18",
-                    "last_price": 967.0
+                    "last_price": 956.2999877929688
                 },
                 "XAU/USD": {
                     "qty": 0.21617785056957342,
@@ -390525,13 +390525,13 @@
                     "initial_qty": 324.50868814066285,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 7.273539066314697,
+                    "stop_loss": 7.199562072753906,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [
@@ -394078,13 +394078,13 @@
                     "initial_qty": 486.76303221099425,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 7.273539066314697,
+                    "stop_loss": 7.199562072753906,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [
@@ -397726,13 +397726,13 @@
                     "initial_qty": 811.2717203516571,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 7.273539066314697,
+                    "stop_loss": 7.199562072753906,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [
@@ -400636,13 +400636,13 @@
                     "initial_qty": 1005.3463097500114,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 7.273539066314697,
+                    "stop_loss": 7.199562072753906,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [
@@ -402773,13 +402773,13 @@
                     "initial_qty": 1005.3463097500114,
                     "entry_price": 9.946821212768555,
                     "side": "SHORT",
-                    "stop_loss": 7.273539066314697,
+                    "stop_loss": 7.199562072753906,
                     "take_profit": 9.330504894256592,
                     "tp1_hit": false,
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.424590110778809
+                    "last_price": 5.350613117218018
                 }
             },
             "history": [

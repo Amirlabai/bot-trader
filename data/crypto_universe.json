@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T05:02:07+00:00",
+  "updated_at": "2026-12-07T05:28:19+00:00",
   "cmc_top15": [
     "BTC",
-    "USDT",
     "ETH",
+    "USDT",
     "USDC",
     "BNB",
     "XRP",
@@ -15,7 +15,7 @@
     "DOGE",
     "LINK",
     "XMR",
-    "USDE"
+    "ADA"
   ],
   "pairs": [
     "HYPE/USDT",
