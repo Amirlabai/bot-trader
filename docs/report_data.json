@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T03:41:41.448159",
+    "last_updated": "2026-12-08T09:12:33.941615",
     "initial_cash": 10000.0,
     "markets": [
       "crypto",
@@ -1592,7 +1592,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:41:41.448401",
+          "time": "2026-12-08T09:12:33.962132",
           "equity": 42601.0,
           "type": "current"
         }
@@ -6432,7 +6432,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:41:51.984833",
+          "time": "2026-12-08T09:12:48.545779",
           "equity": 15024.71,
           "type": "current"
         }
@@ -11638,12 +11638,12 @@
           "qty": 178.781332078594,
           "entry": 6.354040145874023,
           "entry_date": "2025-01-23",
-          "current_price": 0.508571982383728,
-          "unrealized_pnl": 1045.0605848918076,
+          "current_price": 0.5280809998512268,
+          "unrealized_pnl": 1041.5727367614236,
           "sl": 2.216727161407471,
           "tp1": false,
           "tp_price": 5.784021091461182,
-          "value": 90.92317646841414,
+          "value": 94.41102459879814,
           "hold_days": 684,
           "chart_id": "open:ma_crypto_ls_trail:DOT/USDT"
         },
@@ -11653,12 +11653,12 @@
           "qty": 52.72471217469674,
           "entry": 19.113391876220703,
           "entry_date": "2025-10-14",
-          "current_price": 7.263047218322754,
-          "unrealized_pnl": 624.8060112586245,
+          "current_price": 7.424956798553467,
+          "unrealized_pnl": 616.2693752426342,
           "sl": 15.446420860290525,
           "tp1": false,
           "tp_price": 16.385600662231447,
-          "value": 382.942074097299,
+          "value": 391.4787101132893,
           "hold_days": 420,
           "chart_id": "open:ma_crypto_ls_trail:LINK/USDT"
         },
@@ -11668,12 +11668,12 @@
           "qty": 4653.109063414529,
           "entry": 0.1963270008563995,
           "entry_date": "2025-10-15",
-          "current_price": 0.04450099915266037,
-          "unrealized_pnl": 706.4629445896584,
+          "current_price": 0.048631999641656876,
+          "unrealized_pnl": 687.2409487733389,
           "sl": 0.13722739219665525,
           "tp1": false,
           "tp_price": 0.1654182031750679,
-          "value": 207.06800248824626,
+          "value": 226.28999830456576,
           "hold_days": 419,
           "chart_id": "open:ma_crypto_ls_trail:DOGE/USDT"
         },
@@ -11683,18 +11683,18 @@
           "qty": 40.570653581267656,
           "entry": 19.956615447998047,
           "entry_date": "2025-10-17",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 592.5750607692645,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 583.2324924985805,
           "sl": 15.985542106628419,
           "tp1": false,
           "tp_price": 16.41163911819458,
-          "value": 217.07787122603887,
+          "value": 226.4204394967229,
           "hold_days": 417,
           "chart_id": "open:ma_crypto_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 10098.03000044208,
-      "current_equity": 10996.04,
+      "current_equity": 11036.63,
       "history_events": 420,
       "equity_curve": [
         {
@@ -13803,8 +13803,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:42:13.453557",
-          "equity": 10996.04,
+          "time": "2026-12-08T09:13:15.043956",
+          "equity": 11036.63,
           "type": "current"
         }
       ],
@@ -18575,15 +18575,15 @@
         "profit_factor": 1.3089203102212201,
         "total_pnl": 3964.945726231437,
         "avg_pnl": 19.06223906842037,
-        "avg_monthly_pnl": 19.584604328165394,
+        "avg_monthly_pnl": 20.382703892118847,
         "max_drawdown": 34.1219,
         "total_trades": 208
       },
       "exposure": {
-        "DOT/USDT": 90.92317646841414,
-        "LINK/USDT": 382.942074097299,
-        "DOGE/USDT": 207.06800248824626,
-        "AVAX/USDT": 217.07787122603887
+        "DOT/USDT": 94.41102459879814,
+        "LINK/USDT": 391.4787101132893,
+        "DOGE/USDT": 226.28999830456576,
+        "AVAX/USDT": 226.4204394967229
       }
     },
     "ma_crypto_ls_tp1": {
@@ -18594,12 +18594,12 @@
           "qty": 1671.5230715358175,
           "entry": 0.1963270008563995,
           "entry_date": "2025-10-15",
-          "current_price": 0.04450099915266037,
-          "unrealized_pnl": 253.78066470683632,
+          "current_price": 0.048631999641656876,
+          "unrealized_pnl": 246.87560208095292,
           "sl": 0.13722739219665525,
           "tp1": true,
           "tp_price": 0.1654182031750679,
-          "value": 74.38444679006767,
+          "value": 81.28950941595107,
           "hold_days": 419,
           "chart_id": "open:ma_crypto_ls_tp1:DOGE/USDT"
         },
@@ -18609,18 +18609,18 @@
           "qty": 14.574079946153788,
           "entry": 19.956615447998047,
           "entry_date": "2025-10-17",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 212.86904566249672,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 209.51294156112684,
           "sl": 15.985542106628419,
           "tp1": true,
           "tp_price": 16.41163911819458,
-          "value": 77.98026333127451,
+          "value": 81.3363674326444,
           "hold_days": 417,
           "chart_id": "open:ma_crypto_ls_tp1:AVAX/USDT"
         }
       ],
       "current_cash": 9581.598495514208,
-      "current_equity": 9733.96,
+      "current_equity": 9744.22,
       "history_events": 643,
       "equity_curve": [
         {
@@ -21844,8 +21844,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:42:31.423865",
-          "equity": 9733.96,
+          "time": "2026-12-08T09:13:40.080888",
+          "equity": 9744.22,
           "type": "current"
         }
       ],
@@ -30312,13 +30312,13 @@
         "profit_factor": 1.0089207850940445,
         "total_pnl": 97.28337912931784,
         "avg_pnl": 0.3785345491413145,
-        "avg_monthly_pnl": -5.231002906976761,
+        "avg_monthly_pnl": -5.0292659883721065,
         "max_drawdown": 20.402299999999997,
         "total_trades": 257
       },
       "exposure": {
-        "DOGE/USDT": 74.38444679006767,
-        "AVAX/USDT": 77.98026333127451
+        "DOGE/USDT": 81.28950941595107,
+        "AVAX/USDT": 81.3363674326444
       }
     },
     "ma_forex_long_trail": {
@@ -30329,12 +30329,12 @@
           "qty": 18.021936860651618,
           "entry": 158.468994140625,
           "entry_date": "2026-11-04",
-          "current_price": 160.93499755859375,
-          "unrealized_pnl": 44.4421578967839,
+          "current_price": 160.74000549316406,
+          "unrealized_pnl": 40.92802320528202,
           "sl": 159.63628278459822,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 2900.360364670099,
+          "value": 2896.846229978597,
           "hold_days": 34,
           "chart_id": "open:ma_forex_long_trail:USD/JPY"
         },
@@ -30344,12 +30344,12 @@
           "qty": 2013.194896998943,
           "entry": 1.4185999631881714,
           "entry_date": "2026-11-11",
-          "current_price": 1.4273099899291992,
-          "unrealized_pnl": 17.534981387761565,
+          "current_price": 1.4229999780654907,
+          "unrealized_pnl": 8.858087497738717,
           "sl": 1.4170263892128354,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 2873.4531881610765,
+          "value": 2864.7762942710538,
           "hold_days": 27,
           "chart_id": "open:ma_forex_long_trail:USD/CAD"
         },
@@ -30359,18 +30359,18 @@
           "qty": 3416.4562123272854,
           "entry": 0.8359299898147583,
           "entry_date": "2026-11-13",
-          "current_price": 0.8528599739074707,
-          "unrealized_pnl": 57.84054932814941,
-          "sl": 0.8352944921879542,
+          "current_price": 0.8535900115966797,
+          "unrealized_pnl": 60.3346911266805,
+          "sl": 0.8360245298771631,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 2913.7587561014648,
+          "value": 2916.252897899996,
           "hold_days": 25,
           "chart_id": "open:ma_forex_long_trail:USD/CHF"
         }
       ],
       "current_cash": 2855.9182067733154,
-      "current_equity": 11543.49,
+      "current_equity": 11533.79,
       "history_events": 195,
       "equity_curve": [
         {
@@ -31354,8 +31354,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:43:05.700387",
-          "equity": 11543.49,
+          "time": "2026-12-08T09:14:24.472447",
+          "equity": 11533.79,
           "type": "current"
         }
       ],
@@ -33623,14 +33623,14 @@
         "profit_factor": 3.0722281138916783,
         "total_pnl": 1423.6728270932674,
         "avg_pnl": 14.829925282221536,
-        "avg_monthly_pnl": 30.566022690305786,
+        "avg_monthly_pnl": 30.373931766428125,
         "max_drawdown": 1.2822899813316826,
         "total_trades": 96
       },
       "exposure": {
-        "USD/JPY": 2900.360364670099,
-        "USD/CAD": 2873.4531881610765,
-        "USD/CHF": 2913.7587561014648
+        "USD/JPY": 2896.846229978597,
+        "USD/CAD": 2864.7762942710538,
+        "USD/CHF": 2916.252897899996
       }
     },
     "ma_forex_long_tp1": {
@@ -35090,7 +35090,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:43:14.332479",
+          "time": "2026-12-08T09:14:36.566728",
           "equity": 10951.85,
           "type": "current"
         }
@@ -39207,12 +39207,12 @@
           "qty": 1904.6242296774496,
           "entry": 1.4185999631881714,
           "entry_date": "2026-11-11",
-          "current_price": 1.4273099899291992,
-          "unrealized_pnl": 16.589327972100122,
+          "current_price": 1.4229999780654907,
+          "unrealized_pnl": 8.38037494628366,
           "sl": 1.4170263892128354,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 2718.4891900798293,
+          "value": 2710.280237054013,
           "hold_days": 27,
           "chart_id": "open:ma_forex_ls_trail:USD/CAD"
         },
@@ -39222,12 +39222,12 @@
           "qty": 2042.0417443985561,
           "entry": 1.3231364488601685,
           "entry_date": "2026-11-13",
-          "current_price": 1.2965795993804932,
-          "unrealized_pnl": 54.230195237206026,
+          "current_price": 1.298515796661377,
+          "unrealized_pnl": 50.27639956425035,
           "sl": 1.3103486469813757,
           "tp1": false,
           "tp_price": 1.3139570837929135,
-          "value": 2647.6696668705235,
+          "value": 2651.623462543479,
           "hold_days": 25,
           "chart_id": "open:ma_forex_ls_trail:GBP/USD"
         },
@@ -39237,18 +39237,18 @@
           "qty": 3232.2083129311686,
           "entry": 0.8359299898147583,
           "entry_date": "2026-11-13",
-          "current_price": 0.8528599739074707,
-          "unrealized_pnl": 54.72123532225748,
-          "sl": 0.8352944921879542,
+          "current_price": 0.8535900115966797,
+          "unrealized_pnl": 57.08086921007182,
+          "sl": 0.8360245298771631,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 2756.6210974299865,
+          "value": 2758.9807313178007,
           "hold_days": 25,
           "chart_id": "open:ma_forex_ls_trail:USD/CHF"
         }
       ],
       "current_cash": 2697.1825568238532,
-      "current_equity": 10819.96,
+      "current_equity": 10818.07,
       "history_events": 355,
       "equity_curve": [
         {
@@ -41032,8 +41032,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:43:31.301595",
-          "equity": 10819.96,
+          "time": "2026-12-08T09:14:59.409713",
+          "equity": 10818.07,
           "type": "current"
         }
       ],
@@ -45000,14 +45000,14 @@
         "profit_factor": 1.4347849343832917,
         "total_pnl": 802.8821431470324,
         "avg_pnl": 4.5618303587899565,
-        "avg_monthly_pnl": 16.23782205595314,
+        "avg_monthly_pnl": 16.200394030579044,
         "max_drawdown": 2.587799261142826,
         "total_trades": 176
       },
       "exposure": {
-        "USD/CAD": 2718.4891900798293,
-        "GBP/USD": 2647.6696668705235,
-        "USD/CHF": 2756.6210974299865
+        "USD/CAD": 2710.280237054013,
+        "GBP/USD": 2651.623462543479,
+        "USD/CHF": 2758.9807313178007
       }
     },
     "ma_forex_ls_tp1": {
@@ -45018,18 +45018,18 @@
           "qty": 984.8776079575345,
           "entry": 1.3231364488601685,
           "entry_date": "2026-11-13",
-          "current_price": 1.2965795993804932,
-          "unrealized_pnl": 26.155246390430896,
+          "current_price": 1.298515796661377,
+          "unrealized_pnl": 24.24832904390019,
           "sl": 1.3103486469813757,
           "tp1": true,
           "tp_price": 1.3139570837929135,
-          "value": 1276.9722143643985,
+          "value": 1278.8791317109292,
           "hold_days": 25,
           "chart_id": "open:ma_forex_ls_tp1:GBP/USD"
         }
       ],
       "current_cash": 9174.027417050344,
-      "current_equity": 10451.0,
+      "current_equity": 10452.91,
       "history_events": 540,
       "equity_curve": [
         {
@@ -47738,8 +47738,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:43:47.602152",
-          "equity": 10451.0,
+          "time": "2026-12-08T09:15:21.253019",
+          "equity": 10452.91,
           "type": "current"
         }
       ],
@@ -55030,12 +55030,12 @@
         "profit_factor": 1.241108473167542,
         "total_pnl": 468.1143266951585,
         "avg_pnl": 2.283484520464188,
-        "avg_monthly_pnl": 8.931237800910866,
+        "avg_monthly_pnl": 8.969061890045541,
         "max_drawdown": 3.431662179902465,
         "total_trades": 205
       },
       "exposure": {
-        "GBP/USD": 1276.9722143643985
+        "GBP/USD": 1278.8791317109292
       }
     },
     "ma_commodities_long_trail": {
@@ -55960,7 +55960,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:44:15.981550",
+          "time": "2026-12-08T09:16:01.421253",
           "equity": 13946.48,
           "type": "current"
         }
@@ -59365,7 +59365,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:44:23.852638",
+          "time": "2026-12-08T09:16:12.100707",
           "equity": 9821.25,
           "type": "current"
         }
@@ -62734,12 +62734,12 @@
           "qty": 90.9781026545249,
           "entry": 3.509000062942505,
           "entry_date": "2026-02-05",
-          "current_price": 3.5840001106262207,
-          "unrealized_pnl": -6.823362037263361,
+          "current_price": 3.4769999980926514,
+          "unrealized_pnl": 2.911305184861427,
           "sl": 4.7788001537323,
           "tp1": false,
           "tp_price": 2.23919997215271,
-          "value": 326.06552997838094,
+          "value": 316.3308627562561,
           "hold_days": 306,
           "chart_id": "open:ma_commodities_ls_trail:NG/USD"
         },
@@ -62749,12 +62749,12 @@
           "qty": 1.0383354215199287,
           "entry": 1306.199951171875,
           "entry_date": "2026-09-18",
-          "current_price": 956.2999877929688,
-          "unrealized_pnl": 363.31352596484425,
+          "current_price": 940.5999755859375,
+          "unrealized_pnl": 379.61540475770005,
           "sl": 988.6643633161273,
           "tp1": false,
           "tp_price": 1271.1856427873884,
-          "value": 992.9601509245149,
+          "value": 976.6582721316591,
           "hold_days": 81,
           "chart_id": "open:ma_commodities_ls_trail:PA/USD"
         },
@@ -62764,12 +62764,12 @@
           "qty": 0.6230992638018006,
           "entry": 4376.10009765625,
           "entry_date": "2026-09-22",
-          "current_price": 3783.300048828125,
-          "unrealized_pnl": 369.37327400647615,
+          "current_price": 3784.800048828125,
+          "unrealized_pnl": 368.43862511077344,
           "sl": 3986.149658203125,
           "tp1": false,
           "tp_price": 4281.950146484375,
-          "value": 2357.371475166121,
+          "value": 2358.3061240618235,
           "hold_days": 77,
           "chart_id": "open:ma_commodities_ls_trail:XAU/USD"
         },
@@ -62779,18 +62779,18 @@
           "qty": 14.897091615755944,
           "entry": 90.33999633789062,
           "entry_date": "2026-11-06",
-          "current_price": 83.1500015258789,
-          "unrealized_pnl": 107.11001143134851,
+          "current_price": 81.58999633789062,
+          "unrealized_pnl": 130.3495516378645,
           "sl": 97.64049606323242,
           "tp1": false,
           "tp_price": 85.47299652099609,
-          "value": 1238.6931905812646,
+          "value": 1215.4536503747486,
           "hold_days": 32,
           "chart_id": "open:ma_commodities_ls_trail:CL/USD"
         }
       ],
       "current_cash": 5127.557528906094,
-      "current_equity": 10042.65,
+      "current_equity": 9994.31,
       "history_events": 284,
       "equity_curve": [
         {
@@ -64219,8 +64219,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:44:39.183345",
-          "equity": 10042.65,
+          "time": "2026-12-08T09:16:29.678757",
+          "equity": 9994.31,
           "type": "current"
         }
       ],
@@ -67385,15 +67385,15 @@
         "profit_factor": 1.1353410727931206,
         "total_pnl": 875.6213249217881,
         "avg_pnl": 6.254438035155629,
-        "avg_monthly_pnl": 0.8402326051779864,
+        "avg_monthly_pnl": -0.11209668284790647,
         "max_drawdown": 25.449700000000004,
         "total_trades": 140
       },
       "exposure": {
-        "NG/USD": 326.06552997838094,
-        "PA/USD": 992.9601509245149,
-        "XAU/USD": 2357.371475166121,
-        "CL/USD": 1238.6931905812646
+        "NG/USD": 316.3308627562561,
+        "PA/USD": 976.6582721316591,
+        "XAU/USD": 2358.3061240618235,
+        "CL/USD": 1215.4536503747486
       }
     },
     "ma_commodities_ls_tp1": {
@@ -67404,12 +67404,12 @@
           "qty": 59.99689301694206,
           "entry": 3.509000062942505,
           "entry_date": "2026-02-05",
-          "current_price": 3.5840001106262207,
-          "unrealized_pnl": -4.499769837145451,
+          "current_price": 3.4769999980926514,
+          "unrealized_pnl": 1.9199044673318695,
           "sl": 4.7788001537323,
           "tp1": false,
           "tp_price": 2.23919997215271,
-          "value": 215.02887120994987,
+          "value": 208.60919690547254,
           "hold_days": 306,
           "chart_id": "open:ma_commodities_ls_tp1:NG/USD"
         },
@@ -67419,12 +67419,12 @@
           "qty": 0.35928966079159097,
           "entry": 1306.199951171875,
           "entry_date": "2026-09-18",
-          "current_price": 956.2999877929688,
-          "unrealized_pnl": 125.71543915339733,
+          "current_price": 940.5999755859375,
+          "unrealized_pnl": 131.35629121368544,
           "sl": 988.6643633161273,
           "tp1": true,
           "tp_price": 1271.1856427873884,
-          "value": 343.58869822913834,
+          "value": 337.9478461688502,
           "hold_days": 81,
           "chart_id": "open:ma_commodities_ls_tp1:PA/USD"
         },
@@ -67434,12 +67434,12 @@
           "qty": 0.21617785056957342,
           "entry": 4376.10009765625,
           "entry_date": "2026-09-22",
-          "current_price": 3783.300048828125,
-          "unrealized_pnl": 128.15024037320222,
+          "current_price": 3784.800048828125,
+          "unrealized_pnl": 127.82597359734787,
           "sl": 3986.149658203125,
           "tp1": true,
           "tp_price": 4281.950146484375,
-          "value": 817.8656726154262,
+          "value": 818.1899393912806,
           "hold_days": 77,
           "chart_id": "open:ma_commodities_ls_tp1:XAU/USD"
         },
@@ -67449,18 +67449,18 @@
           "qty": 5.17817087443569,
           "entry": 90.33999633789062,
           "entry_date": "2026-11-06",
-          "current_price": 83.1500015258789,
-          "unrealized_pnl": 37.231021722902796,
+          "current_price": 81.58999633789062,
+          "unrealized_pnl": 45.30899515131229,
           "sl": 90.33999633789062,
           "tp1": true,
           "tp_price": 85.47299652099609,
-          "value": 430.5649161105893,
+          "value": 422.4869426821798,
           "hold_days": 32,
           "chart_id": "open:ma_commodities_ls_tp1:CL/USD"
         }
       ],
       "current_cash": 5492.204076438392,
-      "current_equity": 7299.25,
+      "current_equity": 7279.44,
       "history_events": 430,
       "equity_curve": [
         {
@@ -69619,8 +69619,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:44:51.820494",
-          "equity": 7299.25,
+          "time": "2026-12-08T09:16:46.760251",
+          "equity": 7279.44,
           "type": "current"
         }
       ],
@@ -75221,15 +75221,15 @@
         "profit_factor": 0.5203084922203195,
         "total_pnl": -2472.2864037397594,
         "avg_pnl": -14.542861198469174,
-        "avg_monthly_pnl": -53.20652305825242,
-        "max_drawdown": 27.0075,
+        "avg_monthly_pnl": -53.5967928802589,
+        "max_drawdown": 27.2056,
         "total_trades": 170
       },
       "exposure": {
-        "NG/USD": 215.02887120994987,
-        "PA/USD": 343.58869822913834,
-        "XAU/USD": 817.8656726154262,
-        "CL/USD": 430.5649161105893
+        "NG/USD": 208.60919690547254,
+        "PA/USD": 337.9478461688502,
+        "XAU/USD": 818.1899393912806,
+        "CL/USD": 422.4869426821798
       }
     },
     "ma_stocks_long_trail": {
@@ -75254,7 +75254,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:12.891357",
+          "time": "2026-12-08T09:17:16.255811",
           "equity": 9903.3,
           "type": "current"
         }
@@ -75313,14 +75313,14 @@
       },
       "assets": [
         {
-          "symbol": "WSM",
+          "symbol": "OKTA",
           "params": {
             "short_window": 20,
-            "long_window": 63,
-            "trend_window": 180,
+            "long_window": 70,
+            "trend_window": 200,
             "atr_period": 14,
-            "sl_atr": 2.0,
-            "trail_atr": 5.5
+            "sl_atr": 1.5,
+            "trail_atr": 5.0
           },
           "wins": 0,
           "losses": 0,
@@ -75377,7 +75377,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:12.965493",
+          "time": "2026-12-08T09:17:16.359301",
           "equity": 10032.23,
           "type": "current"
         }
@@ -75457,14 +75457,14 @@
       },
       "assets": [
         {
-          "symbol": "WSM",
+          "symbol": "OKTA",
           "params": {
             "short_window": 20,
-            "long_window": 63,
-            "trend_window": 180,
+            "long_window": 70,
+            "trend_window": 200,
             "atr_period": 14,
-            "sl_atr": 2.0,
-            "trail_atr": 5.5
+            "sl_atr": 1.5,
+            "trail_atr": 5.0
           },
           "wins": 0,
           "losses": 0,
@@ -75537,7 +75537,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:13.332368",
+          "time": "2026-12-08T09:17:17.307842",
           "equity": 9630.41,
           "type": "current"
         }
@@ -75595,6 +75595,26 @@
         "trades_in_window": 1
       },
       "assets": [
+        {
+          "symbol": "OKTA",
+          "params": {
+            "short_window": 20,
+            "long_window": 70,
+            "trend_window": 200,
+            "atr_period": 14,
+            "sl_atr": 1.5,
+            "trail_atr": 5.0
+          },
+          "wins": 0,
+          "losses": 0,
+          "trades": 0,
+          "win_rate": 0.0,
+          "pnl": 0.0,
+          "avg_pnl": 0.0,
+          "profit_factor": 0.0,
+          "return_pct": 0.0,
+          "share_pct": -0.0
+        },
         {
           "symbol": "WSM",
           "params": {
@@ -75688,7 +75708,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:13.482258",
+          "time": "2026-12-08T09:17:17.519710",
           "equity": 9962.32,
           "type": "current"
         }
@@ -75789,6 +75809,26 @@
       },
       "assets": [
         {
+          "symbol": "OKTA",
+          "params": {
+            "short_window": 20,
+            "long_window": 70,
+            "trend_window": 200,
+            "atr_period": 14,
+            "sl_atr": 1.5,
+            "trail_atr": 5.0
+          },
+          "wins": 0,
+          "losses": 0,
+          "trades": 0,
+          "win_rate": 0.0,
+          "pnl": 0.0,
+          "avg_pnl": 0.0,
+          "profit_factor": 0.0,
+          "return_pct": 0.0,
+          "share_pct": 0.0
+        },
+        {
           "symbol": "WSM",
           "params": {
             "short_window": 20,
@@ -75870,7 +75910,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:13.701144",
+          "time": "2026-12-08T09:17:17.939225",
           "equity": 9845.59,
           "type": "current"
         }
@@ -76375,7 +76415,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:13.921553",
+          "time": "2026-12-08T09:17:18.263141",
           "equity": 9754.81,
           "type": "current"
         }
@@ -76940,18 +76980,18 @@
           "qty": 324.50868814066285,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 1491.509459508599,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 1416.7819334333456,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 1736.3204434166416,
+          "value": 1811.0479694918952,
           "hold_days": 53,
           "chart_id": "open:ma_crypto_r2_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 6075.5420218972085,
-      "current_equity": 7811.86,
+      "current_equity": 7886.59,
       "history_events": 13,
       "equity_curve": [
         {
@@ -77025,8 +77065,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:14.768540",
-          "equity": 7811.86,
+          "time": "2026-12-08T09:17:19.472608",
+          "equity": 7886.59,
           "type": "current"
         }
       ],
@@ -77512,12 +77552,12 @@
         "profit_factor": 0.08676795634960816,
         "total_pnl": -696.6280751775498,
         "avg_pnl": -116.1046791962583,
-        "avg_monthly_pnl": -1305.9119852941178,
-        "max_drawdown": 21.881400000000003,
+        "avg_monthly_pnl": -1261.3120955882353,
+        "max_drawdown": 21.134099999999997,
         "total_trades": 6
       },
       "exposure": {
-        "AVAX/USDT": 1736.3204434166416
+        "AVAX/USDT": 1811.0479694918952
       }
     },
     "ma_crypto_r2_ls_tp1": {
@@ -77622,7 +77662,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:15.215265",
+          "time": "2026-12-08T09:17:20.112071",
           "equity": 9750.38,
           "type": "current"
         }
@@ -78275,7 +78315,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:16.114026",
+          "time": "2026-12-08T09:17:21.371412",
           "equity": 9845.59,
           "type": "current"
         }
@@ -78780,7 +78820,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:16.326240",
+          "time": "2026-12-08T09:17:21.691913",
           "equity": 9802.72,
           "type": "current"
         }
@@ -79345,18 +79385,18 @@
           "qty": 486.76303221099425,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 2237.2641892628985,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 2125.172900150018,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 2604.4806651249623,
+          "value": 2716.571954237843,
           "hold_days": 53,
           "chart_id": "open:ma_crypto_r3_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 4190.515606293497,
-      "current_equity": 6795.0,
+      "current_equity": 6907.09,
       "history_events": 13,
       "equity_curve": [
         {
@@ -79430,8 +79470,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:17.183129",
-          "equity": 6795.0,
+          "time": "2026-12-08T09:17:22.905851",
+          "equity": 6907.09,
           "type": "current"
         }
       ],
@@ -79917,12 +79957,12 @@
         "profit_factor": 0.01908881940367918,
         "total_pnl": -967.7395393186423,
         "avg_pnl": -161.28992321977373,
-        "avg_monthly_pnl": -1912.7879901960785,
-        "max_drawdown": 32.05,
+        "avg_monthly_pnl": -1845.8911397058823,
+        "max_drawdown": 30.9291,
         "total_trades": 6
       },
       "exposure": {
-        "AVAX/USDT": 2604.4806651249623
+        "AVAX/USDT": 2716.571954237843
       }
     },
     "ma_crypto_r3_ls_tp1": {
@@ -80037,7 +80077,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:17.618165",
+          "time": "2026-12-08T09:17:23.541425",
           "equity": 9450.77,
           "type": "current"
         }
@@ -80711,7 +80751,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:18.606114",
+          "time": "2026-12-08T09:17:24.907493",
           "equity": 9845.59,
           "type": "current"
         }
@@ -81216,7 +81256,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:18.825551",
+          "time": "2026-12-08T09:17:25.227793",
           "equity": 9845.72,
           "type": "current"
         }
@@ -81781,18 +81821,18 @@
           "qty": 811.2717203516571,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 3728.773648771498,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 3541.954833583364,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 4340.801108541604,
+          "value": 4527.619923729738,
           "hold_days": 53,
           "chart_id": "open:ma_crypto_r5_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 1470.7078233879572,
-      "current_equity": 5811.51,
+      "current_equity": 5998.33,
       "history_events": 11,
       "equity_curve": [
         {
@@ -81856,8 +81896,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:19.696479",
-          "equity": 5811.51,
+          "time": "2026-12-08T09:17:26.434368",
+          "equity": 5998.33,
           "type": "current"
         }
       ],
@@ -82322,12 +82362,12 @@
         "profit_factor": 0.0,
         "total_pnl": -459.7174192989406,
         "avg_pnl": -91.94348385978813,
-        "avg_monthly_pnl": -2499.748321078431,
-        "max_drawdown": 41.884899999999995,
+        "avg_monthly_pnl": -2388.251580882353,
+        "max_drawdown": 40.0167,
         "total_trades": 5
       },
       "exposure": {
-        "AVAX/USDT": 4340.801108541604
+        "AVAX/USDT": 4527.619923729738
       }
     },
     "ma_crypto_r5_ls_tp1": {
@@ -82427,7 +82467,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:20.051464",
+          "time": "2026-12-08T09:17:26.954120",
           "equity": 9559.75,
           "type": "current"
         }
@@ -83059,7 +83099,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:20.887915",
+          "time": "2026-12-08T09:17:28.089745",
           "equity": 9845.59,
           "type": "current"
         }
@@ -83564,7 +83604,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:21.115368",
+          "time": "2026-12-08T09:17:28.411328",
           "equity": 9845.72,
           "type": "current"
         }
@@ -84129,18 +84169,18 @@
           "qty": 1005.3463097500114,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 4620.78084770486,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 4389.270736197648,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 5379.219152295139,
+          "value": 5610.729263802352,
           "hold_days": 53,
           "chart_id": "open:ma_crypto_r10_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 5379.22,
+      "current_equity": 5610.73,
       "history_events": 1,
       "equity_curve": [
         {
@@ -84154,8 +84194,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:21.982392",
-          "equity": 5379.22,
+          "time": "2026-12-08T09:17:29.622333",
+          "equity": 5610.73,
           "type": "current"
         }
       ],
@@ -84495,12 +84535,12 @@
         "profit_factor": 0.0,
         "total_pnl": 0,
         "avg_pnl": 0.0,
-        "avg_monthly_pnl": -2757.7449264705883,
-        "max_drawdown": 46.2078,
+        "avg_monthly_pnl": -2619.5765808823535,
+        "max_drawdown": 43.892700000000005,
         "total_trades": 0
       },
       "exposure": {
-        "AVAX/USDT": 5379.219152295139
+        "AVAX/USDT": 5610.729263802352
       }
     },
     "ma_crypto_r10_ls_tp1": {
@@ -84575,7 +84615,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:21.982573",
+          "time": "2026-12-08T09:17:29.622528",
           "equity": 9584.05,
           "type": "current"
         }
@@ -85132,7 +85172,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:22.468379",
+          "time": "2026-12-08T09:17:30.339904",
           "equity": 9845.59,
           "type": "current"
         }
@@ -85637,7 +85677,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:22.804689",
+          "time": "2026-12-08T09:17:30.659465",
           "equity": 9845.72,
           "type": "current"
         }
@@ -86202,18 +86242,18 @@
           "qty": 1005.3463097500114,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.350613117218018,
-          "unrealized_pnl": 4620.78084770486,
+          "current_price": 5.580892086029053,
+          "unrealized_pnl": 4389.270736197648,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 5379.219152295139,
+          "value": 5610.729263802352,
           "hold_days": 53,
           "chart_id": "open:ma_crypto_r15_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 5379.22,
+      "current_equity": 5610.73,
       "history_events": 1,
       "equity_curve": [
         {
@@ -86227,8 +86267,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:23.549391",
-          "equity": 5379.22,
+          "time": "2026-12-08T09:17:31.870367",
+          "equity": 5610.73,
           "type": "current"
         }
       ],
@@ -86568,12 +86608,12 @@
         "profit_factor": 0.0,
         "total_pnl": 0,
         "avg_pnl": 0.0,
-        "avg_monthly_pnl": -2757.7449264705883,
-        "max_drawdown": 46.2078,
+        "avg_monthly_pnl": -2619.5765808823535,
+        "max_drawdown": 43.892700000000005,
         "total_trades": 0
       },
       "exposure": {
-        "AVAX/USDT": 5379.219152295139
+        "AVAX/USDT": 5610.729263802352
       }
     },
     "ma_crypto_r15_ls_tp1": {
@@ -86648,7 +86688,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:23.549559",
+          "time": "2026-12-08T09:17:31.870573",
           "equity": 9584.05,
           "type": "current"
         }
@@ -87225,7 +87265,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:24.154305",
+          "time": "2026-12-08T09:17:32.685789",
           "equity": 9763.84,
           "type": "current"
         }
@@ -87719,7 +87759,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:24.516210",
+          "time": "2026-12-08T09:17:33.206862",
           "equity": 9957.72,
           "type": "current"
         }
@@ -88089,7 +88129,7 @@
         "profit_factor": 0.0,
         "total_pnl": -42.27978325832646,
         "avg_pnl": -42.27978325832646,
-        "avg_monthly_pnl": -71.49430555555666,
+        "avg_monthly_pnl": -67.7314473684221,
         "max_drawdown": 0.4228000000000066,
         "total_trades": 1
       },
@@ -88103,18 +88143,18 @@
           "qty": 2990.6810743253736,
           "entry": 0.8359299898147583,
           "entry_date": "2026-11-13",
-          "current_price": 0.8528599739074707,
-          "unrealized_pnl": 50.632183014704616,
-          "sl": 0.8388075885318574,
+          "current_price": 0.8535900115966797,
+          "unrealized_pnl": 52.81549291536615,
+          "sl": 0.8395376262210664,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 2550.6321830147044,
+          "value": 2552.815492915366,
           "hold_days": 25,
           "chart_id": "open:hold_forex_long_trail:USD/CHF"
         }
       ],
       "current_cash": 7504.101133238175,
-      "current_equity": 10054.73,
+      "current_equity": 10056.92,
       "history_events": 3,
       "equity_curve": [
         {
@@ -88138,8 +88178,8 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:24.671956",
-          "equity": 10054.73,
+          "time": "2026-12-08T09:17:33.431904",
+          "equity": 10056.92,
           "type": "current"
         }
       ],
@@ -88388,12 +88428,12 @@
         "profit_factor": "\u221e",
         "total_pnl": 4.101133238175407,
         "avg_pnl": 4.101133238175407,
-        "avg_monthly_pnl": 66.63377499999947,
+        "avg_monthly_pnl": 66.63471153846163,
         "max_drawdown": 0.0,
         "total_trades": 1
       },
       "exposure": {
-        "USD/CHF": 2550.6321830147044
+        "USD/CHF": 2552.815492915366
       }
     },
     "hold_forex_long_tp1": {
@@ -88438,7 +88478,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:24.755643",
+          "time": "2026-12-08T09:17:33.550441",
           "equity": 10019.44,
           "type": "current"
         }
@@ -88757,7 +88797,7 @@
         "profit_factor": "\u221e",
         "total_pnl": 19.43858390665764,
         "avg_pnl": 9.71929195332882,
-        "avg_monthly_pnl": 23.66820000000062,
+        "avg_monthly_pnl": 22.757884615385212,
         "max_drawdown": 0.0,
         "total_trades": 2
       },
@@ -88770,12 +88810,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-08T03:45:25.195336",
+          "time": "2026-12-08T09:17:34.003920",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-08T03:45:25.195342",
+          "time": "2026-12-08T09:17:34.003926",
           "equity": 10000.0,
           "type": "current"
         }
@@ -88969,12 +89009,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-08T03:45:25.195401",
+          "time": "2026-12-08T09:17:34.003997",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-08T03:45:25.195402",
+          "time": "2026-12-08T09:17:34.003999",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89168,12 +89208,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-08T03:45:25.195460",
+          "time": "2026-12-08T09:17:34.004057",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-08T03:45:25.195461",
+          "time": "2026-12-08T09:17:34.004058",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89203,14 +89243,14 @@
       },
       "assets": [
         {
-          "symbol": "WSM",
+          "symbol": "OKTA",
           "params": {
             "short_window": 20,
-            "long_window": 63,
-            "trend_window": 180,
+            "long_window": 70,
+            "trend_window": 200,
             "atr_period": 14,
-            "sl_atr": 2.0,
-            "trail_atr": 5.5
+            "sl_atr": 1.5,
+            "trail_atr": 5.0
           },
           "wins": 0,
           "losses": 0,
@@ -89247,12 +89287,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-08T03:45:25.195487",
+          "time": "2026-12-08T09:17:34.004089",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-08T03:45:25.195488",
+          "time": "2026-12-08T09:17:34.004090",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89282,14 +89322,14 @@
       },
       "assets": [
         {
-          "symbol": "WSM",
+          "symbol": "OKTA",
           "params": {
             "short_window": 20,
-            "long_window": 63,
-            "trend_window": 180,
+            "long_window": 70,
+            "trend_window": 200,
             "atr_period": 14,
-            "sl_atr": 2.0,
-            "trail_atr": 5.5
+            "sl_atr": 1.5,
+            "trail_atr": 5.0
           },
           "wins": 0,
           "losses": 0,
@@ -89471,7 +89511,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:25.195543",
+          "time": "2026-12-08T09:17:34.004154",
           "equity": 12587.56,
           "type": "current"
         }
@@ -90259,7 +90299,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:26.401277",
+          "time": "2026-12-08T09:17:35.664704",
           "equity": 13109.91,
           "type": "current"
         }
@@ -90924,7 +90964,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:27.116131",
+          "time": "2026-12-08T09:17:36.752808",
           "equity": 13124.42,
           "type": "current"
         }
@@ -91569,7 +91609,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-08T03:45:27.906482",
+          "time": "2026-12-08T09:17:37.849532",
           "equity": 12839.58,
           "type": "current"
         }
