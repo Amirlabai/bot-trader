@@ -1,6 +1,6 @@
 window.REPORT_DATA = {
   "metadata": {
-    "last_updated": "2026-12-13T11:00:34.679173",
+    "last_updated": "2026-12-14T11:47:38.619169",
     "initial_cash": 10000.0,
     "markets": [
       "crypto",
@@ -368,18 +368,18 @@ window.REPORT_DATA = {
           "qty": 1145.5685935805982,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 140.6691232117121,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 529.757302571875,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 10790.91865663146,
-          "hold_days": 2,
+          "value": 11180.006835991624,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 31950.748600259245,
-      "current_equity": 42741.67,
+      "current_equity": 43130.76,
       "history_events": 245,
       "equity_curve": [
         {
@@ -1613,8 +1613,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:00:34.867047",
-          "equity": 42741.67,
+          "time": "2026-12-14T11:47:38.820748",
+          "equity": 43130.76,
           "type": "current"
         }
       ],
@@ -4555,12 +4555,12 @@ window.REPORT_DATA = {
         "profit_factor": 4.03571215820724,
         "total_pnl": 32600.998133678968,
         "avg_pnl": 267.22129617769644,
-        "avg_monthly_pnl": 641.7093242916935,
+        "avg_monthly_pnl": 648.917314993565,
         "max_drawdown": 22.9963,
         "total_trades": 122
       },
       "exposure": {
-        "LEO/USDT": 10790.91865663146
+        "LEO/USDT": 11180.006835991624
       }
     },
     "ma_crypto_long_tp1": {
@@ -4568,22 +4568,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 404.0243302773128,
+          "qty": 202.0121651386564,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 49.611824743439215,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 93.41860477866653,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 3805.7901619801573,
-          "hold_days": 2,
+          "value": 1971.5077733970256,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_long_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 11268.535011710155,
-      "current_equity": 15074.33,
-      "history_events": 377,
+      "current_cash": 13187.591587177501,
+      "current_equity": 15159.1,
+      "history_events": 378,
       "equity_curve": [
         {
           "time": "2022-09-11T23:59:59",
@@ -6476,12 +6476,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:00:55.005936",
-          "equity": 15074.33,
+          "time": "2026-12-14T11:47:02.864073",
+          "equity": 15065.68,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:48:00.398025",
+          "equity": 15159.1,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:02.864073",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 202.0121651386564,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 40.967406848987366,
+          "pnl_pct": 2.181334493245897,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_long_tp1:228"
+        },
         {
           "time": "2026-12-04T12:16:29.216006",
           "symbol": "LEO/USDT",
@@ -11668,12 +11694,12 @@ window.REPORT_DATA = {
         "profit_factor": 1.749382491265211,
         "total_pnl": 5024.713348946868,
         "avg_pnl": 33.95076587126262,
-        "avg_monthly_pnl": 99.45262033161623,
+        "avg_monthly_pnl": 101.04897442084942,
         "max_drawdown": 13.389400000000004,
         "total_trades": 148
       },
       "exposure": {
-        "LEO/USDT": 3805.7901619801573
+        "LEO/USDT": 1971.5077733970256
       }
     },
     "ma_crypto_ls_trail": {
@@ -11684,13 +11710,13 @@ window.REPORT_DATA = {
           "qty": 178.781332078594,
           "entry": 6.354040145874023,
           "entry_date": "2025-01-23",
-          "current_price": 0.5382440090179443,
-          "unrealized_pnl": 1039.7557804446708,
+          "current_price": 0.5565530061721802,
+          "unrealized_pnl": 1036.4824735444133,
           "sl": 2.216727161407471,
           "tp1": false,
           "tp_price": 5.784021091461182,
-          "value": 96.22798091555086,
-          "hold_days": 689,
+          "value": 99.50128781580833,
+          "hold_days": 690,
           "chart_id": "open:ma_crypto_ls_trail:DOT/USDT"
         },
         {
@@ -11699,13 +11725,13 @@ window.REPORT_DATA = {
           "qty": 52.72471217469674,
           "entry": 19.113391876220703,
           "entry_date": "2025-10-14",
-          "current_price": 7.128314018249512,
-          "unrealized_pnl": 631.909780452862,
+          "current_price": 7.210020065307617,
+          "unrealized_pnl": 627.6018526387912,
           "sl": 15.311687660217283,
           "tp1": false,
           "tp_price": 16.385600662231447,
-          "value": 375.8383049030615,
-          "hold_days": 425,
+          "value": 380.1462327171323,
+          "hold_days": 426,
           "chart_id": "open:ma_crypto_ls_trail:LINK/USDT"
         },
         {
@@ -11714,13 +11740,13 @@ window.REPORT_DATA = {
           "qty": 4653.109063414529,
           "entry": 0.1963270008563995,
           "entry_date": "2025-10-15",
-          "current_price": 0.0475349985063076,
-          "unrealized_pnl": 692.3454146988086,
+          "current_price": 0.04788300022482872,
+          "unrealized_pnl": 690.7261247482742,
           "sl": 0.13722739219665525,
           "tp1": false,
           "tp_price": 0.1654182031750679,
-          "value": 221.18553237909603,
-          "hold_days": 424,
+          "value": 222.80482232963047,
+          "hold_days": 425,
           "chart_id": "open:ma_crypto_ls_trail:DOGE/USDT"
         },
         {
@@ -11729,13 +11755,13 @@ window.REPORT_DATA = {
           "qty": 40.570653581267656,
           "entry": 19.956615447998047,
           "entry_date": "2025-10-17",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 577.6823573207087,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 576.4604508392042,
           "sl": 15.985542106628419,
           "tp1": false,
           "tp_price": 16.41163911819458,
-          "value": 231.9705746745947,
-          "hold_days": 422,
+          "value": 233.19248115609918,
+          "hold_days": 423,
           "chart_id": "open:ma_crypto_ls_trail:AVAX/USDT"
         },
         {
@@ -11744,18 +11770,18 @@ window.REPORT_DATA = {
           "qty": 375.52648848339953,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 46.11245644629864,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 173.6586536136192,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 3537.3488880041573,
-          "hold_days": 2,
+          "value": 3664.8950851714776,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_ls_trail:LEO/USDT"
         }
       ],
       "current_cash": 6606.793568884223,
-      "current_equity": 11069.36,
+      "current_equity": 11207.33,
       "history_events": 421,
       "equity_curve": [
         {
@@ -13869,8 +13895,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:01:31.599941",
-          "equity": 11069.36,
+          "time": "2026-12-14T11:48:39.058657",
+          "equity": 11207.33,
           "type": "current"
         }
       ],
@@ -18641,16 +18667,16 @@ window.REPORT_DATA = {
         "profit_factor": 1.3089203102212201,
         "total_pnl": 3964.945726231437,
         "avg_pnl": 19.06223906842037,
-        "avg_monthly_pnl": 20.958560849967817,
+        "avg_monthly_pnl": 23.64743042149292,
         "max_drawdown": 34.1219,
         "total_trades": 208
       },
       "exposure": {
-        "DOT/USDT": 96.22798091555086,
-        "LINK/USDT": 375.8383049030615,
-        "DOGE/USDT": 221.18553237909603,
-        "AVAX/USDT": 231.9705746745947,
-        "LEO/USDT": 3537.3488880041573
+        "DOT/USDT": 99.50128781580833,
+        "LINK/USDT": 380.1462327171323,
+        "DOGE/USDT": 222.80482232963047,
+        "AVAX/USDT": 233.19248115609918,
+        "LEO/USDT": 3664.8950851714776
       }
     },
     "ma_crypto_ls_tp1": {
@@ -18661,13 +18687,13 @@ window.REPORT_DATA = {
           "qty": 1671.5230715358175,
           "entry": 0.1963270008563995,
           "entry_date": "2025-10-15",
-          "current_price": 0.0475349985063076,
-          "unrealized_pnl": 248.7092647881902,
+          "current_price": 0.04788300022482872,
+          "unrealized_pnl": 248.12757188674803,
           "sl": 0.13722739219665525,
           "tp1": true,
           "tp_price": 0.1654182031750679,
-          "value": 79.45584670871378,
-          "hold_days": 424,
+          "value": 80.03753961015595,
+          "hold_days": 425,
           "chart_id": "open:ma_crypto_ls_tp1:DOGE/USDT"
         },
         {
@@ -18676,34 +18702,34 @@ window.REPORT_DATA = {
           "qty": 14.574079946153788,
           "entry": 19.956615447998047,
           "entry_date": "2025-10-17",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 207.5191823619501,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 207.08024038847418,
           "sl": 15.985542106628419,
           "tp1": true,
           "tp_price": 16.41163911819458,
-          "value": 83.33012663182112,
-          "hold_days": 422,
+          "value": 83.76906860529702,
+          "hold_days": 423,
           "chart_id": "open:ma_crypto_ls_tp1:AVAX/USDT"
         },
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 274.30112682288575,
+          "qty": 137.15056341144287,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 33.68257407053751,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 63.42397384687643,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 2583.8358030717586,
-          "hold_days": 2,
+          "value": 1338.500588347487,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_ls_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 7031.4452665129875,
-      "current_equity": 9778.07,
-      "history_events": 644,
+      "current_cash": 8334.335567021011,
+      "current_equity": 9836.64,
+      "history_events": 645,
       "equity_curve": [
         {
           "time": "2022-09-11T23:59:59",
@@ -21931,12 +21957,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:02:06.166483",
-          "equity": 9778.07,
+          "time": "2026-12-14T11:47:03.885650",
+          "equity": 10228.43,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:49:15.550627",
+          "equity": 9836.64,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:03.885650",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 137.15056341144287,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 27.813686007413935,
+          "pnl_pct": 2.181334493245905,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_ls_tp1:384"
+        },
         {
           "time": "2026-12-04T12:16:30.125669",
           "symbol": "LEO/USDT",
@@ -30399,14 +30451,14 @@ window.REPORT_DATA = {
         "profit_factor": 1.0089207850940445,
         "total_pnl": 97.28337912931784,
         "avg_pnl": 0.3785345491413145,
-        "avg_monthly_pnl": -4.349642224726342,
+        "avg_monthly_pnl": -3.199658944658956,
         "max_drawdown": 20.402299999999997,
         "total_trades": 257
       },
       "exposure": {
-        "DOGE/USDT": 79.45584670871378,
-        "AVAX/USDT": 83.33012663182112,
-        "LEO/USDT": 2583.8358030717586
+        "DOGE/USDT": 80.03753961015595,
+        "AVAX/USDT": 83.76906860529702,
+        "LEO/USDT": 1338.500588347487
       }
     },
     "ma_forex_long_trail": {
@@ -30423,7 +30475,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2911.624075208006,
-          "hold_days": 39,
+          "hold_days": 40,
           "chart_id": "open:ma_forex_long_trail:USD/JPY"
         },
         {
@@ -30438,7 +30490,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2900.3898378697245,
-          "hold_days": 32,
+          "hold_days": 33,
           "chart_id": "open:ma_forex_long_trail:USD/CAD"
         },
         {
@@ -30453,7 +30505,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2955.4055074018065,
-          "hold_days": 30,
+          "hold_days": 31,
           "chart_id": "open:ma_forex_long_trail:USD/CHF"
         }
       ],
@@ -31442,7 +31494,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:03:07.162790",
+          "time": "2026-12-14T11:50:19.637744",
           "equity": 11623.34,
           "type": "current"
         }
@@ -33711,7 +33763,7 @@ window.REPORT_DATA = {
         "profit_factor": 3.0722281138916783,
         "total_pnl": 1423.6728270932674,
         "avg_pnl": 14.829925282221536,
-        "avg_monthly_pnl": 32.043068255512324,
+        "avg_monthly_pnl": 32.02230152300713,
         "max_drawdown": 1.2822899813316826,
         "total_trades": 96
       },
@@ -35178,7 +35230,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:03:23.765030",
+          "time": "2026-12-14T11:50:37.073608",
           "equity": 10951.85,
           "type": "current"
         }
@@ -39281,7 +39333,7 @@ window.REPORT_DATA = {
         "profit_factor": 2.531491221294377,
         "total_pnl": 951.8481651344924,
         "avg_pnl": 8.979699671080118,
-        "avg_monthly_pnl": 18.78854369325552,
+        "avg_monthly_pnl": 18.77636706092029,
         "max_drawdown": 0.8090217031538066,
         "total_trades": 106
       },
@@ -39301,7 +39353,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2743.9731587596148,
-          "hold_days": 32,
+          "hold_days": 33,
           "chart_id": "open:ma_forex_ls_trail:USD/CAD"
         },
         {
@@ -39310,13 +39362,13 @@ window.REPORT_DATA = {
           "qty": 2042.0417443985561,
           "entry": 1.3231364488601685,
           "entry_date": "2026-11-13",
-          "current_price": 1.2917894124984741,
-          "unrealized_pnl": 64.01195681375927,
+          "current_price": 1.2907721996307373,
+          "unrealized_pnl": 66.08914795261721,
           "sl": 1.3045412472316198,
           "tp1": false,
           "tp_price": 1.3139570837929135,
-          "value": 2637.88790529397,
-          "hold_days": 30,
+          "value": 2635.8107141551122,
+          "hold_days": 31,
           "chart_id": "open:ma_forex_ls_trail:GBP/USD"
         },
         {
@@ -39331,12 +39383,12 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2796.0218587433724,
-          "hold_days": 30,
+          "hold_days": 31,
           "chart_id": "open:ma_forex_ls_trail:USD/CHF"
         }
       ],
       "current_cash": 2697.1825568238532,
-      "current_equity": 10875.07,
+      "current_equity": 10872.99,
       "history_events": 355,
       "equity_curve": [
         {
@@ -41120,8 +41172,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:03:55.003222",
-          "equity": 10875.07,
+          "time": "2026-12-14T11:51:09.711228",
+          "equity": 10872.99,
           "type": "current"
         }
       ],
@@ -45088,13 +45140,13 @@ window.REPORT_DATA = {
         "profit_factor": 1.4347849343832917,
         "total_pnl": 802.8821431470324,
         "avg_pnl": 4.5618303587899565,
-        "avg_monthly_pnl": 17.272985165369644,
+        "avg_monthly_pnl": 17.220760288399216,
         "max_drawdown": 2.587799261142826,
         "total_trades": 176
       },
       "exposure": {
         "USD/CAD": 2743.9731587596148,
-        "GBP/USD": 2637.88790529397,
+        "GBP/USD": 2635.8107141551122,
         "USD/CHF": 2796.0218587433724
       }
     },
@@ -45106,18 +45158,18 @@ window.REPORT_DATA = {
           "qty": 984.8776079575345,
           "entry": 1.3231364488601685,
           "entry_date": "2026-11-13",
-          "current_price": 1.2917894124984741,
-          "unrealized_pnl": 30.87299418846337,
+          "current_price": 1.2907721996307373,
+          "unrealized_pnl": 31.87482436442363,
           "sl": 1.3045412472316198,
           "tp1": true,
           "tp_price": 1.3139570837929135,
-          "value": 1272.2544665663659,
-          "hold_days": 30,
+          "value": 1271.2526363904058,
+          "hold_days": 31,
           "chart_id": "open:ma_forex_ls_tp1:GBP/USD"
         }
       ],
       "current_cash": 9174.027417050344,
-      "current_equity": 10446.28,
+      "current_equity": 10445.28,
       "history_events": 540,
       "equity_curve": [
         {
@@ -47826,8 +47878,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:04:24.921729",
-          "equity": 10446.28,
+          "time": "2026-12-14T11:51:41.148136",
+          "equity": 10445.28,
           "type": "current"
         }
       ],
@@ -55118,12 +55170,12 @@ window.REPORT_DATA = {
         "profit_factor": 1.241108473167542,
         "total_pnl": 468.1143266951585,
         "avg_pnl": 2.283484520464188,
-        "avg_monthly_pnl": 8.809109922179001,
+        "avg_monthly_pnl": 8.78367465975374,
         "max_drawdown": 3.431662179902465,
         "total_trades": 205
       },
       "exposure": {
-        "GBP/USD": 1272.2544665663659
+        "GBP/USD": 1271.2526363904058
       }
     },
     "ma_commodities_long_trail": {
@@ -56048,7 +56100,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:05:19.609936",
+          "time": "2026-12-14T11:52:38.944070",
           "equity": 13946.48,
           "type": "current"
         }
@@ -58185,7 +58237,7 @@ window.REPORT_DATA = {
         "profit_factor": 1.8083643146474675,
         "total_pnl": 3946.477299134436,
         "avg_pnl": 43.36788240807073,
-        "avg_monthly_pnl": 77.49740967741934,
+        "avg_monthly_pnl": 77.447443584784,
         "max_drawdown": 14.818099999999996,
         "total_trades": 91
       },
@@ -59453,7 +59505,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:05:34.196534",
+          "time": "2026-12-14T11:52:54.382285",
           "equity": 9821.25,
           "type": "current"
         }
@@ -62808,7 +62860,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.9453108927895149,
         "total_pnl": -178.75014720598983,
         "avg_pnl": -1.7698034376830676,
-        "avg_monthly_pnl": -3.5101310483870964,
+        "avg_monthly_pnl": -3.5078679078014185,
         "max_drawdown": 14.306000000000004,
         "total_trades": 101
       },
@@ -62828,7 +62880,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 2.23919997215271,
           "value": 361.2740416499983,
-          "hold_days": 311,
+          "hold_days": 312,
           "chart_id": "open:ma_commodities_ls_trail:NG/USD"
         },
         {
@@ -62837,13 +62889,13 @@ window.REPORT_DATA = {
           "qty": 1.0383354215199287,
           "entry": 1306.199951171875,
           "entry_date": "2026-09-18",
-          "current_price": 909.4000244140625,
-          "unrealized_pnl": 412.0114192091501,
+          "current_price": 898.7999877929688,
+          "unrealized_pnl": 423.0178127022402,
           "sl": 988.6643633161273,
           "tp1": false,
           "tp_price": 1271.1856427873884,
-          "value": 944.2622576802091,
-          "hold_days": 86,
+          "value": 933.2558641871191,
+          "hold_days": 87,
           "chart_id": "open:ma_commodities_ls_trail:PA/USD"
         },
         {
@@ -62858,7 +62910,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 4281.950146484375,
           "value": 2332.696683470032,
-          "hold_days": 82,
+          "hold_days": 83,
           "chart_id": "open:ma_commodities_ls_trail:XAU/USD"
         },
         {
@@ -62873,12 +62925,12 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 85.47299652099609,
           "value": 1150.055427274043,
-          "hold_days": 37,
+          "hold_days": 38,
           "chart_id": "open:ma_commodities_ls_trail:CL/USD"
         }
       ],
       "current_cash": 5127.557528906094,
-      "current_equity": 9915.85,
+      "current_equity": 9904.84,
       "history_events": 284,
       "equity_curve": [
         {
@@ -64307,8 +64359,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:05:58.257231",
-          "equity": 9915.85,
+          "time": "2026-12-14T11:53:19.288534",
+          "equity": 9904.84,
           "type": "current"
         }
       ],
@@ -67473,13 +67525,13 @@ window.REPORT_DATA = {
         "profit_factor": 1.1353410727931206,
         "total_pnl": 875.6213249217881,
         "avg_pnl": 6.254438035155629,
-        "avg_monthly_pnl": -1.6524616935483798,
+        "avg_monthly_pnl": -1.8674613152804613,
         "max_drawdown": 25.449700000000004,
         "total_trades": 140
       },
       "exposure": {
         "NG/USD": 361.2740416499983,
-        "PA/USD": 944.2622576802091,
+        "PA/USD": 933.2558641871191,
         "XAU/USD": 2332.696683470032,
         "CL/USD": 1150.055427274043
       }
@@ -67498,7 +67550,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 2.23919997215271,
           "value": 238.2476595382721,
-          "hold_days": 311,
+          "hold_days": 312,
           "chart_id": "open:ma_commodities_ls_tp1:NG/USD"
         },
         {
@@ -67507,13 +67559,13 @@ window.REPORT_DATA = {
           "qty": 0.35928966079159097,
           "entry": 1306.199951171875,
           "entry_date": "2026-09-18",
-          "current_price": 909.4000244140625,
-          "unrealized_pnl": 142.56611108694258,
+          "current_price": 898.7999877929688,
+          "unrealized_pnl": 146.3745946489138,
           "sl": 988.6643633161273,
           "tp1": true,
           "tp_price": 1271.1856427873884,
-          "value": 326.73802629559304,
-          "hold_days": 86,
+          "value": 322.9295427336219,
+          "hold_days": 87,
           "chart_id": "open:ma_commodities_ls_tp1:PA/USD"
         },
         {
@@ -67528,7 +67580,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 4281.950146484375,
           "value": 809.3050086217529,
-          "hold_days": 82,
+          "hold_days": 83,
           "chart_id": "open:ma_commodities_ls_tp1:XAU/USD"
         },
         {
@@ -67543,12 +67595,12 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 85.47299652099609,
           "value": 399.75477570391183,
-          "hold_days": 37,
+          "hold_days": 38,
           "chart_id": "open:ma_commodities_ls_tp1:CL/USD"
         }
       ],
       "current_cash": 5492.204076438392,
-      "current_equity": 7266.25,
+      "current_equity": 7262.44,
       "history_events": 430,
       "equity_curve": [
         {
@@ -69707,8 +69759,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:06:21.863442",
-          "equity": 7266.25,
+          "time": "2026-12-14T11:53:43.903430",
+          "equity": 7262.44,
           "type": "current"
         }
       ],
@@ -75309,13 +75361,13 @@ window.REPORT_DATA = {
         "profit_factor": 0.5203084922203195,
         "total_pnl": -2472.2864037397594,
         "avg_pnl": -14.542861198469174,
-        "avg_monthly_pnl": -53.68291330645161,
-        "max_drawdown": 27.3375,
+        "avg_monthly_pnl": -53.72307059961316,
+        "max_drawdown": 27.375600000000006,
         "total_trades": 170
       },
       "exposure": {
         "NG/USD": 238.2476595382721,
-        "PA/USD": 326.73802629559304,
+        "PA/USD": 322.9295427336219,
         "XAU/USD": 809.3050086217529,
         "CL/USD": 399.75477570391183
       }
@@ -75342,7 +75394,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:01.963400",
+          "time": "2026-12-14T11:54:25.581292",
           "equity": 9903.3,
           "type": "current"
         }
@@ -75432,7 +75484,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -96.69568685997925,
         "avg_pnl": -96.69568685997925,
-        "avg_monthly_pnl": -4.7396235909823226,
+        "avg_monthly_pnl": -4.73200361736338,
         "max_drawdown": 0.9670000000000073,
         "total_trades": 1
       },
@@ -75465,7 +75517,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:02.203820",
+          "time": "2026-12-14T11:54:25.842739",
           "equity": 10032.23,
           "type": "current"
         }
@@ -75576,7 +75628,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 32.23189561999299,
         "avg_pnl": 32.23189561999299,
-        "avg_monthly_pnl": 1.5797111513687387,
+        "avg_monthly_pnl": 1.5771714228295608,
         "max_drawdown": 0.0,
         "total_trades": 1
       },
@@ -75596,7 +75648,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 200.8199975149972,
           "value": 2135.0925884862027,
-          "hold_days": 18,
+          "hold_days": 19,
           "chart_id": "open:ma_stocks_ls_trail:WSM"
         }
       ],
@@ -75625,7 +75677,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:03.500947",
+          "time": "2026-12-14T11:54:27.033408",
           "equity": 9562.57,
           "type": "current"
         }
@@ -75735,7 +75787,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -96.69568685997925,
         "avg_pnl": -96.69568685997925,
-        "avg_monthly_pnl": -21.440057367149773,
+        "avg_monthly_pnl": -21.405587821543424,
         "max_drawdown": 4.374300000000003,
         "total_trades": 1
       },
@@ -75757,7 +75809,7 @@ window.REPORT_DATA = {
           "tp1": true,
           "tp_price": 200.8199975149972,
           "value": 1081.4442982375454,
-          "hold_days": 18,
+          "hold_days": 19,
           "chart_id": "open:ma_stocks_ls_tp1:WSM"
         }
       ],
@@ -75796,7 +75848,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:03.814771",
+          "time": "2026-12-14T11:54:27.357125",
           "equity": 9927.96,
           "type": "current"
         }
@@ -75948,7 +76000,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 32.23189561999299,
         "avg_pnl": 32.23189561999299,
-        "avg_monthly_pnl": -3.5309460547504457,
+        "avg_monthly_pnl": -3.5252692926045444,
         "max_drawdown": 1.7087188321428057,
         "total_trades": 1
       },
@@ -75964,18 +76016,18 @@ window.REPORT_DATA = {
           "qty": 970.9816101786478,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 119.23086275576831,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 449.0212122936888,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 9146.360707893871,
-          "hold_days": 2,
+          "value": 9476.15105743179,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r2_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 818.4650079665334,
-      "current_equity": 9964.83,
+      "current_equity": 10294.62,
       "history_events": 7,
       "equity_curve": [
         {
@@ -76019,8 +76071,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:04.394595",
-          "equity": 9964.83,
+          "time": "2026-12-14T11:54:27.953353",
+          "equity": 10294.62,
           "type": "current"
         }
       ],
@@ -76431,12 +76483,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5102977334166839,
         "total_pnl": -154.40514689536394,
         "avg_pnl": -51.46838229845465,
-        "avg_monthly_pnl": -19.463397727272767,
+        "avg_monthly_pnl": 160.1338616071433,
         "max_drawdown": 3.1031699947839217,
         "total_trades": 3
       },
       "exposure": {
-        "LEO/USDT": 9146.360707893871
+        "LEO/USDT": 9476.15105743179
       }
     },
     "ma_crypto_r2_long_tp1": {
@@ -76444,22 +76496,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 962.0287511291558,
+          "qty": 481.0143755645779,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 118.13150402702233,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 222.44052388073547,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9062.027413241134,
-          "hold_days": 2,
+          "value": 4694.388478487791,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r2_long_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 810.9184161707144,
-      "current_equity": 9872.95,
-      "history_events": 16,
+      "current_cash": 5380.414514031619,
+      "current_equity": 10074.8,
+      "history_events": 17,
       "equity_curve": [
         {
           "time": "2026-10-19T02:36:24.642298",
@@ -76547,12 +76599,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:04.996275",
-          "equity": 9872.95,
+          "time": "2026-12-14T11:47:04.910743",
+          "equity": 9852.36,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:28.556802",
+          "equity": 10074.8,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:04.910743",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 481.0143755645779,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 97.54814325384905,
+          "pnl_pct": 2.1813344932459193,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r2_long_tp1:9"
+        },
         {
           "time": "2026-12-04T12:16:31.058758",
           "symbol": "LEO/USDT",
@@ -77098,12 +77176,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5220593073860876,
         "total_pnl": -245.18567461517614,
         "avg_pnl": -40.86427910252936,
-        "avg_monthly_pnl": -70.3106249999996,
+        "avg_monthly_pnl": 40.65580357142818,
         "max_drawdown": 3.307531652407846,
         "total_trades": 6
       },
       "exposure": {
-        "LEO/USDT": 9062.027413241134
+        "LEO/USDT": 4694.388478487791
       }
     },
     "ma_crypto_r2_ls_trail": {
@@ -77114,13 +77192,13 @@ window.REPORT_DATA = {
           "qty": 324.50868814066285,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 1372.3885868492985,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 1362.6150378836821,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 1855.4413160759423,
-          "hold_days": 58,
+          "value": 1865.2148650415588,
+          "hold_days": 59,
           "chart_id": "open:ma_crypto_r2_ls_trail:AVAX/USDT"
         },
         {
@@ -77129,18 +77207,18 @@ window.REPORT_DATA = {
           "qty": 653.501132290353,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 80.24611691720348,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 302.20538430416235,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 6155.788138814412,
-          "hold_days": 2,
+          "value": 6377.747406201371,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r2_ls_trail:LEO/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 8011.23,
+      "current_equity": 8242.96,
       "history_events": 14,
       "equity_curve": [
         {
@@ -77219,8 +77297,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:06.767571",
-          "equity": 8011.23,
+          "time": "2026-12-14T11:54:30.570835",
+          "equity": 8242.96,
           "type": "current"
         }
       ],
@@ -77706,13 +77784,13 @@ window.REPORT_DATA = {
         "profit_factor": 0.08676795634960816,
         "total_pnl": -696.6280751775498,
         "avg_pnl": -116.1046791962583,
-        "avg_monthly_pnl": -1080.9497656250003,
-        "max_drawdown": 19.887700000000006,
+        "avg_monthly_pnl": -938.2439473684216,
+        "max_drawdown": 17.570400000000006,
         "total_trades": 6
       },
       "exposure": {
-        "AVAX/USDT": 1855.4413160759423,
-        "LEO/USDT": 6155.788138814412
+        "AVAX/USDT": 1865.2148650415588,
+        "LEO/USDT": 6377.747406201371
       }
     },
     "ma_crypto_r2_ls_tp1": {
@@ -77720,22 +77798,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 961.5911139091614,
+          "qty": 480.7955569545807,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 118.07776473601314,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 222.33933329534912,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9057.90499956068,
-          "hold_days": 2,
+          "value": 4692.252950707683,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r2_ls_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 810.5495206664164,
-      "current_equity": 9868.45,
-      "history_events": 19,
+      "current_cash": 5377.966905633661,
+      "current_equity": 10070.22,
+      "history_events": 20,
       "equity_curve": [
         {
           "time": "2026-10-18T02:21:21.325076",
@@ -77838,12 +77916,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:07.909670",
-          "equity": 9868.45,
+          "time": "2026-12-14T11:47:05.929447",
+          "equity": 9847.88,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:31.743988",
+          "equity": 10070.22,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:05.929447",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 480.7955569545807,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 97.50376755491016,
+          "pnl_pct": 2.181334493245885,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r2_ls_tp1:11"
+        },
         {
           "time": "2026-12-04T12:16:31.979585",
           "symbol": "LEO/USDT",
@@ -78443,12 +78547,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5378001490222275,
         "total_pnl": -249.623244508914,
         "avg_pnl": -35.66046350127343,
-        "avg_monthly_pnl": -71.50094866071389,
+        "avg_monthly_pnl": 37.49686403508737,
         "max_drawdown": 3.4615841584158495,
         "total_trades": 7
       },
       "exposure": {
-        "LEO/USDT": 9057.90499956068
+        "LEO/USDT": 4692.252950707683
       }
     },
     "ma_crypto_r3_long_trail": {
@@ -78459,18 +78563,18 @@ window.REPORT_DATA = {
           "qty": 1059.0178392950647,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.0411967943127,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 489.73272928765687,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 9975.636049898947,
-          "hold_days": 2,
+          "value": 10335.327582392292,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r3_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 1.8189894035458565e-12,
-      "current_equity": 9975.64,
+      "current_equity": 10335.33,
       "history_events": 7,
       "equity_curve": [
         {
@@ -78514,8 +78618,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:09.752995",
-          "equity": 9975.64,
+          "time": "2026-12-14T11:54:33.805720",
+          "equity": 10335.33,
           "type": "current"
         }
       ],
@@ -78926,12 +79030,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5102977334166839,
         "total_pnl": -154.40514689536394,
         "avg_pnl": -51.46838229845465,
-        "avg_monthly_pnl": -13.481045454545777,
+        "avg_monthly_pnl": 182.2608370535714,
         "max_drawdown": 3.1031699947839217,
         "total_trades": 3
       },
       "exposure": {
-        "LEO/USDT": 9975.636049898947
+        "LEO/USDT": 10335.327582392292
       }
     },
     "ma_crypto_r3_long_tp1": {
@@ -78939,22 +79043,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1054.4060631049526,
+          "qty": 527.2030315524763,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 129.47489765103398,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 243.80002862159918,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9932.194476859186,
-          "hold_days": 2,
+          "value": 5145.159818225675,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r3_long_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9932.19,
-      "history_events": 16,
+      "current_cash": 5008.2748413327945,
+      "current_equity": 10153.43,
+      "history_events": 17,
       "equity_curve": [
         {
           "time": "2026-10-19T02:36:26.824848",
@@ -79042,12 +79146,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:10.354052",
-          "equity": 9932.19,
+          "time": "2026-12-14T11:47:06.947640",
+          "equity": 9909.63,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:34.408623",
+          "equity": 10153.43,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:06.947640",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 527.2030315524763,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 106.91505172871894,
+          "pnl_pct": 2.1813344932459113,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r3_long_tp1:9"
+        },
         {
           "time": "2026-12-04T12:16:32.910628",
           "symbol": "LEO/USDT",
@@ -79593,12 +79723,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.6165876791577858,
         "total_pnl": -197.28042079184956,
         "avg_pnl": -32.880070131974925,
-        "avg_monthly_pnl": -37.526670454545176,
+        "avg_monthly_pnl": 83.39331473214301,
         "max_drawdown": 3.1031023115359364,
         "total_trades": 6
       },
       "exposure": {
-        "LEO/USDT": 9932.194476859186
+        "LEO/USDT": 5145.159818225675
       }
     },
     "ma_crypto_r3_ls_trail": {
@@ -79609,13 +79739,13 @@ window.REPORT_DATA = {
           "qty": 486.76303221099425,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 2058.582880273948,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 2043.922556825523,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 2783.1619741139134,
-          "hold_days": 58,
+          "value": 2797.822297562338,
+          "hold_days": 59,
           "chart_id": "open:ma_crypto_r3_ls_trail:AVAX/USDT"
         },
         {
@@ -79624,18 +79754,18 @@ window.REPORT_DATA = {
           "qty": 450.7427787879973,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 55.34857697864889,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 208.44171181241515,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 4245.864183272146,
-          "hold_days": 2,
+          "value": 4398.957318105912,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r3_ls_trail:LEO/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 7029.03,
+      "current_equity": 7196.78,
       "history_events": 14,
       "equity_curve": [
         {
@@ -79714,8 +79844,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:12.127219",
-          "equity": 7029.03,
+          "time": "2026-12-14T11:54:36.437872",
+          "equity": 7196.78,
           "type": "current"
         }
       ],
@@ -80201,13 +80331,13 @@ window.REPORT_DATA = {
         "profit_factor": 0.01908881940367918,
         "total_pnl": -967.7395393186423,
         "avg_pnl": -161.28992321977373,
-        "avg_monthly_pnl": -1614.8017745535717,
-        "max_drawdown": 29.7097,
+        "avg_monthly_pnl": -1496.8948903508774,
+        "max_drawdown": 28.032200000000003,
         "total_trades": 6
       },
       "exposure": {
-        "AVAX/USDT": 2783.1619741139134,
-        "LEO/USDT": 4245.864183272146
+        "AVAX/USDT": 2797.822297562338,
+        "LEO/USDT": 4398.957318105912
       }
     },
     "ma_crypto_r3_ls_tp1": {
@@ -80215,22 +80345,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1016.5489617157822,
+          "qty": 508.2744808578911,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 124.82626701503982,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 235.0467003497265,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9575.591734818627,
-          "hold_days": 2,
+          "value": 4960.4294342515195,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r3_ls_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9575.59,
-      "history_events": 21,
+      "current_cash": 4828.459137414279,
+      "current_equity": 9788.89,
+      "history_events": 22,
       "equity_curve": [
         {
           "time": "2026-10-18T02:21:23.179651",
@@ -80343,12 +80473,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:13.168810",
-          "equity": 9575.59,
+          "time": "2026-12-14T11:47:07.971077",
+          "equity": 9553.84,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:37.494824",
+          "equity": 9788.89,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:07.971077",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 508.2744808578911,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 103.07640351248574,
+          "pnl_pct": 2.1813344932458953,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r3_ls_tp1:12"
+        },
         {
           "time": "2026-12-04T12:16:33.832847",
           "symbol": "LEO/USDT",
@@ -80969,12 +81125,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.38848904570028275,
         "total_pnl": -549.2345321964133,
         "avg_pnl": -68.65431652455166,
-        "avg_monthly_pnl": -230.67820312499992,
+        "avg_monthly_pnl": -112.73088815789505,
         "max_drawdown": 6.888965517241374,
         "total_trades": 8
       },
       "exposure": {
-        "LEO/USDT": 9575.591734818627
+        "LEO/USDT": 4960.4294342515195
       }
     },
     "ma_crypto_r5_long_trail": {
@@ -80985,18 +81141,18 @@ window.REPORT_DATA = {
           "qty": 1059.0178392950647,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.0411967943127,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 489.73272928765687,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 9975.636049898947,
-          "hold_days": 2,
+          "value": 10335.327582392292,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r5_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 1.8189894035458565e-12,
-      "current_equity": 9975.64,
+      "current_equity": 10335.33,
       "history_events": 7,
       "equity_curve": [
         {
@@ -81040,8 +81196,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:15.179556",
-          "equity": 9975.64,
+          "time": "2026-12-14T11:54:39.714544",
+          "equity": 10335.33,
           "type": "current"
         }
       ],
@@ -81452,12 +81608,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5102977334166839,
         "total_pnl": -154.40514689536394,
         "avg_pnl": -51.46838229845465,
-        "avg_monthly_pnl": -13.481045454545777,
+        "avg_monthly_pnl": 182.2608370535714,
         "max_drawdown": 3.1031699947839217,
         "total_trades": 3
       },
       "exposure": {
-        "LEO/USDT": 9975.636049898947
+        "LEO/USDT": 10335.327582392292
       }
     },
     "ma_crypto_r5_long_tp1": {
@@ -81465,22 +81621,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1059.030888961367,
+          "qty": 529.5154444806835,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.04279921701112,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 244.86938199087274,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9975.758973910966,
-          "hold_days": 2,
+          "value": 5167.72746933785,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r5_long_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9975.76,
-      "history_events": 16,
+      "current_cash": 5030.242088859823,
+      "current_equity": 10197.97,
+      "history_events": 17,
       "equity_curve": [
         {
           "time": "2026-10-19T02:36:29.010675",
@@ -81568,12 +81724,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:15.776142",
-          "equity": 9975.76,
+          "time": "2026-12-14T11:47:09.012510",
+          "equity": 9953.1,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:40.314564",
+          "equity": 10197.97,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:09.012510",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 529.5154444806835,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 107.38400151284532,
+          "pnl_pct": 2.181334493245907,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r5_long_tp1:9"
+        },
         {
           "time": "2026-12-04T12:16:34.765750",
           "symbol": "LEO/USDT",
@@ -82119,12 +82301,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.7009513748271847,
         "total_pnl": -154.28382530604586,
         "avg_pnl": -25.713970884340977,
-        "avg_monthly_pnl": -13.414636363636243,
+        "avg_monthly_pnl": 107.60199776785679,
         "max_drawdown": 3.103034931532475,
         "total_trades": 6
       },
       "exposure": {
-        "LEO/USDT": 9975.758973910966
+        "LEO/USDT": 5167.72746933785
       }
     },
     "ma_crypto_r5_ls_trail": {
@@ -82135,13 +82317,13 @@ window.REPORT_DATA = {
           "qty": 811.2717203516571,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 3430.9714671232464,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 3406.537594709205,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 4638.603290189855,
-          "hold_days": 58,
+          "value": 4663.037162603897,
+          "hold_days": 59,
           "chart_id": "open:ma_crypto_r5_ls_trail:AVAX/USDT"
         },
         {
@@ -82150,18 +82332,18 @@ window.REPORT_DATA = {
           "qty": 158.1931660398894,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 19.42519556630146,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 73.1549253324571,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 1490.1330189542587,
-          "hold_days": 2,
+          "value": 1543.8627487204142,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r5_ls_trail:LEO/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 6128.74,
+      "current_equity": 6206.9,
       "history_events": 12,
       "equity_curve": [
         {
@@ -82230,8 +82412,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:17.550470",
-          "equity": 6128.74,
+          "time": "2026-12-14T11:54:42.344895",
+          "equity": 6206.9,
           "type": "current"
         }
       ],
@@ -82696,13 +82878,13 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -459.7174192989406,
         "avg_pnl": -91.94348385978813,
-        "avg_monthly_pnl": -2104.133504464286,
-        "max_drawdown": 38.7126,
+        "avg_monthly_pnl": -2025.4821271929827,
+        "max_drawdown": 37.931000000000004,
         "total_trades": 5
       },
       "exposure": {
-        "AVAX/USDT": 4638.603290189855,
-        "LEO/USDT": 1490.1330189542587
+        "AVAX/USDT": 4663.037162603897,
+        "LEO/USDT": 1543.8627487204142
       }
     },
     "ma_crypto_r5_ls_tp1": {
@@ -82802,7 +82984,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:18.279672",
+          "time": "2026-12-14T11:54:43.230457",
           "equity": 9559.75,
           "type": "current"
         }
@@ -83386,7 +83568,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.539777868974225,
         "total_pnl": -440.2546565367576,
         "avg_pnl": -62.89352236239394,
-        "avg_monthly_pnl": -239.28766741071428,
+        "avg_monthly_pnl": -235.08963815789474,
         "max_drawdown": 6.734146341463415,
         "total_trades": 7
       },
@@ -83400,18 +83582,18 @@ window.REPORT_DATA = {
           "qty": 1059.0178392950647,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.0411967943127,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 489.73272928765687,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 9975.636049898947,
-          "hold_days": 2,
+          "value": 10335.327582392292,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r10_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 1.8189894035458565e-12,
-      "current_equity": 9975.64,
+      "current_equity": 10335.33,
       "history_events": 7,
       "equity_curve": [
         {
@@ -83455,8 +83637,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:19.961762",
-          "equity": 9975.64,
+          "time": "2026-12-14T11:54:44.877317",
+          "equity": 10335.33,
           "type": "current"
         }
       ],
@@ -83867,12 +84049,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5102977334166839,
         "total_pnl": -154.40514689536394,
         "avg_pnl": -51.46838229845465,
-        "avg_monthly_pnl": -13.481045454545777,
+        "avg_monthly_pnl": 182.2608370535714,
         "max_drawdown": 3.1031699947839217,
         "total_trades": 3
       },
       "exposure": {
-        "LEO/USDT": 9975.636049898947
+        "LEO/USDT": 10335.327582392292
       }
     },
     "ma_crypto_r10_long_tp1": {
@@ -83880,22 +84062,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1059.030888961367,
+          "qty": 529.5154444806835,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.04279921701112,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 244.86938199087274,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9975.758973910966,
-          "hold_days": 2,
+          "value": 5167.72746933785,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r10_long_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9975.76,
-      "history_events": 16,
+      "current_cash": 5030.242088859823,
+      "current_equity": 10197.97,
+      "history_events": 17,
       "equity_curve": [
         {
           "time": "2026-10-19T02:36:31.235330",
@@ -83983,12 +84165,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:20.565050",
-          "equity": 9975.76,
+          "time": "2026-12-14T11:47:11.075603",
+          "equity": 9953.1,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:45.599307",
+          "equity": 10197.97,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:11.075603",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 529.5154444806835,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 107.38400151284532,
+          "pnl_pct": 2.181334493245907,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r10_long_tp1:9"
+        },
         {
           "time": "2026-12-04T12:16:36.627146",
           "symbol": "LEO/USDT",
@@ -84534,12 +84742,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.7009513748271847,
         "total_pnl": -154.28382530604586,
         "avg_pnl": -25.713970884340977,
-        "avg_monthly_pnl": -13.414636363636243,
+        "avg_monthly_pnl": 107.60199776785679,
         "max_drawdown": 3.103034931532475,
         "total_trades": 6
       },
       "exposure": {
-        "LEO/USDT": 9975.758973910966
+        "LEO/USDT": 5167.72746933785
       }
     },
     "ma_crypto_r10_ls_trail": {
@@ -84550,18 +84758,18 @@ window.REPORT_DATA = {
           "qty": 1005.3463097500114,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 4251.737632164455,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 4221.458623481999,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 5748.262367835545,
-          "hold_days": 58,
+          "value": 5778.541376518001,
+          "hold_days": 59,
           "chart_id": "open:ma_crypto_r10_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 5748.26,
+      "current_equity": 5778.54,
       "history_events": 1,
       "equity_curve": [
         {
@@ -84575,8 +84783,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:22.204515",
-          "equity": 5748.26,
+          "time": "2026-12-14T11:54:47.386764",
+          "equity": 5778.54,
           "type": "current"
         }
       ],
@@ -84916,12 +85124,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": 0,
         "avg_pnl": 0.0,
-        "avg_monthly_pnl": -2310.934575892857,
-        "max_drawdown": 42.5174,
+        "avg_monthly_pnl": -2254.2226096491227,
+        "max_drawdown": 42.214600000000004,
         "total_trades": 0
       },
       "exposure": {
-        "AVAX/USDT": 5748.262367835545
+        "AVAX/USDT": 5778.541376518001
       }
     },
     "ma_crypto_r10_ls_tp1": {
@@ -84929,22 +85137,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1030.8854284684744,
+          "qty": 515.4427142342372,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 126.58670128266553,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 238.36158170989853,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9710.637027975852,
-          "hold_days": 2,
+          "value": 5030.386745056492,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r10_ls_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9710.64,
-      "history_events": 13,
+      "current_cash": 4896.555261159696,
+      "current_equity": 9926.94,
+      "history_events": 14,
       "equity_curve": [
         {
           "time": "2026-10-18T02:21:26.909594",
@@ -85017,12 +85225,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:22.357888",
-          "equity": 9710.64,
+          "time": "2026-12-14T11:47:12.155896",
+          "equity": 9688.58,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:47.528578",
+          "equity": 9926.94,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:12.155896",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 515.4427142342372,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 104.53009781310266,
+          "pnl_pct": 2.181334493245905,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r10_ls_tp1:7"
+        },
         {
           "time": "2026-12-04T12:16:37.570896",
           "symbol": "LEO/USDT",
@@ -85526,12 +85760,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.6221703623198649,
         "total_pnl": -415.94967330681357,
         "avg_pnl": -83.18993466136271,
-        "avg_monthly_pnl": -157.27491071428602,
+        "avg_monthly_pnl": -39.013399122806746,
         "max_drawdown": 7.7011118536617005,
         "total_trades": 5
       },
       "exposure": {
-        "LEO/USDT": 9710.637027975852
+        "LEO/USDT": 5030.386745056492
       }
     },
     "ma_crypto_r15_long_trail": {
@@ -85542,18 +85776,18 @@ window.REPORT_DATA = {
           "qty": 1059.0178392950647,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.0411967943127,
-          "sl": 9.09411450794765,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 489.73272928765687,
+          "sl": 9.150961535317558,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 9975.636049898947,
-          "hold_days": 2,
+          "value": 10335.327582392292,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r15_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 1.8189894035458565e-12,
-      "current_equity": 9975.64,
+      "current_equity": 10335.33,
       "history_events": 7,
       "equity_curve": [
         {
@@ -85597,8 +85831,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:23.584035",
-          "equity": 9975.64,
+          "time": "2026-12-14T11:54:48.965846",
+          "equity": 10335.33,
           "type": "current"
         }
       ],
@@ -86009,12 +86243,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.5102977334166839,
         "total_pnl": -154.40514689536394,
         "avg_pnl": -51.46838229845465,
-        "avg_monthly_pnl": -13.481045454545777,
+        "avg_monthly_pnl": 182.2608370535714,
         "max_drawdown": 3.1031699947839217,
         "total_trades": 3
       },
       "exposure": {
-        "LEO/USDT": 9975.636049898947
+        "LEO/USDT": 10335.327582392292
       }
     },
     "ma_crypto_r15_long_tp1": {
@@ -86022,22 +86256,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1059.030888961367,
+          "qty": 529.5154444806835,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 130.04279921701112,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 244.86938199087274,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9975.758973910966,
-          "hold_days": 2,
+          "value": 5167.72746933785,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r15_long_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9975.76,
-      "history_events": 16,
+      "current_cash": 5030.242088859823,
+      "current_equity": 10197.97,
+      "history_events": 17,
       "equity_curve": [
         {
           "time": "2026-10-19T02:36:33.418185",
@@ -86125,12 +86359,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:24.187476",
-          "equity": 9975.76,
+          "time": "2026-12-14T11:47:13.178940",
+          "equity": 9953.1,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:49.569863",
+          "equity": 10197.97,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:13.178940",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 529.5154444806835,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 107.38400151284532,
+          "pnl_pct": 2.181334493245907,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r15_long_tp1:9"
+        },
         {
           "time": "2026-12-04T12:16:38.504580",
           "symbol": "LEO/USDT",
@@ -86676,12 +86936,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.7009513748271847,
         "total_pnl": -154.28382530604586,
         "avg_pnl": -25.713970884340977,
-        "avg_monthly_pnl": -13.414636363636243,
+        "avg_monthly_pnl": 107.60199776785679,
         "max_drawdown": 3.103034931532475,
         "total_trades": 6
       },
       "exposure": {
-        "LEO/USDT": 9975.758973910966
+        "LEO/USDT": 5167.72746933785
       }
     },
     "ma_crypto_r15_ls_trail": {
@@ -86692,18 +86952,18 @@ window.REPORT_DATA = {
           "qty": 1005.3463097500114,
           "entry": 9.946821212768555,
           "entry_date": "2026-10-16",
-          "current_price": 5.71769380569458,
-          "unrealized_pnl": 4251.737632164455,
+          "current_price": 5.747811794281006,
+          "unrealized_pnl": 4221.458623481999,
           "sl": 7.199562072753906,
           "tp1": false,
           "tp_price": 9.330504894256592,
-          "value": 5748.262367835545,
-          "hold_days": 58,
+          "value": 5778.541376518001,
+          "hold_days": 59,
           "chart_id": "open:ma_crypto_r15_ls_trail:AVAX/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 5748.26,
+      "current_equity": 5778.54,
       "history_events": 1,
       "equity_curve": [
         {
@@ -86717,8 +86977,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:25.832599",
-          "equity": 5748.26,
+          "time": "2026-12-14T11:54:51.454551",
+          "equity": 5778.54,
           "type": "current"
         }
       ],
@@ -87058,12 +87318,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": 0,
         "avg_pnl": 0.0,
-        "avg_monthly_pnl": -2310.934575892857,
-        "max_drawdown": 42.5174,
+        "avg_monthly_pnl": -2254.2226096491227,
+        "max_drawdown": 42.214600000000004,
         "total_trades": 0
       },
       "exposure": {
-        "AVAX/USDT": 5748.262367835545
+        "AVAX/USDT": 5778.541376518001
       }
     },
     "ma_crypto_r15_ls_tp1": {
@@ -87071,22 +87331,22 @@ window.REPORT_DATA = {
         {
           "symbol": "LEO/USDT",
           "side": "LONG",
-          "qty": 1030.8854284684744,
+          "qty": 515.4427142342372,
           "entry": 9.296911239624023,
           "entry_date": "2026-12-11",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 126.58670128266553,
-          "sl": 9.09411450794765,
-          "tp1": false,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 238.36158170989853,
+          "sl": 9.296911239624023,
+          "tp1": true,
           "tp_price": 9.499707971300397,
-          "value": 9710.637027975852,
-          "hold_days": 2,
+          "value": 5030.386745056492,
+          "hold_days": 3,
           "chart_id": "open:ma_crypto_r15_ls_tp1:LEO/USDT"
         }
       ],
-      "current_cash": 0.0,
-      "current_equity": 9710.64,
-      "history_events": 13,
+      "current_cash": 4896.555261159696,
+      "current_equity": 9926.94,
+      "history_events": 14,
       "equity_curve": [
         {
           "time": "2026-10-18T02:21:28.767874",
@@ -87159,12 +87419,38 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:25.986803",
-          "equity": 9710.64,
+          "time": "2026-12-14T11:47:14.214145",
+          "equity": 9688.58,
+          "type": "trade"
+        },
+        {
+          "time": "2026-12-14T11:54:51.597277",
+          "equity": 9926.94,
           "type": "current"
         }
       ],
       "trade_history": [
+        {
+          "time": "2026-12-14T11:47:14.214145",
+          "symbol": "LEO/USDT",
+          "side": "LONG",
+          "qty": 515.4427142342372,
+          "entry_price": 9.296911239624023,
+          "exit_price": 9.499707971300397,
+          "entry_date": "2026-12-11",
+          "exit_date": "2026-12-13",
+          "hold_days": 2,
+          "stop_loss": 9.09411450794765,
+          "take_profit": 9.499707971300397,
+          "stop_loss_at_exit": 9.09411450794765,
+          "take_profit_at_exit": 9.499707971300397,
+          "exit_kind": "tp1_partial",
+          "quantity_pct": 0.5,
+          "pnl": 104.53009781310266,
+          "pnl_pct": 2.181334493245905,
+          "reason": "TP1 Hit",
+          "chart_id": "ma_crypto_r15_ls_tp1:7"
+        },
         {
           "time": "2026-12-04T12:16:39.475119",
           "symbol": "LEO/USDT",
@@ -87668,12 +87954,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.6221703623198649,
         "total_pnl": -415.94967330681357,
         "avg_pnl": -83.18993466136271,
-        "avg_monthly_pnl": -157.27491071428602,
+        "avg_monthly_pnl": -39.013399122806746,
         "max_drawdown": 7.7011118536617005,
         "total_trades": 5
       },
       "exposure": {
-        "LEO/USDT": 9710.637027975852
+        "LEO/USDT": 5030.386745056492
       }
     },
     "hold_crypto_long_trail": {
@@ -87738,7 +88024,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:26.982461",
+          "time": "2026-12-14T11:54:52.905553",
           "equity": 9763.84,
           "type": "current"
         }
@@ -88204,7 +88490,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.1455366988189733,
         "total_pnl": -236.16427501936573,
         "avg_pnl": -47.23285500387315,
-        "avg_monthly_pnl": -130.69309090909084,
+        "avg_monthly_pnl": -128.35928571428565,
         "max_drawdown": 2.3615999999999984,
         "total_trades": 5
       },
@@ -88232,7 +88518,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:27.707594",
+          "time": "2026-12-14T11:54:53.654663",
           "equity": 9957.72,
           "type": "current"
         }
@@ -88602,7 +88888,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -42.27978325832646,
         "avg_pnl": -42.27978325832646,
-        "avg_monthly_pnl": -53.620729166667495,
+        "avg_monthly_pnl": -51.4759000000008,
         "max_drawdown": 0.4228000000000066,
         "total_trades": 1
       },
@@ -88622,7 +88908,7 @@ window.REPORT_DATA = {
           "tp1": false,
           "tp_price": 0.0,
           "value": 2587.0887166801026,
-          "hold_days": 30,
+          "hold_days": 31,
           "chart_id": "open:hold_forex_long_trail:USD/CHF"
         }
       ],
@@ -88651,7 +88937,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:28.136032",
+          "time": "2026-12-14T11:54:53.997599",
           "equity": 10091.19,
           "type": "current"
         }
@@ -88901,7 +89187,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 4.101133238175407,
         "avg_pnl": 4.101133238175407,
-        "avg_monthly_pnl": 89.53534274193598,
+        "avg_monthly_pnl": 86.73736328125048,
         "max_drawdown": 0.0,
         "total_trades": 1
       },
@@ -88951,7 +89237,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:28.302218",
+          "time": "2026-12-14T11:54:54.169665",
           "equity": 10019.44,
           "type": "current"
         }
@@ -89270,7 +89556,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 19.43858390665764,
         "avg_pnl": 9.71929195332882,
-        "avg_monthly_pnl": 19.08725806451663,
+        "avg_monthly_pnl": 18.490781250000484,
         "max_drawdown": 0.0,
         "total_trades": 2
       },
@@ -89283,12 +89569,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-13T11:07:28.935952",
+          "time": "2026-12-14T11:54:54.822480",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-13T11:07:28.935959",
+          "time": "2026-12-14T11:54:54.822486",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89482,12 +89768,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-13T11:07:28.936057",
+          "time": "2026-12-14T11:54:54.822603",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-13T11:07:28.936059",
+          "time": "2026-12-14T11:54:54.822606",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89681,12 +89967,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-13T11:07:28.936162",
+          "time": "2026-12-14T11:54:54.822701",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-13T11:07:28.936165",
+          "time": "2026-12-14T11:54:54.822703",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89760,12 +90046,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-13T11:07:28.936217",
+          "time": "2026-12-14T11:54:54.822754",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-13T11:07:28.936219",
+          "time": "2026-12-14T11:54:54.822756",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89840,18 +90126,18 @@ window.REPORT_DATA = {
           "qty": 334.075077356453,
           "entry": 9.419705390930176,
           "entry_date": "2026-12-12",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 0.0,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 113.46737711440463,
           "sl": 9.214862210409981,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 3146.888807149996,
-          "hold_days": 1,
+          "value": 3260.3561842644003,
+          "hold_days": 2,
           "chart_id": "open:ma_crypto_hh_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 9440.666421449987,
-      "current_equity": 12587.56,
+      "current_equity": 12701.02,
       "history_events": 29,
       "equity_curve": [
         {
@@ -90005,8 +90291,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:29.057237",
-          "equity": 12587.56,
+          "time": "2026-12-14T11:54:55.070814",
+          "equity": 12701.02,
           "type": "current"
         }
       ],
@@ -90685,12 +90971,12 @@ window.REPORT_DATA = {
         "profit_factor": 5.962104775433014,
         "total_pnl": 2587.5552285999875,
         "avg_pnl": 184.82537347142767,
-        "avg_monthly_pnl": 229.6176603498542,
+        "avg_monthly_pnl": 238.98923328488374,
         "max_drawdown": 1.646369895607038,
         "total_trades": 14
       },
       "exposure": {
-        "LEO/USDT": 3146.888807149996
+        "LEO/USDT": 3260.3561842644003
       }
     },
     "ma_crypto_hh_r2_long_trail": {
@@ -90701,18 +90987,18 @@ window.REPORT_DATA = {
           "qty": 1279.9945276087165,
           "entry": 9.419705390930176,
           "entry_date": "2026-12-12",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 0.0,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 434.7454557754577,
           "sl": 9.214862210409981,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 12057.17135207695,
-          "hold_days": 1,
+          "value": 12491.916807852407,
+          "hold_days": 2,
           "chart_id": "open:ma_crypto_hh_r2_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 1052.7361521137318,
-      "current_equity": 13109.91,
+      "current_equity": 13544.65,
       "history_events": 19,
       "equity_curve": [
         {
@@ -90816,8 +91102,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:31.491052",
-          "equity": 13109.91,
+          "time": "2026-12-14T11:54:57.566145",
+          "equity": 13544.65,
           "type": "current"
         }
       ],
@@ -91373,12 +91659,12 @@ window.REPORT_DATA = {
         "profit_factor": 5.23696685975877,
         "total_pnl": 3109.9075041906804,
         "avg_pnl": 345.5452782434089,
-        "avg_monthly_pnl": 275.9705120262391,
+        "avg_monthly_pnl": 313.63454760174415,
         "max_drawdown": 4.042867205003818,
         "total_trades": 9
       },
       "exposure": {
-        "LEO/USDT": 12057.17135207695
+        "LEO/USDT": 12491.916807852407
       }
     },
     "ma_crypto_hh_r3_long_trail": {
@@ -91389,18 +91675,18 @@ window.REPORT_DATA = {
           "qty": 1393.29451336823,
           "entry": 9.419705390930176,
           "entry_date": "2026-12-12",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 0.0,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 473.22738119461843,
           "sl": 9.214862210409981,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 13124.423838728151,
-          "hold_days": 1,
+          "value": 13597.651219922769,
+          "hold_days": 2,
           "chart_id": "open:ma_crypto_hh_r3_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 13124.42,
+      "current_equity": 13597.65,
       "history_events": 19,
       "equity_curve": [
         {
@@ -91504,8 +91790,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:33.102366",
-          "equity": 13124.42,
+          "time": "2026-12-14T11:54:59.137397",
+          "equity": 13597.65,
           "type": "current"
         }
       ],
@@ -92061,12 +92347,12 @@ window.REPORT_DATA = {
         "profit_factor": 4.322494595396218,
         "total_pnl": 3124.4238387281534,
         "avg_pnl": 347.1582043031282,
-        "avg_monthly_pnl": 277.25811588921283,
+        "avg_monthly_pnl": 318.3240461482558,
         "max_drawdown": 4.863816225038113,
         "total_trades": 9
       },
       "exposure": {
-        "LEO/USDT": 13124.423838728151
+        "LEO/USDT": 13597.651219922769
       }
     },
     "ma_crypto_hh_r5_long_trail": {
@@ -92077,18 +92363,18 @@ window.REPORT_DATA = {
           "qty": 1363.0554892357097,
           "entry": 9.419705390930176,
           "entry_date": "2026-12-12",
-          "current_price": 9.419705390930176,
-          "unrealized_pnl": 0.0,
+          "current_price": 9.75935173034668,
+          "unrealized_pnl": 462.9568073404807,
           "sl": 9.214862210409981,
           "tp1": false,
           "tp_price": 0.0,
-          "value": 12839.581140090582,
-          "hold_days": 1,
+          "value": 13302.537947431063,
+          "hold_days": 2,
           "chart_id": "open:ma_crypto_hh_r5_long_trail:LEO/USDT"
         }
       ],
       "current_cash": 0.0,
-      "current_equity": 12839.58,
+      "current_equity": 13302.54,
       "history_events": 15,
       "equity_curve": [
         {
@@ -92172,8 +92458,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-13T11:07:34.692644",
-          "equity": 12839.58,
+          "time": "2026-12-14T11:55:00.790447",
+          "equity": 13302.54,
           "type": "current"
         }
       ],
@@ -92687,12 +92973,12 @@ window.REPORT_DATA = {
         "profit_factor": 3.3109515585100535,
         "total_pnl": 2839.5811400905827,
         "avg_pnl": 405.65444858436894,
-        "avg_monthly_pnl": 251.98168002915452,
+        "avg_monthly_pnl": 292.21238735465124,
         "max_drawdown": 6.475861808819228,
         "total_trades": 7
       },
       "exposure": {
-        "LEO/USDT": 12839.581140090582
+        "LEO/USDT": 13302.537947431063
       }
     }
   }
