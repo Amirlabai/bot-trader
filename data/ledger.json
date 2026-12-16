@@ -14,7 +14,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -54199,7 +54199,7 @@
                     "initial_stop_loss": 6.924059200286865,
                     "entry_atr": 0.5700190544128418,
                     "entry_date": "2025-01-23",
-                    "last_price": 0.5371209979057312
+                    "last_price": 0.5333769917488098
                 },
                 "LINK/USDT": {
                     "qty": 52.72471217469674,
@@ -54212,20 +54212,20 @@
                     "initial_stop_loss": 21.84118309020996,
                     "entry_atr": 2.727791213989257,
                     "entry_date": "2025-10-14",
-                    "last_price": 6.883624076843262
+                    "last_price": 6.923447132110596
                 },
                 "DOGE/USDT": {
                     "qty": 4653.109063414529,
                     "initial_qty": 4653.109063414529,
                     "entry_price": 0.1963270008563995,
                     "side": "SHORT",
-                    "stop_loss": 0.13722739219665525,
+                    "stop_loss": 0.13686339408159254,
                     "take_profit": 0.1654182031750679,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.22723579853773113,
                     "entry_atr": 0.03090879768133163,
                     "entry_date": "2025-10-15",
-                    "last_price": 0.04574500024318695
+                    "last_price": 0.044137001037597656
                 },
                 "AVAX/USDT": {
                     "qty": 40.570653581267656,
@@ -54238,7 +54238,7 @@
                     "initial_stop_loss": 23.501591777801515,
                     "entry_atr": 3.544976329803467,
                     "entry_date": "2025-10-17",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 },
                 "LEO/USDT": {
                     "qty": 375.52648848339953,
@@ -54251,7 +54251,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -94651,13 +94651,13 @@
                     "initial_qty": 3343.046143071635,
                     "entry_price": 0.1963270008563995,
                     "side": "SHORT",
-                    "stop_loss": 0.13722739219665525,
+                    "stop_loss": 0.13686339408159254,
                     "take_profit": 0.1654182031750679,
                     "tp1_hit": true,
                     "initial_stop_loss": 0.22723579853773113,
                     "entry_atr": 0.03090879768133163,
                     "entry_date": "2025-10-15",
-                    "last_price": 0.04574500024318695
+                    "last_price": 0.044137001037597656
                 },
                 "AVAX/USDT": {
                     "qty": 14.574079946153788,
@@ -94670,7 +94670,7 @@
                     "initial_stop_loss": 23.501591777801515,
                     "entry_atr": 3.544976329803467,
                     "entry_date": "2025-10-17",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 }
             },
             "history": [
@@ -145312,39 +145312,39 @@
                     "initial_qty": 18.021936860651618,
                     "entry_price": 158.468994140625,
                     "side": "LONG",
-                    "stop_loss": 160.26128278459822,
+                    "stop_loss": 160.4632786342076,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 156.73737444196428,
                     "entry_atr": 0.8658098493303571,
                     "entry_date": "2026-11-04",
-                    "last_price": 161.41000366210938
+                    "last_price": 161.76199340820312
                 },
                 "USD/CAD": {
                     "qty": 2013.194896998943,
                     "initial_qty": 2013.194896998943,
                     "entry_price": 1.4185999631881714,
                     "side": "LONG",
-                    "stop_loss": 1.421186435790289,
+                    "stop_loss": 1.4231763964607602,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 1.4107985212689353,
                     "entry_atr": 0.007801441919235956,
                     "entry_date": "2026-11-11",
-                    "last_price": 1.437980055809021
+                    "last_price": 1.44268000125885
                 },
                 "USD/CHF": {
                     "qty": 3416.4562123272854,
                     "initial_qty": 3416.4562123272854,
                     "entry_price": 0.8359299898147583,
                     "side": "LONG",
-                    "stop_loss": 0.8474845361141932,
+                    "stop_loss": 0.8490145277409327,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.8253907007830483,
                     "entry_atr": 0.007026192687806629,
                     "entry_date": "2026-11-13",
-                    "last_price": 0.8626199960708618
+                    "last_price": 0.8665800094604492
                 }
             },
             "history": [
@@ -201618,39 +201618,39 @@
                     "initial_qty": 1904.6242296774496,
                     "entry_price": 1.4185999631881714,
                     "side": "LONG",
-                    "stop_loss": 1.421186435790289,
+                    "stop_loss": 1.4231763964607602,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 1.4107985212689353,
                     "entry_atr": 0.007801441919235956,
                     "entry_date": "2026-11-11",
-                    "last_price": 1.437980055809021
+                    "last_price": 1.44268000125885
                 },
                 "GBP/USD": {
                     "qty": 2042.0417443985561,
                     "initial_qty": 2042.0417443985561,
                     "entry_price": 1.3231364488601685,
                     "side": "SHORT",
-                    "stop_loss": 1.3045412472316198,
+                    "stop_loss": 1.2986207178660802,
                     "take_profit": 1.3139570837929135,
                     "tp1_hit": false,
                     "initial_stop_loss": 1.3323158139274234,
                     "entry_atr": 0.00917936506725493,
                     "entry_date": "2026-11-13",
-                    "last_price": 1.2917225360870361
+                    "last_price": 1.2848516702651978
                 },
                 "USD/CHF": {
                     "qty": 3232.2083129311686,
                     "initial_qty": 3232.2083129311686,
                     "entry_price": 0.8359299898147583,
                     "side": "LONG",
-                    "stop_loss": 0.8474845361141932,
+                    "stop_loss": 0.8490145277409327,
                     "take_profit": 0.0,
                     "tp1_hit": false,
                     "initial_stop_loss": 0.8253907007830483,
                     "entry_atr": 0.007026192687806629,
                     "entry_date": "2026-11-13",
-                    "last_price": 0.8626199960708618
+                    "last_price": 0.8665800094604492
                 }
             },
             "history": [
@@ -241071,13 +241071,13 @@
                     "initial_qty": 1969.755215915069,
                     "entry_price": 1.3231364488601685,
                     "side": "SHORT",
-                    "stop_loss": 1.3045412472316198,
+                    "stop_loss": 1.2986207178660802,
                     "take_profit": 1.3139570837929135,
                     "tp1_hit": true,
                     "initial_stop_loss": 1.3323158139274234,
                     "entry_atr": 0.00917936506725493,
                     "entry_date": "2026-11-13",
-                    "last_price": 1.2917225360870361
+                    "last_price": 1.2848516702651978
                 }
             },
             "history": [
@@ -327142,7 +327142,7 @@
                     "tp1_hit": false,
                     "initial_stop_loss": 4.7788001537323,
                     "entry_date": "2026-02-05",
-                    "last_price": 3.938999891281128,
+                    "last_price": 3.8519999980926514,
                     "entry_atr": 1.2698000907897953
                 },
                 "PA/USD": {
@@ -327156,7 +327156,7 @@
                     "initial_stop_loss": 1411.2428763253347,
                     "entry_atr": 35.014308384486604,
                     "entry_date": "2026-09-18",
-                    "last_price": 870.2999877929688
+                    "last_price": 886.5999755859375
                 },
                 "XAU/USD": {
                     "qty": 0.6230992638018006,
@@ -327169,7 +327169,7 @@
                     "initial_stop_loss": 4517.325024414063,
                     "entry_atr": 94.149951171875,
                     "entry_date": "2026-09-22",
-                    "last_price": 3689.60009765625
+                    "last_price": 3738.10009765625
                 },
                 "CL/USD": {
                     "qty": 14.897091615755944,
@@ -327182,7 +327182,7 @@
                     "initial_stop_loss": 97.64049606323242,
                     "entry_atr": 4.866999816894531,
                     "entry_date": "2026-11-06",
-                    "last_price": 77.5199966430664
+                    "last_price": 76.08000183105469
                 }
             },
             "history": [
@@ -355508,7 +355508,7 @@
                     "tp1_hit": false,
                     "initial_stop_loss": 4.7788001537323,
                     "entry_date": "2026-02-05",
-                    "last_price": 3.938999891281128,
+                    "last_price": 3.8519999980926514,
                     "entry_atr": 1.2698000907897953
                 },
                 "PA/USD": {
@@ -355522,7 +355522,7 @@
                     "initial_stop_loss": 1411.2428763253347,
                     "entry_atr": 35.014308384486604,
                     "entry_date": "2026-09-18",
-                    "last_price": 870.2999877929688
+                    "last_price": 886.5999755859375
                 },
                 "XAU/USD": {
                     "qty": 0.21617785056957342,
@@ -355535,7 +355535,7 @@
                     "initial_stop_loss": 4517.325024414063,
                     "entry_atr": 94.149951171875,
                     "entry_date": "2026-09-22",
-                    "last_price": 3689.60009765625
+                    "last_price": 3738.10009765625
                 },
                 "CL/USD": {
                     "qty": 5.17817087443569,
@@ -355548,7 +355548,7 @@
                     "initial_stop_loss": 97.64049606323242,
                     "entry_atr": 4.866999816894531,
                     "entry_date": "2026-11-06",
-                    "last_price": 77.5199966430664
+                    "last_price": 76.08000183105469
                 }
             },
             "history": [
@@ -389417,7 +389417,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -391109,7 +391109,7 @@
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 },
                 "LEO/USDT": {
                     "qty": 653.501132290353,
@@ -391122,7 +391122,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -393355,7 +393355,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -395047,7 +395047,7 @@
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 },
                 "LEO/USDT": {
                     "qty": 450.7427787879973,
@@ -395060,7 +395060,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -397388,7 +397388,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -399080,7 +399080,7 @@
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 },
                 "LEO/USDT": {
                     "qty": 158.1931660398894,
@@ -399093,7 +399093,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -400513,7 +400513,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -402205,7 +402205,7 @@
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 }
             },
             "history": [
@@ -403013,7 +403013,7 @@
                     "initial_stop_loss": 9.09411450794765,
                     "entry_atr": 0.20279673167637416,
                     "entry_date": "2026-12-11",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -404705,7 +404705,7 @@
                     "initial_stop_loss": 10.563137531280518,
                     "entry_atr": 0.6163163185119629,
                     "entry_date": "2026-10-16",
-                    "last_price": 5.558541774749756
+                    "last_price": 5.495285987854004
                 }
             },
             "history": [
@@ -407218,7 +407218,7 @@
                     "initial_stop_loss": 9.214862210409981,
                     "entry_atr": 0.20484318052019393,
                     "entry_date": "2026-12-12",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -409864,7 +409864,7 @@
                     "initial_stop_loss": 9.214862210409981,
                     "entry_atr": 0.20484318052019393,
                     "entry_date": "2026-12-12",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -411386,7 +411386,7 @@
                     "initial_stop_loss": 9.214862210409981,
                     "entry_atr": 0.20484318052019393,
                     "entry_date": "2026-12-12",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
@@ -412908,7 +412908,7 @@
                     "initial_stop_loss": 9.214862210409981,
                     "entry_atr": 0.20484318052019393,
                     "entry_date": "2026-12-12",
-                    "last_price": 9.607812881469727
+                    "last_price": 9.472146987915039
                 }
             },
             "history": [
