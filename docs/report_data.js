@@ -1,6 +1,6 @@
 window.REPORT_DATA = {
   "metadata": {
-    "last_updated": "2026-12-17T04:02:37.905956",
+    "last_updated": "2026-12-17T19:11:01.605189",
     "initial_cash": 10000.0,
     "markets": [
       "crypto",
@@ -348,9 +348,9 @@ window.REPORT_DATA = {
     ],
     "screener": {
       "stocks": {
-        "as_of": "2026-12-16T17:16:27-05:00",
+        "as_of": "2026-12-17T14:10:59-05:00",
         "open_et": "09:30 America/New_York",
-        "seed_count": 23,
+        "seed_count": 22,
         "match_count": 0,
         "matches": [],
         "active": [
@@ -1613,7 +1613,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:02:38.034137",
+          "time": "2026-12-17T19:11:02.260519",
           "equity": 42801.74,
           "type": "current"
         }
@@ -6470,7 +6470,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:02:49.422774",
+          "time": "2026-12-17T19:11:22.747350",
           "equity": 15065.68,
           "type": "current"
         }
@@ -13903,7 +13903,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:03:10.344278",
+          "time": "2026-12-17T19:12:02.292306",
           "equity": 11052.55,
           "type": "current"
         }
@@ -21960,7 +21960,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:03:29.866414",
+          "time": "2026-12-17T19:12:37.475864",
           "equity": 9763.28,
           "type": "current"
         }
@@ -31506,7 +31506,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:04:04.672877",
+          "time": "2026-12-17T19:13:41.744343",
           "equity": 11640.99,
           "type": "current"
         }
@@ -35242,7 +35242,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:04:14.079584",
+          "time": "2026-12-17T19:13:58.650337",
           "equity": 10951.85,
           "type": "current"
         }
@@ -41184,7 +41184,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:04:31.805727",
+          "time": "2026-12-17T19:14:31.332262",
           "equity": 10872.01,
           "type": "current"
         }
@@ -47890,7 +47890,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:04:48.932838",
+          "time": "2026-12-17T19:15:02.012134",
           "equity": 10438.67,
           "type": "current"
         }
@@ -56112,7 +56112,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:05:20.115821",
+          "time": "2026-12-17T19:15:58.399002",
           "equity": 13946.48,
           "type": "current"
         }
@@ -59517,7 +59517,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:05:28.346836",
+          "time": "2026-12-17T19:16:13.342173",
           "equity": 9821.25,
           "type": "current"
         }
@@ -64371,7 +64371,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:05:42.061483",
+          "time": "2026-12-17T19:16:39.841015",
           "equity": 9906.78,
           "type": "current"
         }
@@ -69771,7 +69771,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:05:55.424596",
+          "time": "2026-12-17T19:17:03.837556",
           "equity": 7262.84,
           "type": "current"
         }
@@ -75406,7 +75406,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:18.525675",
+          "time": "2026-12-17T19:17:45.002196",
           "equity": 9903.3,
           "type": "current"
         }
@@ -75465,14 +75465,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -75529,7 +75529,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:18.607978",
+          "time": "2026-12-17T19:17:45.247277",
           "equity": 10032.23,
           "type": "current"
         }
@@ -75609,14 +75609,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -75654,18 +75654,18 @@ window.REPORT_DATA = {
           "qty": 11.65698048589793,
           "entry": 212.38999938964844,
           "entry_date": "2026-11-25",
-          "current_price": 176.36000061035156,
-          "unrealized_pnl": 420.0009926771899,
+          "current_price": 182.3000030517578,
+          "unrealized_pnl": 350.7585001315312,
           "sl": 235.5300031389509,
           "tp1": false,
           "tp_price": 200.8199975149972,
-          "value": 2055.8250856078153,
+          "value": 2125.067578153474,
           "hold_days": 22,
           "chart_id": "open:ma_stocks_ls_trail:WSM"
         }
       ],
       "current_cash": 7427.478234855016,
-      "current_equity": 9483.3,
+      "current_equity": 9552.55,
       "history_events": 3,
       "equity_curve": [
         {
@@ -75689,8 +75689,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:19.544135",
-          "equity": 9483.3,
+          "time": "2026-12-17T19:17:45.723954",
+          "equity": 9552.55,
           "type": "current"
         }
       ],
@@ -75748,26 +75748,6 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
-          "params": {
-            "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
-            "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
-          },
-          "wins": 0,
-          "losses": 0,
-          "trades": 0,
-          "win_rate": 0.0,
-          "pnl": 0.0,
-          "avg_pnl": 0.0,
-          "profit_factor": 0.0,
-          "return_pct": 0.0,
-          "share_pct": -0.0
-        },
-        {
           "symbol": "WSM",
           "params": {
             "short_window": 20,
@@ -75799,12 +75779,12 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -96.69568685997925,
         "avg_pnl": -96.69568685997925,
-        "avg_monthly_pnl": -25.163290000000032,
-        "max_drawdown": 5.167000000000007,
+        "avg_monthly_pnl": -21.790815000000034,
+        "max_drawdown": 4.474500000000007,
         "total_trades": 1
       },
       "exposure": {
-        "WSM": 2055.8250856078153
+        "WSM": 2125.067578153474
       }
     },
     "ma_stocks_ls_tp1": {
@@ -75815,18 +75795,18 @@ window.REPORT_DATA = {
           "qty": 5.904369276125242,
           "entry": 212.38999938964844,
           "entry_date": "2026-11-25",
-          "current_price": 176.36000061035156,
-          "unrealized_pnl": 212.73441781131044,
+          "current_price": 182.3000030517578,
+          "unrealized_pnl": 177.66244989616246,
           "sl": 212.38999938964844,
           "tp1": true,
           "tp_price": 200.8199975149972,
-          "value": 1041.2945691411887,
+          "value": 1076.3665370563367,
           "hold_days": 22,
           "chart_id": "open:ma_stocks_ls_tp1:WSM"
         }
       ],
       "current_cash": 8846.516472260895,
-      "current_equity": 9887.81,
+      "current_equity": 9922.88,
       "history_events": 5,
       "equity_curve": [
         {
@@ -75860,8 +75840,8 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:19.814926",
-          "equity": 9887.81,
+          "time": "2026-12-17T19:17:46.029223",
+          "equity": 9922.88,
           "type": "current"
         }
       ],
@@ -75961,26 +75941,6 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
-          "params": {
-            "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
-            "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
-          },
-          "wins": 0,
-          "losses": 0,
-          "trades": 0,
-          "win_rate": 0.0,
-          "pnl": 0.0,
-          "avg_pnl": 0.0,
-          "profit_factor": 0.0,
-          "return_pct": 0.0,
-          "share_pct": 0.0
-        },
-        {
           "symbol": "WSM",
           "params": {
             "short_window": 20,
@@ -76012,12 +75972,12 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 32.23189561999299,
         "avg_pnl": 32.23189561999299,
-        "avg_monthly_pnl": -5.463653000000025,
-        "max_drawdown": 2.1062219384092926,
+        "avg_monthly_pnl": -3.7557440000000386,
+        "max_drawdown": 1.7590131230477555,
         "total_trades": 1
       },
       "exposure": {
-        "WSM": 1041.2945691411887
+        "WSM": 1076.3665370563367
       }
     },
     "ma_crypto_r2_long_trail": {
@@ -76083,7 +76043,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:20.158416",
+          "time": "2026-12-17T19:17:46.647016",
           "equity": 10015.75,
           "type": "current"
         }
@@ -76605,7 +76565,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:20.415620",
+          "time": "2026-12-17T19:17:47.100908",
           "equity": 9852.36,
           "type": "current"
         }
@@ -77317,7 +77277,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:21.572629",
+          "time": "2026-12-17T19:17:49.168095",
           "equity": 7973.33,
           "type": "current"
         }
@@ -77930,7 +77890,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:22.134120",
+          "time": "2026-12-17T19:17:50.171366",
           "equity": 9847.88,
           "type": "current"
         }
@@ -78646,7 +78606,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:23.367753",
+          "time": "2026-12-17T19:17:52.373221",
           "equity": 10031.17,
           "type": "current"
         }
@@ -79168,7 +79128,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:23.624829",
+          "time": "2026-12-17T19:17:52.829090",
           "equity": 9909.63,
           "type": "current"
         }
@@ -79880,7 +79840,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:24.774028",
+          "time": "2026-12-17T19:17:54.869871",
           "equity": 6944.4,
           "type": "current"
         }
@@ -80503,7 +80463,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:25.365107",
+          "time": "2026-12-17T19:17:55.776975",
           "equity": 9553.84,
           "type": "current"
         }
@@ -81240,7 +81200,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:26.674535",
+          "time": "2026-12-17T19:17:58.129470",
           "equity": 10031.17,
           "type": "current"
         }
@@ -81762,7 +81722,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:26.924674",
+          "time": "2026-12-17T19:17:58.586191",
           "equity": 9953.1,
           "type": "current"
         }
@@ -82464,7 +82424,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:28.069185",
+          "time": "2026-12-17T19:18:00.641640",
           "equity": 5956.6,
           "type": "current"
         }
@@ -83036,7 +82996,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:28.476356",
+          "time": "2026-12-17T19:18:01.386745",
           "equity": 9559.75,
           "type": "current"
         }
@@ -83689,7 +83649,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:29.438118",
+          "time": "2026-12-17T19:18:03.123157",
           "equity": 10031.17,
           "type": "current"
         }
@@ -84211,7 +84171,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:29.687604",
+          "time": "2026-12-17T19:18:03.583099",
           "equity": 9953.1,
           "type": "current"
         }
@@ -84843,7 +84803,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:30.746045",
+          "time": "2026-12-17T19:18:05.505478",
           "equity": 5524.67,
           "type": "current"
         }
@@ -85279,7 +85239,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:30.746187",
+          "time": "2026-12-17T19:18:05.505705",
           "equity": 9688.58,
           "type": "current"
         }
@@ -85899,7 +85859,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:31.543159",
+          "time": "2026-12-17T19:18:07.080013",
           "equity": 10031.17,
           "type": "current"
         }
@@ -86421,7 +86381,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:31.861530",
+          "time": "2026-12-17T19:18:07.542440",
           "equity": 9953.1,
           "type": "current"
         }
@@ -87053,7 +87013,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:32.846055",
+          "time": "2026-12-17T19:18:09.440107",
           "equity": 5524.67,
           "type": "current"
         }
@@ -87489,7 +87449,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:32.846200",
+          "time": "2026-12-17T19:18:09.440349",
           "equity": 9688.58,
           "type": "current"
         }
@@ -88108,7 +88068,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:33.632031",
+          "time": "2026-12-17T19:18:10.762488",
           "equity": 9763.84,
           "type": "current"
         }
@@ -88602,7 +88562,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:34.035919",
+          "time": "2026-12-17T19:18:11.662219",
           "equity": 9957.72,
           "type": "current"
         }
@@ -88972,7 +88932,7 @@ window.REPORT_DATA = {
         "profit_factor": 0.0,
         "total_pnl": -42.27978325832646,
         "avg_pnl": -42.27978325832646,
-        "avg_monthly_pnl": -47.6628703703711,
+        "avg_monthly_pnl": -45.96062500000071,
         "max_drawdown": 0.4228000000000066,
         "total_trades": 1
       },
@@ -89010,7 +88970,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:34.120727",
+          "time": "2026-12-17T19:18:11.820643",
           "equity": 10083.92,
           "type": "current"
         }
@@ -89287,7 +89247,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 83.92242982193011,
         "avg_pnl": 41.961214910965055,
-        "avg_monthly_pnl": 75.12691176470595,
+        "avg_monthly_pnl": 72.98042857142863,
         "max_drawdown": 0.0,
         "total_trades": 2
       },
@@ -89335,7 +89295,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:34.309790",
+          "time": "2026-12-17T19:18:12.182092",
           "equity": 10019.44,
           "type": "current"
         }
@@ -89654,7 +89614,7 @@ window.REPORT_DATA = {
         "profit_factor": "\u221e",
         "total_pnl": 19.43858390665764,
         "avg_pnl": 9.71929195332882,
-        "avg_monthly_pnl": 17.403088235294575,
+        "avg_monthly_pnl": 16.905857142857588,
         "max_drawdown": 0.0,
         "total_trades": 2
       },
@@ -89667,12 +89627,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-17T04:06:34.732752",
+          "time": "2026-12-17T19:18:12.856409",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-17T04:06:34.732756",
+          "time": "2026-12-17T19:18:12.856414",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89866,12 +89826,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-17T04:06:34.732815",
+          "time": "2026-12-17T19:18:12.856543",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-17T04:06:34.732816",
+          "time": "2026-12-17T19:18:12.856546",
           "equity": 10000.0,
           "type": "current"
         }
@@ -90065,12 +90025,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-17T04:06:34.732865",
+          "time": "2026-12-17T19:18:12.856637",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-17T04:06:34.732866",
+          "time": "2026-12-17T19:18:12.856639",
           "equity": 10000.0,
           "type": "current"
         }
@@ -90100,14 +90060,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -90144,12 +90104,12 @@ window.REPORT_DATA = {
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-17T04:06:34.732892",
+          "time": "2026-12-17T19:18:12.856689",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-17T04:06:34.732893",
+          "time": "2026-12-17T19:18:12.856691",
           "equity": 10000.0,
           "type": "current"
         }
@@ -90179,14 +90139,14 @@ window.REPORT_DATA = {
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -90389,7 +90349,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:34.813608",
+          "time": "2026-12-17T19:18:13.019141",
           "equity": 12605.07,
           "type": "current"
         }
@@ -91200,7 +91160,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:36.181498",
+          "time": "2026-12-17T19:18:15.585925",
           "equity": 13177.03,
           "type": "current"
         }
@@ -91888,7 +91848,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:37.101791",
+          "time": "2026-12-17T19:18:17.281358",
           "equity": 13197.49,
           "type": "current"
         }
@@ -92556,7 +92516,7 @@ window.REPORT_DATA = {
           "type": "trade"
         },
         {
-          "time": "2026-12-17T04:06:37.947897",
+          "time": "2026-12-17T19:18:18.996374",
           "equity": 12911.06,
           "type": "current"
         }
