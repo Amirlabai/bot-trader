@@ -12958,5 +12958,1445 @@
     "same_as_champion": false,
     "passed": false,
     "decision": "proposed"
+  },
+  {
+    "market": "crypto",
+    "bot": "live",
+    "timeframes": true,
+    "at": "2026-12-20T09:01:13",
+    "windows": {
+      "train": [
+        "2023-06-19",
+        "2026-06-18"
+      ],
+      "holdout": [
+        "2026-06-19",
+        "2026-12-19"
+      ]
+    },
+    "symbols": 14,
+    "feedback": {
+      "legs": 123,
+      "notes": [
+        "No rule triggered: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 26.0,
+      "quick_stop_rate": 26.0,
+      "trailed_share": 29.3,
+      "median_hold_days": 7,
+      "avg_win_ret_pct": 38.06
+    },
+    "folds": {
+      "champion": [
+        2.918,
+        1.053,
+        2.567
+      ],
+      "challenger": [
+        6.648,
+        6.435,
+        8.344
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 10,
+        "long_window": 20,
+        "trend_window": 150,
+        "atr_period": 14,
+        "sl_atr": 1.0,
+        "trail_atr": 3.0,
+        "trend_tf": "W",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only"
+      },
+      "train": {
+        "closed_trades": 140,
+        "wins": 36,
+        "losses": 104,
+        "win_rate": 25.71,
+        "total_pnl": 8246.97,
+        "profit_factor": 1.7909162492872703,
+        "payoff": 5.173758053496559,
+        "calmar": 0.6496851207263267,
+        "max_drawdown": 23.52,
+        "equity": 18562.26,
+        "net_pnl": 8562.26,
+        "cash": 14978.38,
+        "open_positions": 1
+      },
+      "holdout": {
+        "closed_trades": 18,
+        "wins": 5,
+        "losses": 13,
+        "win_rate": 27.78,
+        "total_pnl": 1552.16,
+        "profit_factor": 2.7924400751550045,
+        "payoff": 7.260344195403013,
+        "calmar": 3.5616091646442802,
+        "max_drawdown": 6.13,
+        "equity": 11552.16,
+        "net_pnl": 1552.16,
+        "cash": 11552.16,
+        "open_positions": 0
+      },
+      "holdout_score": 4.213728859729826
+    },
+    "challenger": {
+      "params": {
+        "short_window": 12,
+        "long_window": 20,
+        "trend_window": 24,
+        "atr_period": 13,
+        "sl_atr": 0.25,
+        "trail_atr": 2.5,
+        "trend_tf": "W",
+        "cross_tf": "W",
+        "atr_tf": "W",
+        "exit_tf": "W",
+        "exit_mode": "stop_only"
+      },
+      "train": {
+        "closed_trades": 41,
+        "wins": 8,
+        "losses": 33,
+        "win_rate": 19.51,
+        "total_pnl": 21440.59,
+        "profit_factor": 6.783856546128202,
+        "payoff": 27.983408252778837,
+        "calmar": 2.6393876826137443,
+        "max_drawdown": 11.42,
+        "equity": 31440.59,
+        "net_pnl": 21440.59,
+        "cash": 31440.59,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 8,
+        "wins": 1,
+        "losses": 7,
+        "win_rate": 12.5,
+        "total_pnl": 205.11,
+        "profit_factor": 1.5351424748088918,
+        "payoff": 10.745997323662243,
+        "calmar": 0.37669247577009285,
+        "max_drawdown": 7.49,
+        "equity": 10205.11,
+        "net_pnl": 205.11,
+        "cash": 10205.11,
+        "open_positions": 0
+      },
+      "holdout_score": 4.26615260881802,
+      "train_score": 7.08061298228044
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": false,
+        "detail": "4.27 vs 4.21"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": true,
+        "detail": "1.54"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": true,
+        "detail": "8"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "7.49% vs 6.13%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": true,
+        "detail": "4.27 vs 7.08"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "5.26 / 4.71 / 9.01"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "crypto",
+    "bot": "hold",
+    "timeframes": true,
+    "at": "2026-12-20T09:03:07",
+    "windows": {
+      "train": [
+        "2023-06-19",
+        "2026-06-18"
+      ],
+      "holdout": [
+        "2026-06-19",
+        "2026-12-19"
+      ]
+    },
+    "symbols": 14,
+    "feedback": {
+      "legs": 123,
+      "notes": [
+        "No rule triggered: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 26.0,
+      "quick_stop_rate": 26.0,
+      "trailed_share": 29.3,
+      "median_hold_days": 7,
+      "avg_win_ret_pct": 38.06
+    },
+    "folds": {
+      "champion": [
+        3.203,
+        1.724,
+        2.6
+      ],
+      "challenger": [
+        7.433,
+        0.0,
+        8.896
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 10,
+        "long_window": 20,
+        "trend_window": 150,
+        "atr_period": 14,
+        "sl_atr": 1.0,
+        "trail_atr": 3.0,
+        "trend_tf": "W",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only",
+        "hold_days": 30,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 70,
+        "wins": 16,
+        "losses": 54,
+        "win_rate": 22.86,
+        "total_pnl": 1677.66,
+        "profit_factor": 1.315462156922665,
+        "payoff": 4.439684779613994,
+        "calmar": 0.22504729181072786,
+        "max_drawdown": 16.13,
+        "equity": 11677.66,
+        "net_pnl": 1677.66,
+        "cash": 11677.66,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 14,
+        "wins": 5,
+        "losses": 9,
+        "win_rate": 35.71,
+        "total_pnl": 1061.74,
+        "profit_factor": 2.5430074452252214,
+        "payoff": 4.577413401405399,
+        "calmar": 2.7533229706926043,
+        "max_drawdown": 5.38,
+        "equity": 11061.74,
+        "net_pnl": 1061.74,
+        "cash": 11061.74,
+        "open_positions": 0
+      },
+      "holdout_score": 3.29711263498176
+    },
+    "challenger": {
+      "params": {
+        "short_window": 10,
+        "long_window": 31,
+        "trend_window": 5,
+        "atr_period": 21,
+        "sl_atr": 2.5,
+        "trail_atr": 0.0,
+        "trend_tf": "M",
+        "cross_tf": "W",
+        "atr_tf": "D",
+        "exit_tf": "W",
+        "exit_mode": "cross",
+        "hold_days": 60,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 17,
+        "wins": 7,
+        "losses": 10,
+        "win_rate": 41.18,
+        "total_pnl": 12554.33,
+        "profit_factor": 10.477721424403192,
+        "payoff": 14.96817346343313,
+        "calmar": 2.035532514436491,
+        "max_drawdown": 10.1,
+        "equity": 22554.33,
+        "net_pnl": 12554.33,
+        "cash": 22554.33,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 7,
+        "wins": 1,
+        "losses": 6,
+        "win_rate": 14.29,
+        "total_pnl": -175.68,
+        "profit_factor": 0.6812503800685974,
+        "payoff": 4.087502280411584,
+        "calmar": -0.37736011471590136,
+        "max_drawdown": 6.36,
+        "equity": 9824.32,
+        "net_pnl": -175.68,
+        "cash": 9824.32,
+        "open_positions": 0
+      },
+      "holdout_score": 1.7371884691749233,
+      "train_score": 8.407106502887299
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": false,
+        "detail": "1.74 vs 3.30"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": false,
+        "detail": "0.68"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": true,
+        "detail": "7"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "6.36% vs 5.38%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "1.74 vs 8.41"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "9.10 / 0.00 / 20.31"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "commodities",
+    "bot": "live",
+    "timeframes": true,
+    "at": "2026-12-20T09:05:07",
+    "windows": {
+      "train": [
+        "2023-06-20",
+        "2026-06-17"
+      ],
+      "holdout": [
+        "2026-06-18",
+        "2026-12-18"
+      ]
+    },
+    "symbols": 7,
+    "feedback": {
+      "legs": 91,
+      "notes": [
+        "No rule triggered: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 16.5,
+      "quick_stop_rate": 20.9,
+      "trailed_share": 1.1,
+      "median_hold_days": 6,
+      "avg_win_ret_pct": 26.84
+    },
+    "folds": {
+      "champion": [
+        0.015,
+        -1.283,
+        2.001
+      ],
+      "challenger": [
+        4.012,
+        0.0,
+        2.695
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 10,
+        "long_window": 35,
+        "trend_window": 100,
+        "atr_period": 10,
+        "sl_atr": 1.5,
+        "trail_atr": 5.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only"
+      },
+      "train": {
+        "closed_trades": 78,
+        "wins": 18,
+        "losses": 60,
+        "win_rate": 23.08,
+        "total_pnl": 1811.27,
+        "profit_factor": 1.4096586536090032,
+        "payoff": 4.698862178696677,
+        "calmar": 0.1098261483544941,
+        "max_drawdown": 52.02,
+        "equity": 11811.27,
+        "net_pnl": 1811.27,
+        "cash": 11811.27,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 4,
+        "wins": 0,
+        "losses": 4,
+        "win_rate": 0.0,
+        "total_pnl": -296.44,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -0.51417939615465,
+        "max_drawdown": 5.56,
+        "equity": 9853.87,
+        "net_pnl": -146.13,
+        "cash": 8333.33,
+        "open_positions": 1
+      },
+      "holdout_score": 0.0
+    },
+    "challenger": {
+      "params": {
+        "short_window": 25,
+        "long_window": 31,
+        "trend_window": 9,
+        "atr_period": 4,
+        "sl_atr": 0.5,
+        "trail_atr": 2.5,
+        "trend_tf": "M",
+        "cross_tf": "D",
+        "atr_tf": "W",
+        "exit_tf": "M",
+        "exit_mode": "trend"
+      },
+      "train": {
+        "closed_trades": 22,
+        "wins": 4,
+        "losses": 18,
+        "win_rate": 18.18,
+        "total_pnl": 4355.37,
+        "profit_factor": 4.526630863130539,
+        "payoff": 20.369838884087425,
+        "calmar": 1.8361989335807074,
+        "max_drawdown": 6.98,
+        "equity": 14355.37,
+        "net_pnl": 4355.37,
+        "cash": 14355.37,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 3,
+        "wins": 0,
+        "losses": 3,
+        "win_rate": 0.0,
+        "total_pnl": -189.88,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -1.9185875810473605,
+        "max_drawdown": 1.93,
+        "equity": 9810.12,
+        "net_pnl": -189.88,
+        "cash": 9810.12,
+        "open_positions": 0
+      },
+      "holdout_score": 0.0,
+      "train_score": 5.904223675124885
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": true,
+        "detail": "0.00 vs 0.00"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": false,
+        "detail": "0.00"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": false,
+        "detail": "3"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "1.93% vs 5.56%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "0.00 vs 5.90"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "2.49 / 0.00 / 1.21"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "commodities",
+    "bot": "hold",
+    "timeframes": true,
+    "at": "2026-12-20T09:06:51",
+    "windows": {
+      "train": [
+        "2023-06-20",
+        "2026-06-17"
+      ],
+      "holdout": [
+        "2026-06-18",
+        "2026-12-18"
+      ]
+    },
+    "symbols": 7,
+    "feedback": {
+      "legs": 91,
+      "notes": [
+        "No rule triggered: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 16.5,
+      "quick_stop_rate": 20.9,
+      "trailed_share": 1.1,
+      "median_hold_days": 6,
+      "avg_win_ret_pct": 26.84
+    },
+    "folds": {
+      "champion": [
+        0.918,
+        -0.395,
+        0.411
+      ],
+      "challenger": [
+        0.0,
+        -0.131,
+        5.724
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 10,
+        "long_window": 35,
+        "trend_window": 100,
+        "atr_period": 10,
+        "sl_atr": 1.5,
+        "trail_atr": 5.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only",
+        "hold_days": 30,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 25,
+        "wins": 2,
+        "losses": 23,
+        "win_rate": 8.0,
+        "total_pnl": -1130.96,
+        "profit_factor": 0.24356751221575165,
+        "payoff": 2.801026390481144,
+        "calmar": -0.07626399632614693,
+        "max_drawdown": 51.49,
+        "equity": 8869.04,
+        "net_pnl": -1130.96,
+        "cash": 8869.04,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 7,
+        "wins": 3,
+        "losses": 4,
+        "win_rate": 42.86,
+        "total_pnl": 51.96,
+        "profit_factor": 1.1869897679308368,
+        "payoff": 1.5826530239077825,
+        "calmar": 0.2760158183811967,
+        "max_drawdown": 3.72,
+        "equity": 10051.96,
+        "net_pnl": 51.96,
+        "cash": 10051.96,
+        "open_positions": 0
+      },
+      "holdout_score": 0.8968631831866101
+    },
+    "challenger": {
+      "params": {
+        "short_window": 21,
+        "long_window": 29,
+        "trend_window": 12,
+        "atr_period": 4,
+        "sl_atr": 0.25,
+        "trail_atr": 0.0,
+        "trend_tf": "M",
+        "cross_tf": "D",
+        "atr_tf": "W",
+        "exit_tf": "M",
+        "exit_mode": "trend",
+        "hold_days": 60,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 18,
+        "wins": 1,
+        "losses": 17,
+        "win_rate": 5.56,
+        "total_pnl": 1235.38,
+        "profit_factor": 2.799096462770151,
+        "payoff": 47.58463986709256,
+        "calmar": 0.6593151762971252,
+        "max_drawdown": 6.01,
+        "equity": 11235.38,
+        "net_pnl": 1235.38,
+        "cash": 11235.38,
+        "open_positions": 0
+      },
+      "holdout": {
+        "closed_trades": 2,
+        "wins": 1,
+        "losses": 1,
+        "win_rate": 50.0,
+        "total_pnl": 47.74,
+        "profit_factor": 1.6145052292874038,
+        "payoff": 1.6145052292874038,
+        "calmar": 0.380117869075981,
+        "max_drawdown": 2.48,
+        "equity": 10047.74,
+        "net_pnl": 47.74,
+        "cash": 10047.74,
+        "open_positions": 0
+      },
+      "holdout_score": 1.3676277572451192,
+      "train_score": 4.891456443505993
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": true,
+        "detail": "1.37 vs 0.90"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": true,
+        "detail": "1.61"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": false,
+        "detail": "2"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "2.48% vs 3.72%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "1.37 vs 4.89"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": false,
+        "detail": "0.00 / 0.00 / 4.28"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "forex",
+    "bot": "live",
+    "timeframes": true,
+    "at": "2026-12-20T09:09:18",
+    "windows": {
+      "train": [
+        "2023-06-19",
+        "2026-06-18"
+      ],
+      "holdout": [
+        "2026-06-19",
+        "2026-12-19"
+      ]
+    },
+    "symbols": 9,
+    "feedback": {
+      "legs": 97,
+      "notes": [
+        "No rule triggered: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 52.6,
+      "quick_stop_rate": 11.3,
+      "trailed_share": 3.1,
+      "median_hold_days": 20,
+      "avg_win_ret_pct": 1.62
+    },
+    "folds": {
+      "champion": [
+        0.847,
+        0.233,
+        0.272
+      ],
+      "challenger": [
+        0.0,
+        1.641,
+        5.957
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 10,
+        "long_window": 30,
+        "trend_window": 100,
+        "atr_period": 21,
+        "sl_atr": 1.5,
+        "trail_atr": 2.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only"
+      },
+      "train": {
+        "closed_trades": 60,
+        "wins": 33,
+        "losses": 27,
+        "win_rate": 55.0,
+        "total_pnl": 518.04,
+        "profit_factor": 1.7438504913191826,
+        "payoff": 1.4267867656247857,
+        "calmar": 0.6682443889626906,
+        "max_drawdown": 2.74,
+        "equity": 10577.19,
+        "net_pnl": 577.19,
+        "cash": 2613.41,
+        "open_positions": 3
+      },
+      "holdout": {
+        "closed_trades": 11,
+        "wins": 7,
+        "losses": 4,
+        "win_rate": 63.64,
+        "total_pnl": 50.05,
+        "profit_factor": 1.7705685428990643,
+        "payoff": 1.0117534530851795,
+        "calmar": 0.10629443729761509,
+        "max_drawdown": 25.8,
+        "equity": 10142.73,
+        "net_pnl": 142.73,
+        "cash": 7538.79,
+        "open_positions": 1
+      },
+      "holdout_score": -0.07223631375444617
+    },
+    "challenger": {
+      "params": {
+        "short_window": 30,
+        "long_window": 119,
+        "trend_window": 8,
+        "atr_period": 8,
+        "sl_atr": 0.25,
+        "trail_atr": 1.5,
+        "trend_tf": "M",
+        "cross_tf": "D",
+        "atr_tf": "W",
+        "exit_tf": "M",
+        "exit_mode": "trend"
+      },
+      "train": {
+        "closed_trades": 14,
+        "wins": 3,
+        "losses": 11,
+        "win_rate": 21.43,
+        "total_pnl": 411.52,
+        "profit_factor": 4.964772020278289,
+        "payoff": 18.20416407435373,
+        "calmar": 0.8274679613572978,
+        "max_drawdown": 1.73,
+        "equity": 10450.23,
+        "net_pnl": 450.23,
+        "cash": 7808.64,
+        "open_positions": 1
+      },
+      "holdout": {
+        "closed_trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate": 33.33,
+        "total_pnl": 10.64,
+        "profit_factor": 1.7602642115489968,
+        "payoff": 3.5205284230979936,
+        "calmar": 0.2375789554748672,
+        "max_drawdown": 0.86,
+        "equity": 10010.64,
+        "net_pnl": 10.64,
+        "cash": 10010.64,
+        "open_positions": 0
+      },
+      "holdout_score": 2.0718196343763196,
+      "train_score": 5.89964100139669
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": true,
+        "detail": "2.07 vs -0.07"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": true,
+        "detail": "1.76"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": false,
+        "detail": "3"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "0.86% vs 25.8%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "2.07 vs 5.90"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "0.00 / 1.10 / 4.50"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "forex",
+    "bot": "hold",
+    "timeframes": true,
+    "at": "2026-12-20T09:10:53",
+    "windows": {
+      "train": [
+        "2023-06-19",
+        "2026-06-18"
+      ],
+      "holdout": [
+        "2026-06-19",
+        "2026-12-19"
+      ]
+    },
+    "symbols": 9,
+    "feedback": {
+      "legs": 97,
+      "notes": [
+        "No rule triggered: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 52.6,
+      "quick_stop_rate": 11.3,
+      "trailed_share": 3.1,
+      "median_hold_days": 20,
+      "avg_win_ret_pct": 1.62
+    },
+    "folds": {
+      "champion": [
+        0.415,
+        -0.167,
+        0.162
+      ],
+      "challenger": [
+        4.457,
+        3.111,
+        4.265
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 10,
+        "long_window": 30,
+        "trend_window": 100,
+        "atr_period": 21,
+        "sl_atr": 1.5,
+        "trail_atr": 2.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only",
+        "hold_days": 30,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 49,
+        "wins": 29,
+        "losses": 20,
+        "win_rate": 59.18,
+        "total_pnl": 249.73,
+        "profit_factor": 1.4887856278415121,
+        "payoff": 1.0267487088562153,
+        "calmar": 0.43012749424240504,
+        "max_drawdown": 2.07,
+        "equity": 10277.34,
+        "net_pnl": 277.34,
+        "cash": 7687.3,
+        "open_positions": 1
+      },
+      "holdout": {
+        "closed_trades": 12,
+        "wins": 8,
+        "losses": 4,
+        "win_rate": 66.67,
+        "total_pnl": 153.21,
+        "profit_factor": 3.358567395710197,
+        "payoff": 1.6792836978550985,
+        "calmar": 2.571627919256533,
+        "max_drawdown": 1.15,
+        "equity": 10153.21,
+        "net_pnl": 153.21,
+        "cash": 10153.21,
+        "open_positions": 0
+      },
+      "holdout_score": 1.1195777471537862
+    },
+    "challenger": {
+      "params": {
+        "short_window": 26,
+        "long_window": 101,
+        "trend_window": 101,
+        "atr_period": 8,
+        "sl_atr": 0.25,
+        "trail_atr": 2.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "W",
+        "exit_tf": "D",
+        "exit_mode": "trend",
+        "hold_days": 126,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 32,
+        "wins": 4,
+        "losses": 28,
+        "win_rate": 12.5,
+        "total_pnl": 301.11,
+        "profit_factor": 1.971457510584477,
+        "payoff": 13.800202574091339,
+        "calmar": 0.70715800121649,
+        "max_drawdown": 1.58,
+        "equity": 10349.6,
+        "net_pnl": 349.6,
+        "cash": 7725.83,
+        "open_positions": 1
+      },
+      "holdout": {
+        "closed_trades": 6,
+        "wins": 0,
+        "losses": 6,
+        "win_rate": 0.0,
+        "total_pnl": -45.55,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -0.7473854183111358,
+        "max_drawdown": 1.16,
+        "equity": 9954.45,
+        "net_pnl": -45.55,
+        "cash": 9954.45,
+        "open_positions": 0
+      },
+      "holdout_score": 0.0,
+      "train_score": 4.528587480006312
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": false,
+        "detail": "0.00 vs 1.12"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": false,
+        "detail": "0.00"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": true,
+        "detail": "6"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "1.16% vs 1.15%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "0.00 vs 4.53"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "2.45 / 0.62 / 1.42"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "stocks",
+    "bot": "live",
+    "timeframes": true,
+    "at": "2026-12-20T09:12:48",
+    "windows": {
+      "train": [
+        "2023-06-20",
+        "2026-06-17"
+      ],
+      "holdout": [
+        "2026-06-18",
+        "2026-12-18"
+      ]
+    },
+    "symbols": 6,
+    "feedback": {
+      "legs": 1,
+      "notes": [
+        "1 legs, need 20: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 0.0,
+      "quick_stop_rate": 0.0,
+      "trailed_share": 0.0,
+      "median_hold_days": 3,
+      "avg_win_ret_pct": 0.0
+    },
+    "folds": {
+      "champion": [
+        9.315,
+        1.953,
+        1.025
+      ],
+      "challenger": [
+        9.434,
+        10.165,
+        8.104
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 20,
+        "long_window": 70,
+        "trend_window": 200,
+        "atr_period": 14,
+        "sl_atr": 1.5,
+        "trail_atr": 5.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only"
+      },
+      "train": {
+        "closed_trades": 20,
+        "wins": 9,
+        "losses": 11,
+        "win_rate": 45.0,
+        "total_pnl": 8962.44,
+        "profit_factor": 5.844360590992067,
+        "payoff": 7.1431073889903045,
+        "calmar": 2.035905640804408,
+        "max_drawdown": 12.23,
+        "equity": 19414.17,
+        "net_pnl": 9414.17,
+        "cash": 14159.01,
+        "open_positions": 1
+      },
+      "holdout": {
+        "closed_trades": 5,
+        "wins": 0,
+        "losses": 5,
+        "win_rate": 0.0,
+        "total_pnl": -701.96,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -1.0613425595144388,
+        "max_drawdown": 12.58,
+        "equity": 9298.04,
+        "net_pnl": -701.96,
+        "cash": 9298.04,
+        "open_positions": 0
+      },
+      "holdout_score": 0.0
+    },
+    "challenger": {
+      "params": {
+        "short_window": 31,
+        "long_window": 72,
+        "trend_window": 11,
+        "atr_period": 13,
+        "sl_atr": 2.5,
+        "trail_atr": 2.0,
+        "trend_tf": "M",
+        "cross_tf": "D",
+        "atr_tf": "W",
+        "exit_tf": "M",
+        "exit_mode": "stop_only"
+      },
+      "train": {
+        "closed_trades": 11,
+        "wins": 11,
+        "losses": 0,
+        "win_rate": 100.0,
+        "total_pnl": 16925.82,
+        "profit_factor": null,
+        "payoff": null,
+        "calmar": 5.929131877654695,
+        "max_drawdown": 6.68,
+        "equity": 27072.36,
+        "net_pnl": 17072.36,
+        "cash": 13462.91,
+        "open_positions": 2
+      },
+      "holdout": {
+        "closed_trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "total_pnl": -643.36,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -1.2451731723523571,
+        "max_drawdown": 9.85,
+        "equity": 9356.64,
+        "net_pnl": -643.36,
+        "cash": 9356.64,
+        "open_positions": 0
+      },
+      "holdout_score": 0.0,
+      "train_score": 9.185826375530938
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": true,
+        "detail": "0.00 vs 0.00"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": false,
+        "detail": "0.00"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": false,
+        "detail": "1"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "9.85% vs 12.58%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "0.00 vs 9.19"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "inf / inf / inf"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
+  },
+  {
+    "market": "stocks",
+    "bot": "hold",
+    "timeframes": true,
+    "at": "2026-12-20T09:14:23",
+    "windows": {
+      "train": [
+        "2023-06-20",
+        "2026-06-17"
+      ],
+      "holdout": [
+        "2026-06-18",
+        "2026-12-18"
+      ]
+    },
+    "symbols": 6,
+    "feedback": {
+      "legs": 1,
+      "notes": [
+        "1 legs, need 20: search grid unchanged."
+      ],
+      "sl_extra": false,
+      "trail_extra": false,
+      "win_rate": 0.0,
+      "quick_stop_rate": 0.0,
+      "trailed_share": 0.0,
+      "median_hold_days": 3,
+      "avg_win_ret_pct": 0.0
+    },
+    "folds": {
+      "champion": [
+        2.461,
+        1.8,
+        2.309
+      ],
+      "challenger": [
+        9.434,
+        10.165,
+        8.104
+      ]
+    },
+    "tested": 1672,
+    "champion": {
+      "params": {
+        "short_window": 20,
+        "long_window": 70,
+        "trend_window": 200,
+        "atr_period": 14,
+        "sl_atr": 1.5,
+        "trail_atr": 5.0,
+        "trend_tf": "D",
+        "cross_tf": "D",
+        "atr_tf": "D",
+        "exit_tf": "D",
+        "exit_mode": "stop_only",
+        "hold_days": 30,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 18,
+        "wins": 8,
+        "losses": 10,
+        "win_rate": 44.44,
+        "total_pnl": 774.44,
+        "profit_factor": 1.8171467961170384,
+        "payoff": 2.271433495146298,
+        "calmar": 0.441956234655986,
+        "max_drawdown": 7.54,
+        "equity": 11027.75,
+        "net_pnl": 1027.75,
+        "cash": 8080.83,
+        "open_positions": 1
+      },
+      "holdout": {
+        "closed_trades": 5,
+        "wins": 0,
+        "losses": 5,
+        "win_rate": 0.0,
+        "total_pnl": -701.96,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -1.0613425595144388,
+        "max_drawdown": 12.58,
+        "equity": 9298.04,
+        "net_pnl": -701.96,
+        "cash": 9298.04,
+        "open_positions": 0
+      },
+      "holdout_score": 0.0
+    },
+    "challenger": {
+      "params": {
+        "short_window": 31,
+        "long_window": 72,
+        "trend_window": 13,
+        "atr_period": 13,
+        "sl_atr": 2.5,
+        "trail_atr": 2.0,
+        "trend_tf": "M",
+        "cross_tf": "D",
+        "atr_tf": "W",
+        "exit_tf": "M",
+        "exit_mode": "stop_only",
+        "hold_days": 252,
+        "gate_window": 5,
+        "gate_min_trades": 3,
+        "gate_min_pf": 1.0
+      },
+      "train": {
+        "closed_trades": 11,
+        "wins": 11,
+        "losses": 0,
+        "win_rate": 100.0,
+        "total_pnl": 16925.82,
+        "profit_factor": null,
+        "payoff": null,
+        "calmar": 5.929131877654695,
+        "max_drawdown": 6.68,
+        "equity": 27072.36,
+        "net_pnl": 17072.36,
+        "cash": 13462.91,
+        "open_positions": 2
+      },
+      "holdout": {
+        "closed_trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "total_pnl": -643.36,
+        "profit_factor": 0.0,
+        "payoff": 0.0,
+        "calmar": -1.1091622025458028,
+        "max_drawdown": 10.12,
+        "equity": 9413.16,
+        "net_pnl": -586.84,
+        "cash": 7017.48,
+        "open_positions": 1
+      },
+      "holdout_score": 0.0,
+      "train_score": 9.185826375530938
+    },
+    "gates": [
+      {
+        "name": "Holdout score beats champion by 20%",
+        "ok": true,
+        "detail": "0.00 vs 0.00"
+      },
+      {
+        "name": "Holdout profit factor above 1",
+        "ok": false,
+        "detail": "0.00"
+      },
+      {
+        "name": "At least 5 holdout trades",
+        "ok": false,
+        "detail": "1"
+      },
+      {
+        "name": "Max drawdown within champion + 2 pts",
+        "ok": true,
+        "detail": "10.12% vs 12.58%"
+      },
+      {
+        "name": "Holdout score at least half of train score",
+        "ok": false,
+        "detail": "0.00 vs 9.19"
+      },
+      {
+        "name": "Profit factor above 1 in 2 of 3 train sub-periods",
+        "ok": true,
+        "detail": "inf / inf / inf"
+      },
+      {
+        "name": "No promotion in last 28 days",
+        "ok": true,
+        "detail": "none yet"
+      }
+    ],
+    "same_as_champion": false,
+    "passed": false,
+    "decision": "proposed"
   }
 ]
