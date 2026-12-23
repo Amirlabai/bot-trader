@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T04:14:02.527606",
+    "last_updated": "2026-12-23T20:03:00.506820",
     "initial_cash": 10000.0,
     "markets": [
       "crypto",
@@ -348,7 +348,7 @@
     ],
     "screener": {
       "stocks": {
-        "as_of": "2026-12-22T15:29:51-05:00",
+        "as_of": "2026-12-23T15:02:59-05:00",
         "open_et": "09:30 America/New_York",
         "seed_count": 22,
         "match_count": 0,
@@ -1602,7 +1602,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:14:02.545806",
+          "time": "2026-12-23T20:03:00.507146",
           "equity": 42433.8,
           "type": "current"
         }
@@ -6484,7 +6484,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:14:14.787840",
+          "time": "2026-12-23T20:03:14.808876",
           "equity": 15065.68,
           "type": "current"
         }
@@ -13907,7 +13907,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:14:37.100958",
+          "time": "2026-12-23T20:03:41.777981",
           "equity": 11001.8,
           "type": "current"
         }
@@ -21984,7 +21984,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:14:57.961983",
+          "time": "2026-12-23T20:04:06.317910",
           "equity": 9772.71,
           "type": "current"
         }
@@ -31520,7 +31520,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:15:34.879604",
+          "time": "2026-12-23T20:04:50.636914",
           "equity": 11604.08,
           "type": "current"
         }
@@ -35276,7 +35276,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:15:45.097644",
+          "time": "2026-12-23T20:05:02.022563",
           "equity": 10951.85,
           "type": "current"
         }
@@ -41218,7 +41218,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:16:04.046391",
+          "time": "2026-12-23T20:05:23.614840",
           "equity": 10840.48,
           "type": "current"
         }
@@ -47924,7 +47924,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:16:22.062587",
+          "time": "2026-12-23T20:05:44.134710",
           "equity": 10432.51,
           "type": "current"
         }
@@ -56146,7 +56146,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:16:54.692289",
+          "time": "2026-12-23T20:06:21.391569",
           "equity": 13946.48,
           "type": "current"
         }
@@ -59551,7 +59551,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:03.394316",
+          "time": "2026-12-23T20:06:31.911634",
           "equity": 9821.25,
           "type": "current"
         }
@@ -64405,7 +64405,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:17.648045",
+          "time": "2026-12-23T20:06:50.874135",
           "equity": 9881.41,
           "type": "current"
         }
@@ -69805,7 +69805,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:31.794603",
+          "time": "2026-12-23T20:07:06.916189",
           "equity": 7241.81,
           "type": "current"
         }
@@ -75440,7 +75440,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:55.878319",
+          "time": "2026-12-23T20:07:34.148549",
           "equity": 9903.3,
           "type": "current"
         }
@@ -75499,14 +75499,14 @@
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -75563,7 +75563,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:55.964944",
+          "time": "2026-12-23T20:07:34.240978",
           "equity": 10032.23,
           "type": "current"
         }
@@ -75643,14 +75643,14 @@
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -75723,7 +75723,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:56.837246",
+          "time": "2026-12-23T20:07:34.533532",
           "equity": 9544.74,
           "type": "current"
         }
@@ -75781,26 +75781,6 @@
         "trades_in_window": 1
       },
       "assets": [
-        {
-          "symbol": "OKTA",
-          "params": {
-            "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
-            "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
-          },
-          "wins": 0,
-          "losses": 0,
-          "trades": 0,
-          "win_rate": 0.0,
-          "pnl": 0.0,
-          "avg_pnl": 0.0,
-          "profit_factor": 0.0,
-          "return_pct": 0.0,
-          "share_pct": -0.0
-        },
         {
           "symbol": "WSM",
           "params": {
@@ -75894,7 +75874,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:57.101475",
+          "time": "2026-12-23T20:07:34.718508",
           "equity": 9918.93,
           "type": "current"
         }
@@ -75995,26 +75975,6 @@
       },
       "assets": [
         {
-          "symbol": "OKTA",
-          "params": {
-            "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
-            "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
-          },
-          "wins": 0,
-          "losses": 0,
-          "trades": 0,
-          "win_rate": 0.0,
-          "pnl": 0.0,
-          "avg_pnl": 0.0,
-          "profit_factor": 0.0,
-          "return_pct": 0.0,
-          "share_pct": 0.0
-        },
-        {
           "symbol": "WSM",
           "params": {
             "short_window": 20,
@@ -76106,7 +76066,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:57.361695",
+          "time": "2026-12-23T20:07:34.993654",
           "equity": 9703.88,
           "type": "current"
         }
@@ -76647,7 +76607,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:57.714329",
+          "time": "2026-12-23T20:07:35.367966",
           "equity": 9852.36,
           "type": "current"
         }
@@ -77349,7 +77309,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:58.836518",
+          "time": "2026-12-23T20:07:36.603273",
           "equity": 7839.7,
           "type": "current"
         }
@@ -77982,7 +77942,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:17:59.450183",
+          "time": "2026-12-23T20:07:37.395830",
           "equity": 9847.88,
           "type": "current"
         }
@@ -78687,7 +78647,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:00.656438",
+          "time": "2026-12-23T20:07:38.712474",
           "equity": 9691.03,
           "type": "current"
         }
@@ -79228,7 +79188,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:01.010435",
+          "time": "2026-12-23T20:07:39.086099",
           "equity": 9909.63,
           "type": "current"
         }
@@ -79930,7 +79890,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:02.139529",
+          "time": "2026-12-23T20:07:40.312298",
           "equity": 6914.04,
           "type": "current"
         }
@@ -80573,7 +80533,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:02.843539",
+          "time": "2026-12-23T20:07:40.963704",
           "equity": 9553.84,
           "type": "current"
         }
@@ -81299,7 +81259,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:04.143457",
+          "time": "2026-12-23T20:07:42.383112",
           "equity": 9691.03,
           "type": "current"
         }
@@ -81840,7 +81800,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:04.499019",
+          "time": "2026-12-23T20:07:42.760867",
           "equity": 9953.1,
           "type": "current"
         }
@@ -82532,7 +82492,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:05.628728",
+          "time": "2026-12-23T20:07:44.019360",
           "equity": 6096.47,
           "type": "current"
         }
@@ -83124,7 +83084,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:06.147734",
+          "time": "2026-12-23T20:07:44.592886",
           "equity": 9559.75,
           "type": "current"
         }
@@ -83766,7 +83726,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:07.085110",
+          "time": "2026-12-23T20:07:45.642113",
           "equity": 9691.03,
           "type": "current"
         }
@@ -84307,7 +84267,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:07.440489",
+          "time": "2026-12-23T20:07:46.015245",
           "equity": 9953.1,
           "type": "current"
         }
@@ -84939,7 +84899,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:08.573659",
+          "time": "2026-12-23T20:07:47.251836",
           "equity": 5760.96,
           "type": "current"
         }
@@ -85375,7 +85335,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:08.573850",
+          "time": "2026-12-23T20:07:47.252043",
           "equity": 9688.58,
           "type": "current"
         }
@@ -85984,7 +85944,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:09.325816",
+          "time": "2026-12-23T20:07:48.189347",
           "equity": 9691.03,
           "type": "current"
         }
@@ -86525,7 +86485,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:09.760489",
+          "time": "2026-12-23T20:07:48.560838",
           "equity": 9953.1,
           "type": "current"
         }
@@ -87157,7 +87117,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:10.796104",
+          "time": "2026-12-23T20:07:49.789124",
           "equity": 5760.96,
           "type": "current"
         }
@@ -87593,7 +87553,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:10.796312",
+          "time": "2026-12-23T20:07:49.789342",
           "equity": 9688.58,
           "type": "current"
         }
@@ -88212,7 +88172,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:11.640457",
+          "time": "2026-12-23T20:07:50.583768",
           "equity": 9763.84,
           "type": "current"
         }
@@ -88706,7 +88666,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:12.065135",
+          "time": "2026-12-23T20:07:51.159798",
           "equity": 9957.72,
           "type": "current"
         }
@@ -89076,7 +89036,7 @@
         "profit_factor": 0.0,
         "total_pnl": -42.27978325832646,
         "avg_pnl": -42.27978325832646,
-        "avg_monthly_pnl": -38.99689393939454,
+        "avg_monthly_pnl": -37.84992647058883,
         "max_drawdown": 0.4228000000000066,
         "total_trades": 1
       },
@@ -89114,7 +89074,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:12.154794",
+          "time": "2026-12-23T20:07:51.254834",
           "equity": 10083.92,
           "type": "current"
         }
@@ -89391,7 +89351,7 @@
         "profit_factor": "\u221e",
         "total_pnl": 83.92242982193011,
         "avg_pnl": 41.961214910965055,
-        "avg_monthly_pnl": 63.85787500000006,
+        "avg_monthly_pnl": 62.30036585365859,
         "max_drawdown": 0.0,
         "total_trades": 2
       },
@@ -89439,7 +89399,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:12.445091",
+          "time": "2026-12-23T20:07:51.469318",
           "equity": 10019.44,
           "type": "current"
         }
@@ -89758,7 +89718,7 @@
         "profit_factor": "\u221e",
         "total_pnl": 19.43858390665764,
         "avg_pnl": 9.71929195332882,
-        "avg_monthly_pnl": 14.792625000000388,
+        "avg_monthly_pnl": 14.431829268293061,
         "max_drawdown": 0.0,
         "total_trades": 2
       },
@@ -89771,12 +89731,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-23T04:18:12.816624",
+          "time": "2026-12-23T20:07:51.868710",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-23T04:18:12.816629",
+          "time": "2026-12-23T20:07:51.868716",
           "equity": 10000.0,
           "type": "current"
         }
@@ -89970,12 +89930,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-23T04:18:12.816691",
+          "time": "2026-12-23T20:07:51.868785",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-23T04:18:12.816693",
+          "time": "2026-12-23T20:07:51.868786",
           "equity": 10000.0,
           "type": "current"
         }
@@ -90169,12 +90129,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-23T04:18:12.816745",
+          "time": "2026-12-23T20:07:51.868844",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-23T04:18:12.816746",
+          "time": "2026-12-23T20:07:51.868845",
           "equity": 10000.0,
           "type": "current"
         }
@@ -90204,14 +90164,14 @@
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -90248,12 +90208,12 @@
       "history_events": 0,
       "equity_curve": [
         {
-          "time": "2026-12-23T04:18:12.816774",
+          "time": "2026-12-23T20:07:51.868876",
           "equity": 10000.0,
           "type": "initial"
         },
         {
-          "time": "2026-12-23T04:18:12.816776",
+          "time": "2026-12-23T20:07:51.868877",
           "equity": 10000.0,
           "type": "current"
         }
@@ -90283,14 +90243,14 @@
       },
       "assets": [
         {
-          "symbol": "OKTA",
+          "symbol": "WSM",
           "params": {
             "short_window": 20,
-            "long_window": 70,
-            "trend_window": 200,
+            "long_window": 63,
+            "trend_window": 180,
             "atr_period": 14,
-            "sl_atr": 1.5,
-            "trail_atr": 5.0
+            "sl_atr": 2.0,
+            "trail_atr": 5.5
           },
           "wins": 0,
           "losses": 0,
@@ -90482,7 +90442,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:12.816828",
+          "time": "2026-12-23T20:07:51.868943",
           "equity": 12519.12,
           "type": "current"
         }
@@ -91301,7 +91261,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:14.283338",
+          "time": "2026-12-23T20:07:53.455384",
           "equity": 12847.71,
           "type": "current"
         }
@@ -91997,7 +91957,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:15.278405",
+          "time": "2026-12-23T20:07:54.560135",
           "equity": 12839.02,
           "type": "current"
         }
@@ -92673,7 +92633,7 @@
           "type": "trade"
         },
         {
-          "time": "2026-12-23T04:18:16.186338",
+          "time": "2026-12-23T20:07:55.637880",
           "equity": 12560.37,
           "type": "current"
         }
